@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2611.35868",
+  "arxivId": "2611.35868",
+  "version": 1,
+  "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+  "paperUrl": "https://arxiv.org/abs/2611.35868v1",
+  "assessedAt": "2026-11-30T11:41:17Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "cc3bf825ea627281a68d596e8ff391992f614b7883298761b9fd20e475c99d2e",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "excluded",
+  "score": 6,
+  "scoreMax": 11,
+  "reasons": [
+    "未找到 LLM / Agent 评测对象与基准主题的共同证据"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "报告基线或多个模型的评测",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2611.35868v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "Eleven versioned Model + Harness configurations run five isolated trials per task (3,575 runs), yielding six findings: (1) GPT-6.2 Astra + Codex leads at 61.3 (95% CI [51.3, 70.6]), ahead of GPT-6.2 Sol + Codex (56.0), Qwen4-Max + Qoder (44.0), Kimi K3.1 Pro + Kimi Code (40.5), and HY4 + DSH (38.3), with 45/55 pairs separated; (2) reliability lags ceiling--even #1 drops from pass@5 = 60.0% to pass^5 = 49.2%, and 61.1% of cells never pass; (3) task difficulty explains 52.3% of variance, while swapping the harness on HY4 (+11.0, [+6.7, +15.4]) outweighs swapping models; (4) inter-agent correlation averages 0.60, while Best-of-11 Oracle (69.6, +8.4) shows complementarity alongside 6 unsolved tasks; (5) runtime correlates negatively with accuracy ($ρ= -0.56$); and (6) Qwen4-Max + Qoder (41.8) leads GPT-6.2 (34.5--36.4) on Tool-Use & Planning.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2611.35868v1"
+    },
+    {
+      "signal": "scale_or_coverage",
+      "label": "给出任务规模或覆盖范围",
+      "weight": 1,
+      "excerpt": "DeltaScience v1.0 comprises 65 private tasks across 7 discipline groups, 35 subfields, and 4 task types (44.6% cross-group).",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2611.35868v1"
+    },
+    {
+      "signal": "resource_link",
+      "label": "材料中提供代码或数据链接（未核验内容）",
+      "weight": 2,
+      "excerpt": "https://github.com/deepmodeling/DeltaScience",
+      "source": "arxiv_comment",
+      "sourceUrl": "https://arxiv.org/abs/2611.35868v1"
+    }
+  ],
+  "resourceCandidates": [
+    "https://github.com/deepmodeling/DeltaScience"
+  ],
+  "declaredVenue": "26 pages, 13 figures, 11 tables. DeltaScience v1.0 Technical Report. Platform: https://deltascience.bohrium.com ; GitHub: https://github.com/deepmodeling/DeltaScience",
+  "venueVerified": false,
+  "qualityVerified": false
+}
