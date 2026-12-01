@@ -15,7 +15,11 @@
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
       "successful_until": "2026-11-30T11:39:59Z",
-      "active": null,
+      "active": {
+        "since": "2026-11-23T11:39:59+00:00",
+        "until": "2026-12-01T19:22:57Z",
+        "start": 200
+      },
       "last_completed_at": "2026-11-30T11:39:59Z"
     }
   },
@@ -151004,6 +151008,429 @@
       },
       "hash": "cf4060a9b6ae71ae565332b00a4e80e0e3afe589328cf4320e3906e0342dc450",
       "status": "awaiting_evidence",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38015": {
+      "entry": {
+        "arxiv_id": "2611.38015",
+        "version": 1,
+        "title": "Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Policy Distillation with Verifiable Rewards",
+        "authors": [
+          "Pengyu Dai",
+          "Hongruixuan Chen",
+          "Junjue Wang",
+          "Jian Song",
+          "Yafei Ou",
+          "Yuzeng Chen",
+          "Junshi Xia",
+          "Naoto Yokoya"
+        ],
+        "published": "2026-11-23T13:13:07Z",
+        "updated": "2026-11-23T13:13:07Z",
+        "abstract": "Multimodal Large Language Models (MLLMs) struggle with fine-grained visual understanding, where decisive evidence is easily overlooked. Recent privileged vision on-policy distillation (OPD) trains a full-image student to imitate a teacher given privileged visual evidence (e.g., an enlarged ground-truth crop view). However, token-level imitation transfers the teacher's confident answering behavior instead of perceptual access. This induces a two-level imitation gap: an end-to-end yes-bias, in which the student affirms false visual claims more often than its base model, and behavior-level suppression of native tool use. To let the student acquire the teacher's view from its own image instead of imitating across the gap, we propose LEAP (Learning to Equalize Access to the Privileged View), shifting privileged distillation from passive answer imitation to active evidence acquisition. LEAP factorizes one policy into trigger, tool-call, and answer tokens, each with its own supervision: the student's direct-answer failures calibrate when to look, overlap with the evidence region rewards where it looks, and contrastive privileged distillation teaches what to answer. Across six fine-grained benchmarks, LEAP improves over Vision-OPD by 5.49 points at 4B and 3.49 at 9B and on average outperforms prior privileged distillation, agentic ``Thinking with Images'' methods, closed-source models, and larger open-source models. It mitigates the imitation gap by cutting false affirmations below the released methods, preserving 87% native zoom calls, matching ground-truth evidence views on ZoomBench with self-acquired views, and transferring zero-shot to remote sensing. Code and models will be released at https://github.com/Da1daidaidai/LeapOPD."
+      },
+      "hash": "9d03327897885851c2233afe6e6348a358107b77243ee2b83e3a4ef54c9955de",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38041": {
+      "entry": {
+        "arxiv_id": "2611.38041",
+        "version": 1,
+        "title": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
+        "authors": [
+          "Yupan Ding",
+          "Jing Xiao",
+          "Zhenyuan Zhang",
+          "Chaofeng Chen",
+          "Liang Liao",
+          "Mi Wang"
+        ],
+        "published": "2026-11-25T08:49:36Z",
+        "updated": "2026-11-25T08:49:36Z",
+        "abstract": "Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and attention drift, where repeated inspections can shift the search away from the target region or the original task. To address these challenges, we propose LongEarth-Seek, a vision-language agent for process-guided active evidence seeking. Specifically, Dual-Path Temporal Selection identifies critical change observations through relation-guided temporal comparisons, distinguishing meaningful transitions from seasonal variations. Same-region Tracking anchors observations across dates to a consistent geographic target, preventing spatial drift during long-horizon evidence seeking. These components are integrated through Process-guided Memory, which maintains verified and unresolved change relations to guide subsequent observations and progressively refine the evolving interpretation. We further introduce LES-Bench, a benchmark covering diverse land-cover types and long-term change dynamics across four progressive reasoning levels. Extensive experiments demonstrate that LongEarth-Seek effectively identifies critical change stages and actively seeks missing observations to refine its interpretation."
+      },
+      "hash": "3bde01600fb22e3bcec50d84b7d64bd63541146a5b8c7c22a6a53b131a298f0c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38055": {
+      "entry": {
+        "arxiv_id": "2611.38055",
+        "version": 1,
+        "title": "Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation",
+        "authors": [
+          "Brian K. Hudes"
+        ],
+        "published": "2026-11-25T23:22:23Z",
+        "updated": "2026-11-25T23:22:23Z",
+        "abstract": "Preliminary report. We study escalation on failure for code generation with locally served open-weight models: one coder model tries fast, and when a test run fails the same model is switched to reasoning mode. On the 225 exercises of the public Aider Polyglot benchmark, each exercise gets a fixed schedule of tries and stops at the first passing test run. In-sample (stage boundaries were tuned on the same exercises), every escalation run solved 215 to 222, against 205 (91.1%) for a settings-matched baseline of ten fast tries. A second model was not needed to reach these solve counts: the two-model cascade (second model for the last two tries) solved 219 in each of two runs. The data neither show nor exclude a small benefit from the second model. At 4+4 (n+m: n fast tries, then m reasoning tries), starting the reasoning tries in a fresh conversation solved 222 and 219, against 215 to 217 with the conversation kept, a likely modest benefit of unestablished size; at 2+4 the comparison is mixed. Escalating earlier (after two or three fast tries) gave no accuracy gain distinguishable from run-to-run noise and took longer: 2+4 solved 220 and 216, 3+4 solved 219 and 221, against 216, 215 and 217 for 4+4. Run-to-run noise is a few exercises (identical 2+4 runs solved 220 and 216; identical 4+4 runs differed on nine exercises), so small differences are not established. The gain is more exercises solved, not speed: the median time to a passing solution is not lower (10.3 s for the baseline, 10.9 to 14.8 s for escalation runs), and wall clock is longer (2 h 17 min to 5 h 00 min against 2 h 07 min). These in-sample work-until-correct figures are not comparable with two-try leaderboard scores. Other limits: possible training-data overlap, a single baseline run and one to three runs per variant.",
+        "comment": "20 pages, 1 figure, 19 tables. Preliminary report. Results data: https://github.com/AI-Development-Work/aimos-benchmark-results"
+      },
+      "hash": "1fbe1992a410b23a2f589e075b0517c305537d117c4789e47938bba69a70dbd1",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38080": {
+      "entry": {
+        "arxiv_id": "2611.38080",
+        "version": 1,
+        "title": "Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents",
+        "authors": [
+          "Hanrui Wang",
+          "Yu Luo",
+          "Xuejian Li",
+          "Xingbo Dong",
+          "Zhe Jin",
+          "Isao Echizen"
+        ],
+        "published": "2026-11-26T13:14:23Z",
+        "updated": "2026-11-26T13:14:23Z",
+        "abstract": "GUI-agent research has highlighted the importance of authorization and demonstrated induced overreach. Yet authority studies focus mainly on attacks, while GUI choice architecture (GCA) research examines deception susceptibility and task execution. Whether GCA undermines task-specific authorization remains unclear. We investigate visual authority drift (VAD), where GCA-induced authorization decisions deviate from the minimum permissions required by a user's task. We introduce VAD-Bench, a controlled benchmark covering multiple authorization scenarios, GCA mechanisms, and steering directions. Across three GUI agents on single-permission tasks, combined overreach-oriented cues preserve 98-100% task success while least-privilege correctness falls to 12-40%. Conversely, preselecting the minimum required permission achieves 96% correct authorization but only 64% task success. Our proposed Mutual Authorization Verification (MAV) improves authorization correctness to 96-100% while maintaining 98-100% task success under the same overreach-oriented conditions. Our findings show that GUI-agent authorization risks extend beyond attacks to GCA itself, motivating evaluation and verification that jointly consider task success and permission correctness. Our code and VAD-Bench are available at https://github.com/carrotluoy/vad/tree/main."
+      },
+      "hash": "8b78f3370ef17f28fb62803bf3fa51e355f460e2a4eeb6264fcd97b6f6404946",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38108": {
+      "entry": {
+        "arxiv_id": "2611.38108",
+        "version": 1,
+        "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+        "authors": [
+          "Wenlong Fei",
+          "Gangtao Xin",
+          "Chengyu Shen",
+          "Jiawei Li",
+          "Yedi Hu",
+          "Jingren Zhang",
+          "Hao Jiang",
+          "Chong Chen",
+          "Yang Gao"
+        ],
+        "published": "2026-11-27T03:51:57Z",
+        "updated": "2026-11-27T03:51:57Z",
+        "abstract": "Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task completion, while reference-call matching can reject valid alternative executions. We propose StateForge, a framework that unifies data synthesis, supervised fine-tuning (SFT), and reinforcement learning (RL) through state-change supervision. StateForge constructs executable environments with explicit state spaces and tools for querying and transforming states. Executing dependency-guided tool workflows yields reachable state-change targets, which ground task synthesis and task-target consistency checks. For each task, three trajectory synthesis modes preserve the same target: Direct provides complete goals, Progressive reveals goals in stages, and Recovery introduces recoverable environment perturbations. This shared target supports exact state-change matching to filter SFT trajectories and RL rewards that credit required changes and penalize unintended modifications. StateForge produces 544 environments and 1,697 tasks, with an average of 69 tool calls per task. With only 4B parameters, StateForge achieves state-of-the-art performance among specialized agent models on representative tool-use benchmarks, attaining 91.17% macro-average success on $τ^2$-Bench, 43.33% accuracy on DeepPlanning Shopping, and a 27.25% overall score on BFCL-v3 Multi-Turn."
+      },
+      "hash": "905b23d924f89dc624dd808c6bf4e868449d12fdbd7d5b7cbaaf1fc29ce0d26b",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38113": {
+      "entry": {
+        "arxiv_id": "2611.38113",
+        "version": 1,
+        "title": "Taming AI Agents with seL4",
+        "authors": [
+          "Maysara Alhindi"
+        ],
+        "published": "2026-11-27T07:25:09Z",
+        "updated": "2026-11-27T07:25:09Z",
+        "abstract": "Every limit on what an AI agent can do is only as strong as the code that enforces it. Today that code includes an operating system kernel, a container runtime and the proxies around them, too much to verify and with a long record of escapes. We explore enforcing these limits with seL4, a small, formally verified capability-based microkernel. Each agent and tool runs in its own protection domain, where an agent can call a tool or hand work to another agent only through a granted capability. These capabilities can be fixed before the system boots, which enables checking what a whole team of agents can do before it runs, and finding risks that checking one agent at a time misses. On the AgentDojo benchmark, we demonstrate that limiting agents through capabilities enforced by the seL4 kernel cuts successful prompt-injection attacks from 48% to 7%, while agents still complete their tasks."
+      },
+      "hash": "db565507fbf251b2e3c370a4d709650bc406b4724ee22ae50bd11f52455abce7",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38125": {
+      "entry": {
+        "arxiv_id": "2611.38125",
+        "version": 1,
+        "title": "Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents",
+        "authors": [
+          "Pouya Shiri",
+          "Seyed Abbas Hosseini"
+        ],
+        "published": "2026-11-27T17:00:31Z",
+        "updated": "2026-11-27T17:00:31Z",
+        "abstract": "Benchmarks for coding agents increasingly reward execution speed, but reported speedups may arise from invalid shortcuts or altered program behavior rather than genuine optimization. This problem is especially acute in GPU kernel optimization, where reduced numerical precision or CUDA Graph replay can produce apparent speedups without improving the requested kernel. We present a verifier for Triton kernel optimization, designed from observed frontier-agent behavior, failures in existing verifiers, and adversarial shortcuts. To evaluate it, we introduce KernelQuest: 100 Triton optimization tasks spanning four levels and 21 task families, each with a certified solution that defines an achievable performance target. Six frontier agents attempted each task three times, yielding 1,800 runs. Our verifier rejected 813 runs before their speedups were credited, including 228 that met their targets. In an independent audit, an expert identified 25\\% of audited submissions as invalid; three published verifiers and a stopwatch baseline accepted almost all of them, whereas ours accepted almost none. Our verifier accepted all 100 certified solutions. Under adversarial testing, 26 completed runs relied on an exploit, and none was rewarded. Together, these results provide evidence that our verifier is robust to current frontier-agent behaviors, while underscoring that verifier design must evolve as agents become increasingly capable of exploiting reward signals.",
+        "comment": "Accepted at \"Who Verifies Agents?\" Workshop, NeurIPS 2026"
+      },
+      "hash": "b9d5694cd4f3461ec134650eb374d31d0f6fc61af83219c58618715e28a19463",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38132": {
+      "entry": {
+        "arxiv_id": "2611.38132",
+        "version": 1,
+        "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+        "authors": [
+          " Venus Team",
+          "Sunhao Dai",
+          "Changle Qu",
+          "Minghao Tang",
+          "Xiaofeng Wu",
+          "Jingwen Chen",
+          "Shiyu Ni",
+          "Qiao Tong",
+          "Guoqing Wang",
+          "Changshuo Zhang",
+          "Keping Bi",
+          "Changhua Meng",
+          "Weiqiang Wang"
+        ],
+        "published": "2026-11-27T18:04:04Z",
+        "updated": "2026-11-27T18:04:04Z",
+        "abstract": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision based on skill relevance, adoption, and utility to train our skill searcher with a masked contrastive objective. We further construct complementary benchmarks for offline skill search and end-to-end task execution. Extensive experiments demonstrate that Skill-Venus improves skill search performance over corresponding base models. Notably, across three agent models, Skill-Venus improves average end-to-end task scores by 6.3% while reducing skill search calls by 26.4%, demonstrating the value of skill search aligned with agents' evolving capability needs."
+      },
+      "hash": "e61540e2c83977f2c421e3ef9d8c8808901ea58e7853089e38077ff211a4404b",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38183": {
+      "entry": {
+        "arxiv_id": "2611.38183",
+        "version": 1,
+        "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+        "authors": [
+          "Duoduo Liao",
+          "Sehaj Gill",
+          "Shubham Sandeep Nirgude",
+          "Callie C. Liao"
+        ],
+        "published": "2026-11-27T19:04:33Z",
+        "updated": "2026-11-27T19:04:33Z",
+        "abstract": "Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components. To address this gap, we propose a controlled experimental framework to isolate the effects of decomposition and conduct a controlled pilot study. The evaluation compares 100 human-crafted natural-language question-gold SQL pairs from a real-world database and 62 additional questions from selected BIRD benchmark databases. Specifically, we compare direct generation with Large Language Model (LLM)-based manager-orchestrated decomposition under selective and forced routing, while keeping databases, schema, prompts, verification mechanisms, and evaluation protocol fixed across multiple model families. The results show no statistically significant performance improvement from manager-orchestrated decomposition under the evaluated conditions. Direct generation achieves the highest execution accuracy (90% strict, 91% normalized, 92% LLM-judge-gated) while requiring substantially fewer inference calls. Although selective decomposition occasionally solves questions that direct generation fails, these improvements are offset by errors in other cases. Moreover, decomposition more than doubles end-to-end latency without improving accuracy. Human evaluation indicates that decomposition process generally produces valid intermediate sub-questions, suggesting that downstream SQL generation and composition remain key sources of error. These findings suggest that the decomposition should be applied selectively rather than assumed to provide consistent benefits, highlighting the need for more effective routing policies and SQL composition strategies to enhance the reliability and efficiency of agentic Text-to-SQL systems.",
+        "comment": "Accepted by IEEE Big Data 2026"
+      },
+      "hash": "0f8fbb2511cd4deae2f65e86bf063e427c36fad1f9a5d22c1fd0a2c8d169a7d8",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38242": {
+      "entry": {
+        "arxiv_id": "2611.38242",
+        "version": 1,
+        "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
+        "authors": [
+          "Haojun Shi",
+          "Arman Cohan"
+        ],
+        "published": "2026-11-27T19:59:54Z",
+        "updated": "2026-11-27T19:59:54Z",
+        "abstract": "On-policy distillation (OPD) has emerged as an effective approach for transferring the capabilities of large language models to smaller students by providing dense token-level supervision on student-generated trajectories. However, in multi-turn agentic tasks, not all decisions are equally consequential, and the teacher's preferred action may not always lead to better task progress. Existing OPD methods largely rely on token-level distributional differences or teacher interventions without explicitly evaluating the downstream consequences of competing actions. We propose LookAheadOPD, a simple framework that selectively adjusts distillation strength based on short-horizon task progress. Our method first identifies decision points where the teacher and student disagree on environment-level actions, then performs short-horizon lookahead along their respective continuations to assess the utility of teacher supervision. The resulting progress estimates are used to adaptively weight the distillation objective. We evaluate LookAheadOPD on three multi-turn agentic benchmarks, ALFWorld, ScienceWorld, and WebShop, using multiple teacher-student model configurations. LookAheadOPD consistently outperforms existing OPD baselines in most experiments, with the 4B student achieving better performance than its 30B teacher. Our results highlight the value of assessing downstream task progress when allocating teacher supervision in agentic on-policy distillation."
+      },
+      "hash": "a19072b794566171cb525eda405ede06ec87f8792516d262a5e38ef492c859bf",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38272": {
+      "entry": {
+        "arxiv_id": "2611.38272",
+        "version": 1,
+        "title": "Send Probabilities, Not Answers: False Alarms Compound in Multi-Camera VLM Agent Teams",
+        "authors": [
+          "Yu Chang",
+          "Anzhe Cheng",
+          "Jiahao Chen",
+          "Shahin Nazarian",
+          "Paul Bogdan"
+        ],
+        "published": "2026-11-27T20:48:21Z",
+        "updated": "2026-11-27T20:48:21Z",
+        "abstract": "In multi-view scene understanding, multi-agent systems built on vision-language models (VLMs) mostly exchange answers or text reports, and what their agents should communicate as cameras are added remains largely unexamined. We show that with such messages, false alarms compound with every added camera, since any agent's mistaken yes can mislead the team. In rendered rooms, a team that trusts any yes falls from 79.9% to 46.6% accuracy on absent objects between 4 and 32 cameras; a stricter prompt, debate, a verifier or an aggregator does not stop the fall. The same model given all views in one prompt, a joint call, shows no such fall. A yes/no answer is the agent's probability cut at one half, so the margin between a confident and a marginal yes is gone before the team sees it. Following distributed detection theory, we propose Calibrated Probability Sharing (CaPS), in which each agent sends its probability of yes and the team fuses these probabilities with a threshold fitted for its own size, on labelled scenes or, without labels, on a joint call's answers. In the rooms, a CaPS team of 32 cameras reaches 96.6% balanced accuracy and 98.9% accuracy on absent objects, and on object existence across the rooms, ScanNet scans, Argoverse 2 driving scenes and the public 3D-POPE benchmark, pooled over camera counts, CaPS comes within 1.2 points of the joint call for five VLMs and surpasses it for a sixth.",
+        "comment": "29 pages, including supplementary material"
+      },
+      "hash": "2e7a1ae63b6c96e5f43588d1343d26f415ab252ebe77ab2d52d3d4c749779a10",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38305": {
+      "entry": {
+        "arxiv_id": "2611.38305",
+        "version": 1,
+        "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+        "authors": [
+          "Iurii Savvateev",
+          "Josef Teichmann",
+          "Matthias Filter",
+          "Sophia Johler",
+          "Alexandra Fetsch"
+        ],
+        "published": "2026-11-27T21:44:26Z",
+        "updated": "2026-11-27T21:44:26Z",
+        "abstract": "Risk negotiations require stakeholders to translate heterogeneous, plain-text arguments into agreements that balance conflicting interests, yet these agreements are not necessarily checked against more formal benchmarks. We present a large language model (LLM)-based pipeline that links natural-language negotiation to benchmarks from game theory. The pipeline (i) derives stakeholder preference profiles from public statements made during public preliminary discussions using structured output extraction with LLMs and constrained Monte Carlo sampling, (ii) identifies the minimal profile adjustment needed to make a Nash Bargaining Solution (NBS) feasible, and (iii) supports negotiations between LLM agents representing real stakeholders using shared Bayesian opponent models. These models translate public statements into quantitative evidence, estimate each negotiation package's acceptability to every party and suggest interactions that maximize information gain. We tested the pipeline in negotiations on a food safety criterion for Campylobacter spp. in broiler meat. In a previous in-person seminar, stakeholders reached consensus on this criterion, although their stated preferences did not admit NBS. The automated pipeline independently captured most participant-provided preferences (75 of 84) and reproduced this infeasibility. Subsequent adaptation analysis identified a narrow deadlock that could be resolved between two stakeholders and in the follow-up simulated negotiations, the agents reached the NBS in 13 of 28 runs. Analysis of the unsuccessful runs indicated that moderator influence and coalition formation, rather than insufficient information, prevented the agents from reaching NBS. The pipeline thus offers a traceable way to anticipate disagreement, quantify the compromises needed and guide negotiations towards a balanced solution."
+      },
+      "hash": "157ec214029ca76b6df99d4ab6686a5c4542cc9c003698ea3efa7d63487e6994",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38421": {
+      "entry": {
+        "arxiv_id": "2611.38421",
+        "version": 1,
+        "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+        "authors": [
+          "Felix Woolford",
+          "Keisuke Suzuki"
+        ],
+        "published": "2026-11-28T01:46:43Z",
+        "updated": "2026-11-28T01:46:43Z",
+        "abstract": "When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction (context compression) methods are usually judged by whether relevant information survives or how a compacted agent performs on benchmarks. We instead ask whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare Pi's default model summary with two alternatives: transparent-compact-pi (TC), our own design, and pi-vcc, a third-party extension taking a similar approach. We tested them on a natural case from an agentic-coding session, in which an agent using a local model (Qwen3.8-27B) settled on a solution to its task, but after its first compaction, before building anything, changed course and produced a workaround. We forked the session just before compaction and varied the compactor over 35 runs per arm. TC continued the pre-compaction direction significantly more often than both alternatives; with compaction switched off the agent continued it in all 15 runs, supporting the test as a measure of continuity. Without TC's agent-facing guidance on the compacted state, the agent kept its direction somewhat, but not significantly, less often. Without access to the agent's earlier reasoning, TC still kept its direction significantly more often than the alternatives. We interpret the results as pointing to two carriers of an earlier decision across compaction: its explicit statement, here only in reasoning, and its implicit consequences, the prose and actions that followed it. TC appears to carry both more faithfully; a study on a second model (GPT-6.1 Terra) shows the same advantage for TC. We frame compaction as a metacognitive problem: it disrupts the agent's knowledge of its own intentions, and what the compacted context keeps of the agent's earlier words and actions shapes whether it can recognise its earlier plan.",
+        "comment": "33 pages, 6 figures"
+      },
+      "hash": "17b9144b3f68a56ca025d786977b78e54ce4d4c26e80e5a198f70eb8b753a406",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38442": {
+      "entry": {
+        "arxiv_id": "2611.38442",
+        "version": 1,
+        "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+        "authors": [
+          "Zhiyu Yang"
+        ],
+        "published": "2026-11-28T02:26:03Z",
+        "updated": "2026-11-28T02:26:03Z",
+        "abstract": "Scientific visualization is a demanding setting for code-generating agents: a plotting program may execute correctly while the rendered figure still violates the user's intended chart type, visual encoding, layout, or annotations. We reproduce a MatPlotAgent-style pipeline on MatPlotBench and study whether its visual feedback stage can be made more explicit. Inspired by text-space visual imagination, we replace free-form visual critique with a structured critic that first describes the current figure and then converts the diagnosis into code repair instructions. We evaluate direct generation, zero-shot chain-of-thought, the reproduced agent pipeline, and the structured critic under both reference-based and query-conditioned rubric evaluators. The structured critic raises mean rubric scores across three backbones, although only the Gemini 3 Flash gain has a full-benchmark bootstrap interval excluding zero. Bucketed and case-level analyses show that gains concentrate on low-scoring or structurally flawed cases, while already strong figures are vulnerable to over-editing. The evidence points to visual critique that is explicit and calibrated.",
+        "comment": "8 pages, 3 figures. Accepted for publication in the AIAS+ 2026 proceedings (ACM ICPS)"
+      },
+      "hash": "c810b56f45b0726e0503ac83d00d457662a22b0e5830e89573376dbaa7fc00e6",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38444": {
+      "entry": {
+        "arxiv_id": "2611.38444",
+        "version": 1,
+        "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+        "authors": [
+          "Sunqi Fan",
+          "Runqi Yin",
+          "Lingshan Chen",
+          "Zhiguang Liu",
+          "Yongming Rao",
+          "Qunce Xu",
+          "Shi-Min Hu"
+        ],
+        "published": "2026-11-28T02:28:47Z",
+        "updated": "2026-11-28T02:28:47Z",
+        "abstract": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD, a closed-loop agentic CAD modeling system whose action space consists of engineer-level workflows extracted from massive feature trees and assembly relations. We also introduce Workflow-CAD-Bench, a holistic Agentic CAD Modeling benchmark spanning text-to-part generation, CAD reconstruction from three-view drawings, and generation of complex, physically plausible and kinematically valid assemblies. Experiments show that Workflow-CAD outperforms existing agentic CAD modeling systems by a large margin. Especially on motion-aware assembly, Workflow-CAD improves pass@1 over CADDesigner by 22 percentage points. Beyond comparing Agentic CAD Modeling systems, Workflow-CAD-Bench also evaluates the underlying LLMs' ability to use tools and perform autonomous spatial modeling. Code and benchmark data are released at https://github.com/workflowcad/Workflow-CAD",
+        "comment": "Project page: https://workflowcad.github.io/"
+      },
+      "hash": "10679cdeeac7b3ed6cad32a5f94768da715101dfb872ab12c46253260b4fb8a7",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38462": {
+      "entry": {
+        "arxiv_id": "2611.38462",
+        "version": 1,
+        "title": "GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations",
+        "authors": [
+          "Haiyu Huang",
+          "Jinyang Liu",
+          "Zhihan Jiang",
+          "Xiao He",
+          "Jiewei Lyu",
+          "Yichen Li",
+          "Yulun Wu",
+          "Tieying Zhang",
+          "Michael R. Lyu"
+        ],
+        "published": "2026-11-28T02:57:32Z",
+        "updated": "2026-11-28T02:57:32Z",
+        "abstract": "Routine cloud administration requires operators to interpret visual dashboards, navigate dense interfaces, and follow procedural instructions across multiple console pages. These workflows are not directly assessed by telemetry-centered AIOps benchmarks or general-purpose GUI-agent benchmarks. Motivated by an industrial study of routine operations, we introduce GUIOpsBench, a benchmark for evaluating vision-language models on cloud management consoles. GUIOpsBench contains 21,680 annotated samples from AWS, Google Cloud, Alibaba Cloud, and Volcengine, organized into Ops-UI Understanding, Ops-Action Grounding, and Ops-Task Completion. A dual-path collection engine combines SOP-guided trajectory generation with exploration-driven semantic reconstruction to capture both documented procedures and a broader range of interface states. Evaluations of seven proprietary and open-source models reveal substantial limitations in domain-specific understanding and precise visual interaction. The best average grounding accuracy is 19.09%, and the highest average task success rate using screenshots alone is 13.7%. With DOM-assisted grounding and multi-agent execution in TrajMAS, the highest average task success rate rises to 50.1%, while substantial room for improvement remains. These results identify visual grounding and operational knowledge as key challenges for reliable GUI-based cloud automation."
+      },
+      "hash": "de4b573354ab69f03f2e32a46e6d86fc3a05cf8b34bd977e69670739a1cefd87",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38501": {
+      "entry": {
+        "arxiv_id": "2611.38501",
+        "version": 1,
+        "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+        "authors": [
+          "Qiyu Zhang"
+        ],
+        "published": "2026-11-28T04:21:04Z",
+        "updated": "2026-11-28T04:21:04Z",
+        "abstract": "Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts only through proposals a human approves. Across 6 repositories it accumulated 104 rules, ported 123 copies between repositories and received 96 improvement proposals. We tested four claims against tests fixed in advance. No ported rule recorded a recurrence in its new repository, while 5 of 104 rules recorded one where they were written: weak, self-reported support for transfer. Rules that named a mechanical check recurred at least as often as prose rules; a short Poisson model shows how this comparison can be confounded by how often the guarded failure occurs. The deterministic gates guarding the loop had defects their own harness missed: of 10 gate defects, the harness found 0 and an independent second agent found 8. Proposals per delivered task, our proxy for human load, did not fall: they went from 0.40 to 1.50 across 4 project-to-project steps. The same loop built a non-software pipeline, the one that wrote this paper, which we present as a step from a software factory to a solution factory.",
+        "comment": "10 pages, 7 figures, 10 tables"
+      },
+      "hash": "bbee762d1e50e43bc091015800010aeb4b7004718a951123017184602ddf4de5",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.38523": {
+      "entry": {
+        "arxiv_id": "2611.38523",
+        "version": 1,
+        "title": "MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design",
+        "authors": [
+          "Akihisa Watanabe",
+          "Jiawei Fang",
+          "Zhiyang Dou",
+          "Yuxin Ray Song",
+          "Zizhao Tong",
+          "Yunsheng Tian",
+          "Minghao Guo",
+          "Benjamin Jones",
+          "Wojciech Matusik"
+        ],
+        "published": "2026-11-28T04:49:33Z",
+        "updated": "2026-11-28T04:49:33Z",
+        "abstract": "Mobile robot development relies on separate descriptions of robot structure, environment, behavior, and evaluation, leaving developers to maintain consistency across them. We present MobileDSL, a unified domain-specific language for mobile robot development that makes assembly and system integration part of compilation. The compiler assembles the robot and generates its controller and navigation settings from the same program, using shared references to check dependencies across the system. Design changes are reflected in the generated robot and its settings rather than repaired file by file. For efficient automated development, we introduce MobileCopilot, an agentic framework that uses MobileDSL and its compiler as tools. Given a user request, a coding agent retrieves components, writes a program, and refines the design using compiler feedback. On a benchmark of 50 mobile robot design tasks, this workflow increases the proportion of systems that complete their programmed behavior in simulation by 42-50 percentage points over direct authoring of ROS/Gazebo files, while reducing API cost by approximately 33-61% and requiring less code and generation time."
+      },
+      "hash": "e435e064c88183712099ed0493d990ef6d6ca8cf9ff77d522eb9f9ef656f3187",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
