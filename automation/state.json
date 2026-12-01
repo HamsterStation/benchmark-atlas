@@ -8,13 +8,9 @@
     },
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
-      "successful_until": "2026-11-30T11:39:59Z",
-      "active": {
-        "since": "2026-11-23T11:39:59+00:00",
-        "until": "2026-12-01T19:22:57Z",
-        "start": 600
-      },
-      "last_completed_at": "2026-11-30T11:39:59Z"
+      "successful_until": "2026-12-01T19:22:57Z",
+      "active": null,
+      "last_completed_at": "2026-12-01T19:22:57Z"
     },
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
@@ -150032,22 +150028,22 @@
     "2611.36766": {
       "entry": {
         "arxiv_id": "2611.36766",
-        "version": 1,
+        "version": 2,
         "title": "Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models",
         "authors": [
           "Parsa Esmaeilkhani",
-          "Longin Jan Lateck"
+          "Longin Jan Latecki"
         ],
         "published": "2026-11-27T01:13:34Z",
-        "updated": "2026-11-27T01:13:34Z",
-        "abstract": "Test-time reinforcement learning (RL) adapts a vision-language model (VLM) to a new distribution using only unlabeled questions, typically by rewarding the answer that most of the model's samples agree on. This works on multiple-choice questions, where the prompt lists candidate answers, but often fails on open-ended ones, where the model must produce the answer itself: a correct answer the model already samples can lose the vote to a frequent mistake, and RL then reinforces the mistake. On six ImageNet and DomainNet distribution shifts, this agreement reward lowers open-ended recognition accuracy below the unadapted model on five shifts for Qwen2.5-VL-7B and on all six for InternVL3.5-8B. We instead reward each answer by combining how often it is sampled with the score of a learned judge: a LoRA adapter on the same frozen VLM that checks each candidate against the image and question. Even without test-time RL, the source-trained judge improves answer selection over majority voting on every recognition shift and VQA benchmark for both models. As an RL reward, it beats the agreement reward on all six recognition shifts and eight VQA benchmarks, including benchmarks it never saw, by 17.4 (recognition) and 9.8 (VQA) points on average for Qwen and 15.6 and 8.2 for InternVL. A judge trained once on labeled source data is thus a more reliable reward for test-time RL than agreement, and the adapted model needs no judge at inference. Code is available at \\href{https://github.com/ParsaKhani/test_time_RL}{\\texttt{github.com/ParsaKhani/test\\_time\\_RL}}."
+        "updated": "2026-11-30T18:47:34Z",
+        "abstract": "Test-time reinforcement learning (RL) adapts a vision-language model (VLM) to a new distribution using only unlabeled questions, typically by rewarding the answer that most of the model's samples agree on. This works on multiple-choice questions, where the prompt lists candidate answers, but often fails on open-ended ones, where the model must produce the answer itself: a correct answer the model already samples can lose the vote to a frequent mistake, and RL then reinforces the mistake. On six ImageNet and DomainNet distribution shifts, this agreement reward lowers open-ended recognition accuracy below the unadapted model on five shifts for Qwen2.5-VL-7B and on all six for InternVL3.5-8B. We instead reward each answer by combining how often it is sampled with the score of a learned judge: a LoRA adapter on the same frozen VLM that checks each candidate against the image and question. Even without test-time RL, the source-trained judge improves answer selection over majority voting on every recognition shift and VQA benchmark for both models. As an RL reward, it beats the agreement reward on all six recognition shifts and eight VQA benchmarks, including benchmarks it never saw, by 17.4 (recognition) and 9.8 (VQA) points on average for Qwen and 15.6 and 8.2 for InternVL. A judge trained once on labeled source data is thus a more reliable reward for test-time RL than agreement, and the adapted model needs no judge at inference. Code is available at https://github.com/ParsaKhani/test_time_RL."
       },
-      "hash": "af0b356ddb34bdb3864871fa69ddd2cb9e20b3a726e9754c594690adccf9086c",
-      "status": "awaiting_evidence",
+      "hash": "20b00370d0e244d83aa89007dccdaeacb62f9996531f51da163d24619e54744f",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2611.36773": {
       "entry": {
@@ -150951,23 +150947,23 @@
     "2611.37841": {
       "entry": {
         "arxiv_id": "2611.37841",
-        "version": 1,
+        "version": 2,
         "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
         "authors": [
           "Ali Sharifi-Zarchi",
           "Amir Bahmani"
         ],
         "published": "2026-11-27T18:03:35Z",
-        "updated": "2026-11-27T18:03:35Z",
-        "abstract": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on such architectures, and how far the ability generalizes to new networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench), with 210 tasks in 56 families that cover 10 categories of operations for creating, modifying and analyzing networks. We deliberately focused on small networks so that failures cannot be attributed to scale. Each task family is hardened by varying one design factor at a time, to find where its pass rate declines. Every task has at least 3 instances, in many cases on different networks. We evaluated GPT-6-Astra (Astra) once on each instance in an agentic setup, with up to 90 replies and at most 50 runs of a network. Astra passed 1,218 of 1,461 scored instances (83%). It generalized to networks with rare sine or triangle-wave units and to sequences of a million steps, and it passed all 448 instances in which the weights alone determine the answer. Many of its successes can be explained by techniques that a human can follow and check, such as the Chinese remainder theorem, covariances solved from stored statistics, and exact proofs. Its generalization nevertheless has a clear limit. Astra failed in all 10 categories, and 8 of them contain tasks on which it failed the majority of the instances. Almost all of its failures arise where the weights were learned and the answer depends on real data that it cannot see. In the failures that we analyzed, it had acted on a wrong assumption without a check that could expose it. Task statements, weights and records of all attempts are at https://github.com/StanfordBioinformatics/WEBench.",
-        "comment": "40 pages, 4 figures, 5 tables"
+        "updated": "2026-11-30T18:52:30Z",
+        "abstract": "The surprising ability of large language models to work directly on neural network weights, known as weight-space programming, may reflect genuine generalization or familiarity with common architectures. Because prior evidence comes from a few experiments on standard designs, how far this capability extends to unfamiliar networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench): 210 tasks across 56 families and 10 categories of operations for creating, modifying, and analyzing small networks, so failures cannot be blamed on scale. Each family is hardened by varying one design factor at a time, with at least three instances per task. We evaluated GPT-6-Astra (Astra 6) once per instance with no training or fitting and at most 50 network runs. Astra 6 passed 1,218 of 1,461 scored instances (83%), generalizing to rare sine and triangle-wave units, million-step sequences, and all 448 instances determined by weights alone. Many successes use human-verifiable mathematics, such as the Chinese remainder theorem, covariances recovered from stored normalization statistics, and exact-arithmetic proofs. Yet generalization has a clear limit: Astra 6 failed in all 10 categories, and 8 of them contain tasks on which it failed most instances. Nearly all failures involve learned weights graded on unseen real data, and in the failures we analyzed, Astra 6 relied on unchecked false assumptions. On 30 instances of ten tasks where Astra 6 performed worst, we evaluated seven more models. Accuracy rose sharply from Astra 6 to Astra 6.2, with Claude Fable 5.2, Gemini 4 Neon, and ChatGPT Sol 6.1 trailing Astra 6.2 and all three open-weight models behind the commercial models. Every commercial model solved all constructed-weight instances; unseen real-data tasks separated them sharply. Tasks, weights, and attempt records are at https://github.com/StanfordBioinformatics/WEBench.",
+        "comment": "42 pages, 5 figures, 5 tables"
       },
-      "hash": "506f92cc19c7c988b4542015965b52bf83fd7292445ec1d1fda1fb2b62cbb55e",
-      "status": "awaiting_evidence",
+      "hash": "c0b6369a25f1f552d5d3018378810590c2449131a41266937d18814013a8845d",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2611.37881": {
       "entry": {
@@ -157341,6 +157337,561 @@
         "abstract": "This paper introduces ForensicJev, the first Jev-style framework to unify image forgery detection and source attribution. We formulate both tasks as choice tasks, casting forgery detection as binary choice and source attribution as variable-length multiple choice. Under this unified formulation, the backbone parameters and classification head are shared across both tasks. To prevent candidate-position bias, we design a candidate shuffling mechanism during training. We further construct a benchmark for forgery detection and source attribution covering 85 forgery sources. On this benchmark, ForensicJev outperforms specialist detectors and performs on par with or surpasses visual foundation models across both tasks, achieving the highest detection average precision of 97.39% and the highest 85-way source attribution accuracy of 62.32%."
       },
       "hash": "f7680ce6d9a813cff8fc11821d3fe933b3f218cfa1c9eb361d8c6dde4fd1bf52",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41336": {
+      "entry": {
+        "arxiv_id": "2611.41336",
+        "version": 1,
+        "title": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
+        "authors": [
+          "Vineet Bhat",
+          "Mikaela Angelina Uy",
+          "Alex Zook",
+          "Chan Hee Song",
+          "Hugo Hadfield",
+          "Prashanth Krishnamurthy",
+          "Ramesh Karri",
+          "Stan Birchfield",
+          "Valts Blukis",
+          "Farshad Khorrami",
+          "Jonathan Tremblay"
+        ],
+        "published": "2026-11-30T14:58:04Z",
+        "updated": "2026-11-30T14:58:04Z",
+        "abstract": "Robotics is currently undergoing a paradigm shift as recent foundation models enable zero-shot control of robots for manipulation tasks. Current benchmarks for evaluating robot policies ignore high precision and long horizon assembly tasks and focus on computing a binary success rate based on loosely defined goals, such as, placing an object on a centimeter scale goal receptacle region. We introduce RoboBuilder, a suite of short- and long-horizon tasks featuring a diverse collection of assets drawn from the mechanical assembly literature. These tasks span varying levels of manipulation difficulty, requiring robot policies to achieve relative, metric, and constrained placements with millimeter precision. Tasks in RoboBuilder reflect real-world manufacturing challenges and are designed to represent real world applications, where goal specifications are both described by text and/or CAD diagrams. We show that powerful models like GPT 6 Astra do not achieve a high level of accuracy, reporting 1.8% success at 1 mm thresholds on RoboBuilder-Short demonstrating the need for further research on precision manipulation. On RoboBuilder-Long, which tests model capacity to assemble simple objects, GPT 6 Astra with CAD inputs cannot build any of the assemblies within 2 mm and only one assembly at 10 mm. A qualitative real-world study on two 3D-printed assemblies shows that these precision failures carry over to physical robots. We will release our benchmark tasks and metrics to boost community-driven research in improving the precision of future robot policies: https://vineet2104.github.io/RoboBuilder/."
+      },
+      "hash": "036678f0d2278e33eb6834126088b939f6b4fc35dfe978ab102dba85c7fac442",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41374": {
+      "entry": {
+        "arxiv_id": "2611.41374",
+        "version": 1,
+        "title": "Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models",
+        "authors": [
+          "Jiale Xin",
+          "Ke Li",
+          "Jiayi Wang",
+          "Di Wang",
+          "Weiping Ni",
+          "Tao Lei",
+          "Yiming Zhang",
+          "Quan Wang"
+        ],
+        "published": "2026-11-30T15:15:42Z",
+        "updated": "2026-11-30T15:15:42Z",
+        "abstract": "Although video large language models (VLLMs) demonstrate remarkable video understanding capabilities, excessive visual tokens remain a bottleneck for long-video inference. Existing compression methods typically prune or merge visual tokens based on token similarity. However, is similarity alone sufficient to identify redundancy? In this work, we find that some low-similarity tokens can still be jointly reconstructed from other tokens, indicating that low similarity does not necessarily imply low redundancy. Inspired by sparse representation, in which a signal can be reconstructed from a few basis vectors, we propose MTRC, a training-free compression framework for VLLMs. MTRC constructs a compact spatiotemporal basis set that represents as much video information as possible. Specifically, a Temporal Selection Module (TSM) is designed to reconstruct the current frame using tokens retained from previous frames and add difficult-to-reconstruct tokens to a candidate pool. A Spatial Filtering Module (SFM) is further introduced to jointly reconstruct candidate tokens using a few same-frame tokens and remove redundant content that can be jointly represented. Through the synergy of the two modules, MTRC achieves more efficient video compression. Extensive experiments across four benchmarks and two VLLM backbones validate both the effectiveness and generalizability of MTRC. Notably, on LLaVA-OneVision, MTRC retains only 15\\% of visual tokens while achieving 100.2\\% of the uncompressed model's average accuracy and delivering a $5.7\\times$ speedup in LLM prefilling."
+      },
+      "hash": "068a766148bf01d7f461011ad27e9a366c928c043824a8c9e668483aa96114bc",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41412": {
+      "entry": {
+        "arxiv_id": "2611.41412",
+        "version": 1,
+        "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
+        "authors": [
+          "Guillaume Astruc",
+          "Nicolas Gonthier",
+          "Clément Mallet",
+          "Loic Landrieu"
+        ],
+        "published": "2026-11-30T15:33:55Z",
+        "updated": "2026-11-30T15:33:55Z",
+        "abstract": "Earth-observation (EO) foundation models are pretrained on large satellite archives with substantial spatial redundancy. While these archives are often sampled using hand-designed geographic and metadata-based rules, they are rarely curated semantically, despite the success of this approach in computer vision. We investigate the impact of data curation on self-supervised EO pretraining and introduce GeoSelect, a simple, training-free semantic curation method tailored to EO. In a single pass over the features of a frozen EO foundation model, GeoSelect selects a fixed-size subset that promotes both global diversity, across observations, and local diversity, within each observation, measured from its patch features. To evaluate curation independently of the pretrained representation used for selection, we establish a common protocol in which a new model is pretrained from scratch on each selected subset and evaluated by linear probing across an array of classification and segmentation benchmarks. On the global Sentinel-2 Major-TOM archive, pretraining on only $1\\%$ of the data improves mean performance by $+2.4$ points in classification and $+2.2$ mIoU in segmentation, outperforming geographic, metadata-based, and standard semantic curation baselines. These gains persist across curation budgets and SSL objectives, and extend across sensing modalities. GeoSelect also generalizes to the multi-temporal archive S2-NAIP, where it also retains its performance with only $1\\%$ of the data. Our results show that semantic curation can improve EO representation quality while reducing the pretraining archive by two orders of magnitude. The curation pipeline and curated subsets are available at https://github.com/gastruc/GeoSelect."
+      },
+      "hash": "adc64830068fb0051afc9878e8f86f260323d31b75f03c3c2088c2624d439e63",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41446": {
+      "entry": {
+        "arxiv_id": "2611.41446",
+        "version": 1,
+        "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+        "authors": [
+          "Daehyeon Choi",
+          "Sangwoo Youn",
+          "Chanho Park",
+          "Jaihoon Kim",
+          "Phillip Y. Lee",
+          "Byung-Kwan Lee",
+          "Minhyuk Sung"
+        ],
+        "published": "2026-11-30T15:48:18Z",
+        "updated": "2026-11-30T15:48:18Z",
+        "abstract": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve information needed by future questions. We define oracle attention as the attention averaged over possible future questions, whose highest-scoring tokens maximize expected attention retention for a fixed cache. Since this oracle is unavailable, ReSQue constructs target attention by averaging question attention for each calibration video and directly optimizes head-level query vectors to match its distribution. Once learned, these queries are reused across videos and compression rounds, scoring cached keys without additional model or scorer-network forward passes. We evaluate ReSQue on three MLLM backbones and four video QA benchmarks. ReSQue achieves the best or tied-best accuracy in 25 of 27 long-video settings. Further analyses demonstrate closer alignment with future-question attention and efficient streaming compression with low recurring computational overhead.",
+        "comment": "Project Page: https://resque-streaming-kv.github.io/"
+      },
+      "hash": "81191320702f077e971965f196e94f8a39cde15734e0ed34fee61f73a48e1e48",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41449": {
+      "entry": {
+        "arxiv_id": "2611.41449",
+        "version": 1,
+        "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+        "authors": [
+          "Chang Liu",
+          "Haiyang Zhao",
+          "Jiurun Song",
+          "Badrinath Balasubramaniam",
+          "Jiachen Li",
+          "Zhiwen Fan",
+          "Sara Behdad",
+          "Yu She",
+          "Beiwen Li",
+          "Xiao Liang",
+          "Minghui Zheng"
+        ],
+        "published": "2026-11-30T15:49:34Z",
+        "updated": "2026-11-30T15:49:34Z",
+        "abstract": "End-of-life (EoL) desktop disassembly requires understanding the product's current state, identifying and locating components, and determining subsequent operations for both computer-assisted human disassembly and robotic planning and execution. Collected EoL desktops often vary across brands and models, and their internal configurations and conditions are not fully known beforehand, so decisions must be updated at each step as disassembly reveals hidden components and changes access to others. Studying these capabilities requires data that follow individual components and their changing states throughout disassembly processes and connect new observations with completed operations. We introduce the EoL Desktop Disassembly Dataset (EoL3D), which documents 2,748 disassembly steps with images from four views across 66 EoL desktops from different brands, with various internal configurations, and under different usage conditions. EoL3D maintains component identities across disassembly steps and links visible and full-extent masks with component states and removal prerequisites. The dataset also includes stepwise 3D reconstructions of the remaining assembly, part-level point clouds, two-view videos segmented by operation, over 180k QA pairs, and 1,808 separately collected robot demonstrations of component removal. To support different research tasks, we establish benchmarks for component detection, instance segmentation, and monocular depth estimation for the computer vision domain. QA pairs are used to benchmark state-of-the-art closed frontier models and open-source vision-language models (VLMs) on their perception, understanding, and planning capabilities. We also benchmark the vision-language-action (VLA) policies for complex robotic disassembly manipulation."
+      },
+      "hash": "02c2a8bb3e29f841c6fd3d31258d12139539d7e8e0f3cbac664c09dc2d9d535d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41460": {
+      "entry": {
+        "arxiv_id": "2611.41460",
+        "version": 1,
+        "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+        "authors": [
+          "Yuxuan Chen",
+          "Yihao Shen",
+          "Xuantong Liu",
+          "Weijian Luo",
+          "Tianyang Hu",
+          "Yuan Yao"
+        ],
+        "published": "2026-11-30T15:52:33Z",
+        "updated": "2026-11-30T15:52:33Z",
+        "abstract": "Vision-language models (VLMs) increasingly make action-level decisions in robotic manipulation, requiring them to translate task understanding into motion a specific robot can follow. While closed-loop rollouts test this capability directly at steep API and simulation cost, existing offline benchmarks evaluate only subsets of object and part grounding, interaction selection, spatial goal grounding, action sequencing, and action quality, leaving open how well a VLM integrates them in one complete plan. We introduce VirtualRoboBench (VRBench), an offline benchmark designed to comprehensively evaluate a VLM's robotic manipulation capability through a single task: action-level manipulation planning. From initial calibrated multi-view RGB observations, the robot state, and an instruction, a VLM predicts a 6-DoF end-effector trajectory with gripper and contact events across 50 RoboCasa tasks. VRBench checks stage regions, poses, events, and ordering, and evaluates action quality via kinematic tracking and collision risk. Evaluating nine frontier VLMs reveals that robot tracking and collision constraints uncover critical motion failures missed by task-level checks alone, while closed-loop validation confirms strong correlation with task success ($ρ=1.00, r=0.93$) using 97.3% fewer uncached tokens, 98.1% lower API costs, 90.8% less API time, and 89.6% less total evaluation time per task on average."
+      },
+      "hash": "7594d0cea9a9225c1799e8e12b9d36cd96c7f55779042362891b0861d00b7b1a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41490": {
+      "entry": {
+        "arxiv_id": "2611.41490",
+        "version": 1,
+        "title": "RTLuminate: Illuminating RTL Code Generation with Assertion Feedback",
+        "authors": [
+          "Arash Ardakani",
+          "Yujing Wang",
+          "Ryan Eun",
+          "John Wawrzynek"
+        ],
+        "published": "2026-11-30T16:04:09Z",
+        "updated": "2026-11-30T16:04:09Z",
+        "abstract": "Open-source small language models (SLMs) enable local deployment, customization, and cost-effective RTL generation while preserving the confidentiality of sensitive hardware designs. Despite these advantages, open-source SLMs generally lag behind frontier proprietary large language models (LLMs) in generating functionally correct RTL. To narrow this performance gap, we introduce RTLuminate, a reference-assisted framework that leverages assertion-based verification feedback to iteratively refine SLM-generated RTL without fine-tuning. RTLuminate employs an open-source assertion mining tool to extract behavioral properties from trusted reference simulation traces. However, the mined assertions and their failure reports are often difficult to interpret and provide limited actionable guidance for RTL refinement. To address this challenge, RTLuminate uses the same open-source SLM employed for RTL generation to interpret assertion failures, summarize the underlying behavioral discrepancies, and then generate actionable feedback for subsequent refinement iterations. We evaluate RTLuminate on two established RTL generation benchmarks, VerilogEval-Human v2 and RTLLM v2.1 using open-source SLMs ranging from 1.3B to 14B parameters. With the proposed iterative refinement approach, RTLuminate improves problem pass rates by up 34.6 percentage points on VerilogEval-Human v2 and by up to 22.0 percentage points on RTLLM v2.1 across various open-source SLMs. These results demonstrate the potential of assertion-guided feedback to improve the functional correctness of RTL generated by open-source SLMs."
+      },
+      "hash": "ef239b9ef2b56ddbd22d0d7f65e5ab55388084cd19d3856032fbb58ffdafad02",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41501": {
+      "entry": {
+        "arxiv_id": "2611.41501",
+        "version": 1,
+        "title": "C2FT: Enhancing Fine-Grained Perception in MLLMs via Confuse-then-Contrast Fine-Tuning",
+        "authors": [
+          "Shaoxuan He",
+          "Benlei Cui",
+          "Shikai Qiu",
+          "Yuwen Zhai",
+          "Hui Xue",
+          "Longtao Huang",
+          "Jingqun Tang",
+          "Haiwen Hong"
+        ],
+        "published": "2026-11-30T16:07:25Z",
+        "updated": "2026-11-30T16:07:25Z",
+        "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated remarkable capabilities, yet they frequently struggle with fine-grained visual perception, often suffering from hallucinations when faced with visually similar but semantically distinct instances. A major underlying cause is the conventional single-sample Supervised Fine-Tuning (SFT) paradigm, which isolates training instances and limits the model's ability to explicitly learn subtle discriminative boundaries. To address this, we propose C2FT, a novel Confuse-then-Contrast Fine-Tuning framework that enhances fine-grained perception by shifting from independent supervision to joint supervision. Specifically, C2FT assesses the MLLM's internal uncertainty to dynamically mine model-specific semantic confusions, subsequently constructing challenging multi-image groups comprising hard positive and hard negative samples. By interleaving these samples into a unified prompt, our approach forces the MLLM's internal attention mechanisms to cross-reference images and explicitly capture localized visual discrepancies. Extensive experiments on both Fine-Grained Visual Classification (FGVC) and visual question answering (VQA) benchmarks demonstrate the effectiveness of C2FT. For instance, on the Qwen3-VL-4B model, our approach achieves an average improvements of 3.87% and 4.35% points over standard SFT and GRPO baselines, respectively."
+      },
+      "hash": "303e4acbe20c6f21bda2ca0e96da01c0d29a7a2d00ff609ec1258fb62f818ade",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41523": {
+      "entry": {
+        "arxiv_id": "2611.41523",
+        "version": 1,
+        "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+        "authors": [
+          "Yide Tao",
+          "Yichen Liu",
+          "Weize Cai",
+          "Maple Shao",
+          "Matthew Willaton",
+          "Mehrtash Harandi",
+          "Hai L. Vu",
+          "Yongqi Dong"
+        ],
+        "published": "2026-11-30T16:15:12Z",
+        "updated": "2026-11-30T16:15:12Z",
+        "abstract": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes."
+      },
+      "hash": "20bd201fa3eb8ad8e116f55229a86cce6d30815b9844c33f1b4f18e6a28b442f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41579": {
+      "entry": {
+        "arxiv_id": "2611.41579",
+        "version": 1,
+        "title": "DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion",
+        "authors": [
+          "Hyoungseo Son",
+          "Seungmoon Song"
+        ],
+        "published": "2026-11-30T16:37:50Z",
+        "updated": "2026-11-30T16:37:50Z",
+        "abstract": "Neuromechanical simulation can advance research in human biomechanics and motor control, but detailed models remain computationally expensive. We present DiffNeuSim, a GPU-accelerated differentiable simulator of full-body musculoskeletal dynamics with 356 Hill-type muscles, elastic tendons, skeletal dynamics and ground contact. Across 4,096 parallel worlds, one RTX 4090 runs simulations at approximately 8,800 times real time in aggregate, or 3,800 times with gradients. We used a common gradient-based policy learning algorithm and neural network architecture across all muscle-driven tasks. Imitation policies learned diverse recorded motions from scratch within minutes, and generalist imitation achieved 93.5% success in 14.2 min, surpassing a model-free reinforcement learning benchmark with an estimated 1,300-fold training speedup while matching its tracking accuracy. Walking and running emerged within about 18-30 min without prescribed gait patterns or engineered control structures, enabling an LLM-assisted search of 42 reward settings within half a day. Predictive locomotion reproduced human-like walking kinematics, kinetics and muscle activations, a U-shaped walking cost-of-transport curve, and near-human optimal walking and energetic crossover speeds. Comparisons with rigid-tendon models highlighted the importance of modelling tendon elasticity for predicting walking gait, sprinting speed and jumping height. DiffNeuSim provides an open-source framework for investigating the biomechanical and neural mechanisms of human movement.",
+        "comment": "25 pages, 5 figures. Project page: https://diffneusim.neumove.org/"
+      },
+      "hash": "7da387197a767756d1b0b6e47b179e627d9bb49d3561b833e6237626e9ed4598",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41591": {
+      "entry": {
+        "arxiv_id": "2611.41591",
+        "version": 1,
+        "title": "MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes",
+        "authors": [
+          "Yilin Yang",
+          "Tinaz Bhutta",
+          "Vishal Busa",
+          "Zhenghui Guo",
+          "Nicholas C. Wlezien",
+          "Armaan Amatya",
+          "Omprakash Gnawali",
+          "Chengming Zhang",
+          "Jivan Lamichhane"
+        ],
+        "published": "2026-11-30T16:42:29Z",
+        "updated": "2026-11-30T16:42:29Z",
+        "abstract": "BACKGROUND Evaluating hospital care requires identifying clinical issues amid evolving patient conditions, clinical decisions, and team interactions. Current video description and question- answering benchmarks do not test whether models can independently recognize these issues across the entire episode of care. METHODS We introduce MedSceneBench, a clinician-annotated benchmark containing 306 clips and 795 clinical issues from 151 medical drama episodes. Each issue was assigned to one of four categories: efficiency, ethical violations, breaches of standards of care, and patient outcomes. We tested 10 open-source models on their ability to identify clinical issues and to report the category, time interval, and explanation for each. We compared complete-episode input (Direct-Full) with Caption-Memory-20m, which inputs the videos to the models in 20-minute segments. Detection F1 measured category and time matching. BERTScore and a large language model judge measured agreement with clinician explanations. RESULTS All 10 models completed Direct-Full, and five completed Caption-Memory-20m. The highest detection Macro-F1 was 0.58% with Direct-Full and 1.07% with Caption-Memory-20m. Across both settings, models matched 52 of 795 distinct annotated issues. The judge scored 50 of 53 matched explanations 0 or 1 on a 0-3 scale. With incomplete runs scored as zero, caption memory improved Macro-F1 for one of the 10 models. CONCLUSIONS MedSceneBench tests clinical issue discovery, temporal localization, and explanation within hospital narratives. The evaluated models missed most annotated issues and often described a different issue even when the category and time matched."
+      },
+      "hash": "5603b4e0b83e66e8efb73a76bb3018061819f32f07a4aa62a64c93f019f2424f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41643": {
+      "entry": {
+        "arxiv_id": "2611.41643",
+        "version": 1,
+        "title": "HoloMotion-2 Technical Report",
+        "authors": [
+          "Liu Liu",
+          "Xihan Ma",
+          "Lulu Cao",
+          "Xuyuan Miao",
+          "Bo Zhang",
+          "Zhengchen Wu",
+          "Min Du",
+          "Kaihui Wang",
+          "Yucheng Wang",
+          "Zhizhong Su"
+        ],
+        "published": "2026-11-30T17:05:10Z",
+        "updated": "2026-11-30T17:05:10Z",
+        "abstract": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon."
+      },
+      "hash": "7652c700495497cd5c63aff4f9e838b94df2cdcfecec3d31303a9668d354fc98",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41695": {
+      "entry": {
+        "arxiv_id": "2611.41695",
+        "version": 1,
+        "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+        "authors": [
+          "Runyu Chen",
+          "Peiwei Lin",
+          "Gaohui Liang",
+          "Li Luo",
+          "Liang Fan",
+          "Rongxin Gao",
+          "Xiaotong Tu",
+          "Yue Huang",
+          "Yuzhi Huang",
+          "Xinghao Ding",
+          "Kairun Wen"
+        ],
+        "published": "2026-11-30T17:31:44Z",
+        "updated": "2026-11-30T17:31:44Z",
+        "abstract": "Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at the moment a question is asked. We introduce Dynamics-Claw, an agentic framework for streaming video understanding in the physical 4D world. Its core is an event-and-object-aware 4D state graph, in which persistent object identities link time-scoped spatial states, interaction events, and supporting evidence; the graph serves as structured context for the agent. A harness coordinates two loops around a frozen vision-language model: the observation loop binds interaction events to tracked objects and updates their states as the stream arrives, while the query loop lets the agent call graph operators to retrieve, compute, and verify the states required by each question. We evaluate Dynamics-Claw on UCS-Bench, OVO-S-Bench, and Beyond3D against streaming, spatial, and retrieval-based memories. It achieves the best overall accuracy on all three benchmarks, and ablations show that state-graph access, event processing, and graph-operator readout each contribute.",
+        "comment": "29 pages, including 19 pages of supplementary material. Project website: https://dynamics-claw.pages.dev/"
+      },
+      "hash": "1752326489dc5733c47606c20ac5b3e0366a350a8e53be0bf3c7257b219f4ede",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41711": {
+      "entry": {
+        "arxiv_id": "2611.41711",
+        "version": 1,
+        "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+        "authors": [
+          "Jiho Choi",
+          "Inha Kang",
+          "Seojeong Park",
+          "Seungjun Yu",
+          "Hyunjung Shim"
+        ],
+        "published": "2026-11-30T17:40:11Z",
+        "updated": "2026-11-30T17:40:11Z",
+        "abstract": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative question answering, they can still fail when judging standalone claims. We investigate this discrepancy through representation probing and score decomposition. Although temporal information is partially accessible in hidden states, standalone judgment scores primarily reflect event-content consistency. Within a video, order preferences remain weak. Across videos, variation in shared score offsets further obscures temporal differences. To address this limitation, we introduce TemporalJudge, a framework that derives temporal supervision from self-generated, content-preserving comparisons. Using confidence-filtered descriptions of chronological segments, we construct true claims and reordered negatives that share identical event descriptions. Comparing these claims within each video mitigates the influence of shared score offsets and directly supervises temporal order. A complementary content anchor helps preserve sensitivity to errors in event content. Training requires no human-annotated claims or temporal labels, while inference evaluates each claim independently. Evaluated across multiple video LLMs and benchmarks, TemporalJudge consistently improves the judgment of temporal relations. These gains also transfer to coarse temporal localization and connective-based temporal claims."
+      },
+      "hash": "d72ebc970d2e3974ddcb8fe9632b275434d0816efe6eb1fbb0221bdbaefc3bcb",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41732": {
+      "entry": {
+        "arxiv_id": "2611.41732",
+        "version": 1,
+        "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
+        "authors": [
+          "Haotian Xiang",
+          "Heng Zhang",
+          "Ping Xu",
+          "Qin Lu"
+        ],
+        "published": "2026-11-30T17:45:45Z",
+        "updated": "2026-11-30T17:45:45Z",
+        "abstract": "Personalized federated fine-tuning of large language models calls for adaptation to heterogeneous client tasks together with reliable uncertainty estimates under limited local data. Existing personalized federated low-rank adaptation (LoRA) methods expose only a single level of cross-client locality, average the LoRA factors $A$ and $B$ identically despite their structural asymmetry, and return point estimate adapters whose predictions remain poorly calibrated. To address these limitations, we propose FLAME, a Federated Laplace-Aligned Mixture of Experts whose three design choices are each grounded in the geometry of the learned parameter space. To capture hierarchical locality across client adaptations, FLAME jointly routes among self, intra-cluster, and cross-cluster experts, with the trainable individual expert active in every forward pass. To resolve the LoRA basis ambiguity that Euclidean aggregation introduces, FLAME aligns the input-side factor $A$ on the Grassmann manifold and keeps the output-side factor $B$ in Euclidean space, where the entry-level task-specific signals live. For calibrated per-client predictive distributions, FLAME fits a local post-hoc Kronecker-factored Laplace posterior over each client's individual expert, leaving training and communication untouched. We further establish a non-asymptotic convergence guarantee for FLAME and show that the Grassmannian aggregator tightens the aggregation-drift more than Euclidean averaging. Experimental results across $12$-client MCQA classification benchmark and $8$-client FLAN NLG benchmarks spanning IID, cross-dataset, and label-skew heterogeneity show that FLAME consistently improves both accuracy and calibration (ECE, NLL) over all baselines."
+      },
+      "hash": "b965caafadc59300c099013372cbf518c574efc2e21de98c2c8a76c0bb75b1e1",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41797": {
+      "entry": {
+        "arxiv_id": "2611.41797",
+        "version": 1,
+        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "authors": [
+          "Siyuan Hu",
+          "Haiwen Diao",
+          "Kairui Hu",
+          "Weichen Fan",
+          "Ziwei Liu"
+        ],
+        "published": "2026-11-30T18:21:28Z",
+        "updated": "2026-11-30T18:21:28Z",
+        "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+        "comment": "26 pages. Project page: https://vlm-as-policy.github.io/RoMA"
+      },
+      "hash": "d0ebf124db779997a1bf31dcd45b15836bce8e44607432ca198e42b3505693fd",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41807": {
+      "entry": {
+        "arxiv_id": "2611.41807",
+        "version": 1,
+        "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+        "authors": [
+          "Dimitrios Andreakis",
+          "Robert E. Blackwell",
+          "Anthony G. Cohn",
+          "Manolis Koubarakis"
+        ],
+        "published": "2026-11-30T18:24:02Z",
+        "updated": "2026-11-30T18:24:02Z",
+        "abstract": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (hereafter referred to as the COSIT-CD benchmark), we evaluate a 1-billion-parameter model (gemma-3-1b-it) to reverse-engineer its spatial learning mechanics. We discover that text-based small language models do not possess an inherent capacity for cardinal direction reasoning; rather, their spatial deduction relies heavily on discrete syntactic pattern matching. We demonstrate that while In-Context Learning and generic spatial datasets (StepGame) fail to bridge this reasoning gap, targeted weight updates can teach the model to correctly apply conflicting spatial rules and ignore irrelevant vocabulary. Ultimately, we define the \"Minimum Viable Dataset\", a rigorously curated framework designed to isolate the exact syntactic thresholds required for cardinal direction reasoning. By explicitly mapping these syntactic structures, our model trained on this dataset achieves 100.00% accuracy on the COSIT-CD benchmark, demonstrating that reliable, domain-specific spatial logic can be embedded directly into highly constrained architectures. All scripts, datasets, and experimental results are publicly available at our GitHub repository (https://github.com/EncodedMind/Can-Small-Language-Models-reason-about-cardinal-directions).",
+        "comment": "16 pages"
+      },
+      "hash": "b1699b52e02068264b39546e47f54d8e033a825771eb1db87ff4728f32c32aa0",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41822": {
+      "entry": {
+        "arxiv_id": "2611.41822",
+        "version": 1,
+        "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+        "authors": [
+          "Shuitsu Koyama",
+          "Hiroki Nishimaki",
+          "Koki Seno",
+          "Yusuke Takagi",
+          "Hina Kogure",
+          "Yuiga Wada",
+          "Shunya Nagashima"
+        ],
+        "published": "2026-11-30T18:28:05Z",
+        "updated": "2026-11-30T18:28:05Z",
+        "abstract": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic alignment or compositional reasoning. To address this, we propose Dahlia, a multimodal large language model (MLLM)-based automatic evaluation metric that calibrates MLLM score distributions using embedding-based audio-caption alignment features. Specifically, Dahlia combines an Audio-to-Caption Alignment (A2C-Align) module with score distribution encoding and blending, leveraging both MLLM-based reasoning and similarity-based cross-modal evidence. Across XACLE, RELATE, and Clotho, Dahlia achieves the best SRCC among the compared metrics on all three benchmarks."
+      },
+      "hash": "fee449e168a821266f297511a092260205b8dc9b7fc748d7a9f63b23b571bcfe",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41846": {
+      "entry": {
+        "arxiv_id": "2611.41846",
+        "version": 1,
+        "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+        "authors": [
+          "Zekai Li",
+          "Jiayi Yu",
+          "Jinlu Zhang",
+          "Leyao Wei",
+          "Xinze Liu",
+          "Zekun Qi",
+          "Yuxuan Wan",
+          "Luyang Niu",
+          "Sikai Liang",
+          "Ruixi Yu",
+          "Xuchuan Chen",
+          "Zhuo Cao",
+          "Dairu Liu",
+          "Yintianrun Zhang",
+          "YingSheng Zhang",
+          "He Wang",
+          "Yizhou Wang",
+          "Li Yi"
+        ],
+        "published": "2026-11-30T18:39:03Z",
+        "updated": "2026-11-30T18:39:03Z",
+        "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks."
+      },
+      "hash": "c14c2a6ee2c0c74434b7f983cc29a51c6f8a7d0dbd0f2c720b61573ed8e239b5",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41874": {
+      "entry": {
+        "arxiv_id": "2611.41874",
+        "version": 1,
+        "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+        "authors": [
+          "Ben Krause"
+        ],
+        "published": "2026-11-30T18:49:24Z",
+        "updated": "2026-11-30T18:49:24Z",
+        "abstract": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM."
+      },
+      "hash": "66f9708dfb0bd8915691dd4cfd1a2a30b27820caa1e9d81a493f76a37911041f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41884": {
+      "entry": {
+        "arxiv_id": "2611.41884",
+        "version": 1,
+        "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+        "authors": [
+          "Nasma Chaoui",
+          "Richard Khoury"
+        ],
+        "published": "2026-11-30T18:52:48Z",
+        "updated": "2026-11-30T18:52:48Z",
+        "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Our experiments involve eight LLMs and five encoders fine-tuned using a separate corpus of 938,484 labeled text samples. Under their respective evaluation protocols, Gemini achieves the highest LLM order-robust accuracy (93.53%), while CamemBERT achieves the highest encoder strict pairwise accuracy (72.45%). The two strategies exhibit complementary recognition patterns. Our analyses show that stronger preferences do not necessarily accompany higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly to regional lexical recognition. Moreover, identifying the relevant variants does not guarantee correct regional attribution. These findings motivate dedicated contrastive evaluation of regional linguistic knowledge beyond general multilingual capabilities. The methodology can be adapted to other linguistic varieties. The benchmark, code, and experimental results are publicly available on GitHub, and the benchmark and five fine-tuned classifiers are available on Hugging Face.",
+        "comment": "20 pages, 5 figures, 6 tables, 1 appendix. Benchmark, code, and results: https://github.com/chaouin/QFrBLiMa. Dataset and fine-tuned models: https://huggingface.co/collections/chaouin/qfrblima"
+      },
+      "hash": "c8ee2645b180c935662cb8d9f9b371880c70d4ec0e8bbb22e5bd2c77c574f913",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2611.41910": {
+      "entry": {
+        "arxiv_id": "2611.41910",
+        "version": 1,
+        "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+        "authors": [
+          "Chenchen Jing",
+          "Hongli Guo",
+          "Huarong Jia",
+          "Tianwei Bai",
+          "Che Sun",
+          "Yang Liu",
+          "Chunhua Shen"
+        ],
+        "published": "2026-11-30T18:59:51Z",
+        "updated": "2026-11-30T18:59:51Z",
+        "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+        "comment": "21 pages, 6 figures, Accepted to NeurIPS 2026"
+      },
+      "hash": "fde4470c15425429f83dfce63a684a249a0136ef5a8de75fb9168b03db3df274",
       "status": "queued",
       "attempts": 0,
       "error": null,
