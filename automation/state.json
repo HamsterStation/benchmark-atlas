@@ -8,13 +8,9 @@
     },
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
-      "successful_until": "2026-12-01T19:22:57Z",
-      "active": {
-        "since": "2026-11-24T19:22:57+00:00",
-        "until": "2026-12-03T00:32:26Z",
-        "start": 600
-      },
-      "last_completed_at": "2026-12-01T19:22:57Z"
+      "successful_until": "2026-12-03T00:32:26Z",
+      "active": null,
+      "last_completed_at": "2026-12-03T00:32:26Z"
     },
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
@@ -155890,7 +155886,7 @@
     "2611.41846": {
       "entry": {
         "arxiv_id": "2611.41846",
-        "version": 1,
+        "version": 2,
         "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
         "authors": [
           "Zekai Li",
@@ -155913,15 +155909,15 @@
           "Li Yi"
         ],
         "published": "2026-11-30T18:39:03Z",
-        "updated": "2026-11-30T18:39:03Z",
-        "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks."
+        "updated": "2026-12-01T18:54:50Z",
+        "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained. Yet for each new task, building the training pipeline for perception and control is still human engineering. We present Harness$^2$, in which a coding agent, guided by a single task-independent method note, automates this entire pipeline. In simulation, the agent builds the harness that a VLM deploys: a visuomotor skill for each stage that the VLM cannot control, learned from reinforcement-learning experts, and a visual localizer for each stage that it cannot perceive precisely. No task-specific prompting or human engineering is required. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks."
       },
-      "hash": "c14c2a6ee2c0c74434b7f983cc29a51c6f8a7d0dbd0f2c720b61573ed8e239b5",
-      "status": "awaiting_evidence",
+      "hash": "623c9d9d1a26e5b0a8aa0b941dd1ef80dd994c1adb2a22a537f0f19559cb8d11",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2611.41874": {
       "entry": {
@@ -159901,6 +159897,161 @@
         "comment": "Conference on Neural Information Processing Systems (NeurIPS) 2026. Project page: https://sreeharirajan.github.io/projects/ENACT/"
       },
       "hash": "3736f8b3c647006c5cec200b96a51a01dde3c8232e13f3dcdb5a55842ac0a511",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02259": {
+      "entry": {
+        "arxiv_id": "2612.02259",
+        "version": 1,
+        "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+        "authors": [
+          "Joshua Ward",
+          "Haoyuan Cheng",
+          "Yue Zhang",
+          "Guang Cheng"
+        ],
+        "published": "2026-12-01T17:25:19Z",
+        "updated": "2026-12-01T17:25:19Z",
+        "abstract": "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning. Privacy audits of tabular synthetic data, however, largely rely on Membership Inference Attacks (MIAs) that search for overly dense regions of the feature space. LLMs instead generate a table as text: they memorize the categorical values and digit patterns of their context and often reproduce them with small numeric perturbations, a signal that feature-space attacks can miss. We propose the String Likelihood Ratio Attack (String-LRA), a no-box MIA that targets string memorization and perturbation in LLM-generated tabular data. String-LRA uses character and digit Witten-Bell Character Tries fit on a reference sample to estimate a likelihood ratio that weighs whether the values of a synthetic row were reproduced from a target record, exactly or within a neighborhood of its numeric strings, or drawn from the population by chance. In a benchmark of nine generators and 34 datasets, String-LRA outperforms existing string-space attacks and the strongest corresponding baseline among ten feature-space attacks for AUC on every generator. In ablations, we find that String-LRA is insensitive to hyperparameters, needs only a small reference sample to achieve most of its advantage and runs in about a second of CPU time, is model agnostic, and, at the shadow budget we test, matches shadow-model attacks that assume generator access and a much greater computational budget. We further use String-LRA to show that LLMs behaviorally differ in whether they copy values exactly or perturb them, and that many common defenses offer little protection against the attack."
+      },
+      "hash": "65c76f9362dc0d7d4d8f0cfa506cad084bab1d138fc31cf9fba301c80b56ae55",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02269": {
+      "entry": {
+        "arxiv_id": "2612.02269",
+        "version": 1,
+        "title": "Minimum-Sufficient Decoding for Hallucination Mitigation in Audio-Visual LLMs",
+        "authors": [
+          "Fuyao Zhang",
+          "Wei Yang Bryan Lim"
+        ],
+        "published": "2026-12-01T17:29:53Z",
+        "updated": "2026-12-01T17:29:53Z",
+        "abstract": "Audio-visual large language models answer every question under the joint audio-visual condition, even when the question is answerable from audio alone or from video alone. We characterize the resulting failure as a modality-condition mismatch: a condition broader than necessary admits surplus-modality interference, whereas a condition reduced too aggressively causes joint-relation loss. Because the two failures call for opposite interventions, a fixed conditioning policy cannot avoid both. We propose Minimum-Sufficient Decoding (MSD), a training-free framework that chooses the modality condition supplied to the final answer generation pass of a single frozen model. MSD first estimates a model-induced belief over the question's modality requirement, then applies an asymmetric risk rule that keeps the joint condition whenever reduction is judged unsafe. When reduction is admissible, MSD selects an approximately minimum-sufficient condition from audio-only, video-only, and joint candidates, and rejects audio-only choices that the backbone cannot support reliably. MSD adds no trainable parameters, never combines or edits answer token logits, and costs two constrained single-token passes on top of one ordinary generation pass. Across three frozen audio-visual backbones and two hallucination benchmarks, MSD raises overall accuracy over Full-AV decoding by up to 12.2 points on CMM and 9.2 points on AVHBench and outperforms the strongest inference-time baseline on every backbone-benchmark pair."
+      },
+      "hash": "5da54c0587c3deacfe320d62998e7e03347e1b23ce47c2485e9707c826f0693c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02318": {
+      "entry": {
+        "arxiv_id": "2612.02318",
+        "version": 1,
+        "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+        "authors": [
+          "Leonardo Bruscagini de Lima",
+          "Jorge Valverde-Rebaza",
+          "Alexandre de Barros Barreto",
+          "Yuzo Iano"
+        ],
+        "published": "2026-12-01T17:52:02Z",
+        "updated": "2026-12-01T17:52:02Z",
+        "abstract": "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This paper investigates this challenge through AETHON, a deterministic pre-inference middleware combining rule-based detection with a calibrated TF-IDF/logistic-regression classifier. We extend the analysis of a previously reported experimental evaluation comprising 546 training prompts, 116 calibration prompts, and 7,064 external observations across four benchmarks, without introducing new model inference or experimental runs. Despite achieving an AUROC of 0.9515 on validation data, the detector exhibited substantial degradation under distribution shift, reaching an external macro AUROC of 0.5500. At the selected operating threshold, AETHON achieved a dataset-macro true-positive rate of 0.8098, accompanied by a false-positive rate of 0.6924. Moreover, 69.9% of benign NotInject prompts were incorrectly rejected, while the heuristic layer provided no additional detections beyond the supervised classifier. By distinguishing dataset-macro from pooled evaluation, examining the contribution of individual detection layers, and characterizing threshold-transfer failures, this study exposes critical limitations of conventional guardrail evaluation. The findings establish practical requirements for calibration governance, false-positive control, and reproducible security assessment, positioning AETHON as an efficient and auditable experimental framework while demonstrating why deployment readiness cannot be inferred from computational efficiency or in-domain detection performance alone.",
+        "comment": "Accepted for publication in proceedings of the: \\textit{Brazilian Technology Symposium} (BTSym 2026). Access the research repository: https://github.com/leobrusc/aethon_repo"
+      },
+      "hash": "d077ea49fc821afa2487cb168b022c266a8bcf1d2343d620391dca76bad56917",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02323": {
+      "entry": {
+        "arxiv_id": "2612.02323",
+        "version": 1,
+        "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+        "authors": [
+          "Matheus V. Todescato",
+          "Galadrielle Humblot-Renaux",
+          "Thomas B. Moeslund",
+          "Joel L. Carbonera"
+        ],
+        "published": "2026-12-01T17:55:17Z",
+        "updated": "2026-12-01T17:55:17Z",
+        "abstract": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work instead leverages information from the entire unlabeled test set to improve predictive performance - this is known as transduction. However, existing zero-shot transductive approaches such as GTA-CLIP, ADAPT, and ZLaP were developed under the closed-set assumption that all test samples belong to a known class. This work is the first to consider the more challenging yet more realistic scenario in which zero-shot transductive inference is performed in an open-set setting, with out-of-distribution (OOD) samples contaminating the test set. We investigate the open-set robustness of transductive classifiers, revealing large performance differences. Since no existing approach provides an explicit OOD detection mechanism, we propose TACO (Transductive Anchor-based CLIP for OOD detection), a versatile framework that can be integrated with existing transductive classifiers. TACO consistently boosts OOD detection performance by a large margin, especially when committing to a specific detection threshold. We validate TACO across a wide range of benchmarks, showing the strong potential of transductive OOD detection. Code is available at github.com/mvtodescato/TACO."
+      },
+      "hash": "d0df9dcc6c1fa4653d72cd1a0f389f5d49722b6659334bdf8134d4665d28859b",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02359": {
+      "entry": {
+        "arxiv_id": "2612.02359",
+        "version": 1,
+        "title": "Ocula: Active Sparse Perception Makes Better Visual Encoders",
+        "authors": [
+          "Bixing Wu",
+          "Chenghan Yang",
+          "Lihe Yang",
+          "Yujia Zhang",
+          "Xiaoyang Wu",
+          "Hengshuang Zhao"
+        ],
+        "published": "2026-12-01T18:13:40Z",
+        "updated": "2026-12-01T18:13:40Z",
+        "abstract": "Human vision builds a rich understanding of the world by gathering detail as we direct our gaze over time. Yet typical visual encoders that process video as uniform dense grids must trade off spatial resolution, sampling frequency, and temporal span. We explore active sparse perception, in which a visual encoder uses its own sparse observations to guide spatial sampling of the next input. Our prototype, Ocula, implements this principle through learned gaze. This gaze-guided foveated sampling preserves fine detail near the gaze and coarse coverage of the full frame under a fixed patch budget. The encoder's visual outputs form a question-independent representation reused across subsequent queries. At matched input-patch and LLM visual-token budgets, Ocula outperforms sparse uniform encoding on six of eight video QA benchmarks. On Perception Test, it scores 68.53% versus 69.05% for dense uniform encoding, with about 75% fewer input patches and LLM visual tokens. Together, these results support active sparse perception as a design principle: learned gaze helps visual encoders retain useful evidence for downstream understanding. Our project page is available at https://ocula-asp.github.io/.",
+        "comment": "Project page: https://ocula-asp.github.io/"
+      },
+      "hash": "de1165683f2c73ec1d9779f4192a2a3757f07f183d348fec600f22362688c493",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02419": {
+      "entry": {
+        "arxiv_id": "2612.02419",
+        "version": 1,
+        "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+        "authors": [
+          "Tinghan Ye",
+          "Pascal Van Hentenryck"
+        ],
+        "published": "2026-12-01T18:53:13Z",
+        "updated": "2026-12-01T18:53:13Z",
+        "abstract": "Predict-then-optimize maps a forecast to a decision, and the lowest prediction loss does not always yield the lowest decision cost. Much decision-relevant context arrives as text, such as news, customer reviews, and vulnerability reports. Embedding models and LLMs convert this text into features or direct forecasts. Text-aware forecasting benchmarks evaluate the forecast itself, so they cannot show whether text improves the decision made from it. This paper introduces TextPredOpt, a testbed that closes this gap by evaluating both the forecast and the decision. TextPredOpt pairs five decision tasks with fixed optimizers and an evaluator of prediction loss and regret, and its synthetic task has a known ground-truth extraction. The evaluation compares TF-IDF, two sentence embeddings, and four LLMs as feature extractors under linear and boosted-tree predictors, and the four LLMs as direct forecasters. On the synthetic task, the LLM-extracted fields lower regret by 8% to 24% under boosted trees, against 26% for the ground-truth extraction, and raise it by 3% to 6% under a linear predictor. On the real-data tasks, no text representation or LLM extraction significantly lowers regret. Under the linear predictor, nearly every text method lowers mean regret on vulnerability patching, by up to 16%, and extraction with three of the four LLMs lowers it on retail assortment by 6% to 14%. There, the two sentence embeddings lower prediction loss yet raise regret by 22% and 61%. Including the optimization structure in the extraction prompt brings no consistent gain, and zero-shot direct forecasts generally raise regret above the no-text baseline of either predictor. These results motivate training text representations and LLM forecasters directly on decision cost, and TextPredOpt provides the decision tasks, data pipelines, and evaluation code for developing and comparing them."
+      },
+      "hash": "cde6d146feebff2933cdbddc5a7fb7a472e0c0c2774b93433047628e72e92123",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.02434": {
+      "entry": {
+        "arxiv_id": "2612.02434",
+        "version": 1,
+        "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+        "authors": [
+          "Nicole Wang",
+          "Zhanhao Liang",
+          "Xingjian Leng",
+          "Liang Zheng"
+        ],
+        "published": "2026-12-01T18:58:35Z",
+        "updated": "2026-12-01T18:58:35Z",
+        "abstract": "Recent improvements in the coding ability of language models have made code an emerging paradigm for image generation: the model writes a program, and a renderer turns it into an image. We benchmark frontier and open-weight LLMs on code-based image generation (CIG) and ask two further questions: 1) can open-source LLMs learn this capability from stronger models through post-training, and 2) does having a program enable a better reward for training? To answer them, we post-train open-source LLMs in two stages: distillation with supervised fine-tuning from a mixture of stronger teachers, then reinforcement learning with GRPO. We compare rewards that differ only by what the judge is shown: the image, the program, or both. We find that 1) after post-training, our model, Pictor-27B, matches or beats its teacher mix on GenEval2 and PRISM-Bench. 2) The program does enable a better reward: the model trained with the judge shown both image and program gains 18.0 GenEval2 GM points over its base model, against 15.5 for the program alone and 14.3 for the image alone. People also prefer its images to those of the image-only model. We analyse why. The image alone does not show what a shape is meant to be, and the program alone does not show whether it is visible in the render. Shown both, the judge can verify the intent of the program against the rendered image. Code, data and models are available at https://codeimagegen.github.io.",
+        "comment": "Project page: https://codeimagegen.github.io"
+      },
+      "hash": "f13f84773fcf25a5a30aaa0b62ff2f1d7d79cd09025db989e29b9e8faf758486",
       "status": "queued",
       "attempts": 0,
       "error": null,
