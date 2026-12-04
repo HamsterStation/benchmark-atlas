@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.03266",
+  "arxivId": "2612.03266",
+  "version": 1,
+  "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+  "paperUrl": "https://arxiv.org/abs/2612.03266v1",
+  "assessedAt": "2026-12-04T03:15:53Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "1d13e37e4ff7098259a95aec404049335164037a9a45f6aa6671d75fdeaeb74a",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "excluded",
+  "score": 9,
+  "scoreMax": 11,
+  "reasons": [
+    "医学、生物医学或临床专题，超出当前 Agent 与通用模型评测方向"
+  ],
+  "missingSignals": [
+    "描述任务、问题或评测环境",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "benchmark_contribution",
+      "label": "明确提出新的评测资料或框架",
+      "weight": 3,
+      "excerpt": "We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verified stages: evidence acquisition, source-grounded documentation, decision commitment, and persisted order-ledger state.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.03266v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "Evaluating six frontier models and three Qwen3.5-4B checkpoints reveals three systemic gaps: (1) Complete-chart shortcut vs. autonomous inquiry: frontier models saturate at 227--228/228 with pre-supplied labs, yet drop to 107--203/228 when choosing the initial test, span 2/10--9/10 in OpenEMR, and trail a zero-query prior (0.8060 vs. 0.5151--0.6705) on 300-patient eICU inquiry; (2) Unverified order mutation: on 16 standing-order patients, two 27B checkpoints modify 8/16 orders each, yet only 1/8 vs. 4/8 follow retrieving the new report while unretrieved runs cite stale values; and (3) Post-training decoupling: SFT raises 4B autonomous workup completion (153->162/228) while degrading complete-chart grading (162->154/228), with only 1 of 23 newly completed cases gaining both.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.03266v1"
+    },
+    {
+      "signal": "baseline_comparison",
+      "label": "报告基线或多个模型的评测",
+      "weight": 1,
+      "excerpt": "Evaluating six frontier models and three Qwen3.5-4B checkpoints reveals three systemic gaps: (1) Complete-chart shortcut vs. autonomous inquiry: frontier models saturate at 227--228/228 with pre-supplied labs, yet drop to 107--203/228 when choosing the initial test, span 2/10--9/10 in OpenEMR, and trail a zero-query prior (0.8060 vs. 0.5151--0.6705) on 300-patient eICU inquiry; (2) Unverified order mutation: on 16 standing-order patients, two 27B checkpoints modify 8/16 orders each, yet only 1/8 vs. 4/8 follow retrieving the new report while unretrieved runs cite stale values; and (3) Post-training decoupling: SFT raises 4B autonomous workup completion (153->162/228) while degrading complete-chart grading (162->154/228), with only 1 of 23 newly completed cases gaining both.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.03266v1"
+    },
+    {
+      "signal": "scale_or_coverage",
+      "label": "给出任务规模或覆盖范围",
+      "weight": 1,
+      "excerpt": "We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verified stages: evidence acquisition, source-grounded documentation, decision commitment, and persisted order-ledger state.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.03266v1"
+    },
+    {
+      "signal": "resource_link",
+      "label": "材料中提供代码或数据链接（未核验内容）",
+      "weight": 2,
+      "excerpt": "https://github.com/Daerwang2020/DoctorGym",
+      "source": "arxiv_comment",
+      "sourceUrl": "https://arxiv.org/abs/2612.03266v1"
+    }
+  ],
+  "resourceCandidates": [
+    "https://github.com/Daerwang2020/DoctorGym",
+    "https://huggingface.co/datasets/Ziqianwwww/DoctorGym"
+  ],
+  "declaredVenue": "14 pages (8-page main text + 6-page appendix). Code: https://github.com/Daerwang2020/DoctorGym ; Dataset: https://huggingface.co/datasets/Ziqianwwww/DoctorGym",
+  "venueVerified": false,
+  "qualityVerified": false
+}
