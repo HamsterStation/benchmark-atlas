@@ -8,13 +8,9 @@
     },
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
-      "successful_until": "2026-12-04T03:14:40Z",
-      "active": {
-        "since": "2026-11-27T03:14:40+00:00",
-        "until": "2026-12-05T10:45:37Z",
-        "start": 600
-      },
-      "last_completed_at": "2026-12-04T03:14:40Z"
+      "successful_until": "2026-12-05T10:45:37Z",
+      "active": null,
+      "last_completed_at": "2026-12-05T10:45:37Z"
     },
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
@@ -163555,6 +163551,258 @@
         "abstract": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly challenges both capabilities. Using the PunctumOmni dataset, we also develop PunctumOmni models through supervised fine-tuning (SFT) of Qwen2.5-Omni, Qwen3-Omni, and MiniCPM-o-4.5, and reinforcement learning (RL) of Qwen2.5-Omni, improving temporal evidence grounding and joint answer--evidence performance. On PunctumOmni-Bench, our Qwen2.5-Omni-based PunctumOmni model trained with SFT followed by RL achieves 38.02% mIoU, improving temporal evidence grounding by 29.93 percentage points over the base model and surpassing Gemini-2.5-Pro and Gemini-3.5-Flash by 13.41 and 5.27 percentage points, respectively. Extensive evaluations on external benchmarks demonstrate temporal grounding transfer and gains in answer accuracy. PunctumOmni-Bench remains challenging, with the best evaluated model achieving only 38.02% mIoU."
       },
       "hash": "5e2aae9d2cb40b835cda24f76517faca0afca5e56064eba0ab52bac092d26271",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05871": {
+      "entry": {
+        "arxiv_id": "2612.05871",
+        "version": 1,
+        "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
+        "authors": [
+          "Fan Yang",
+          "Yipu Wang",
+          "Han Wang",
+          "Shurong Zheng",
+          "Zhaowen Li",
+          "Yidong Ma",
+          "Jiang Shao",
+          "Hao Wu",
+          "Chaoyang Zhao",
+          "Ming Tang",
+          "Feng-Long Xie",
+          "Xu Tang",
+          "Feilong Chen",
+          "Xiaolong Zheng",
+          "Jinqiao Wang"
+        ],
+        "published": "2026-12-03T15:07:18Z",
+        "updated": "2026-12-03T15:07:18Z",
+        "abstract": "Embodied spatial reasoning requires vision-language models to interleave language with visual grounding primitives such as points, boxes, and trajectories. Autoregressive decoding produces these primitives one coordinate at a time, so each coordinate is committed before the rest of its primitive has been modeled and decoding steps grow with primitive length. Recent methods let these coordinates attend to each other by editing the attention mask. Hybrid backbones such as Qwen3.5, however, interleave gated linear-attention layers with full attention at a 3:1 ratio, and the linear-attention layers carry a recurrent state rather than an attention matrix, so mask editing leaves three quarters of the layers causal. We present GenesisPi, 4B, 9B, and 27B embodied spatial reasoning models built on Qwen3.5. Its Primitive Bidirectional Attention (PBA) edits the mask in full-attention layers and, in Gated DeltaNet layers, rewrites the query of each coordinate position so that it exactly reads the state at the end of its primitive, with no additional parameters or extra recurrent pass. All coordinates of a primitive are then predicted in one parallel step. To unify tasks with different output formats, Spatial Multi-Teacher On-Policy Distillation (Spatial MOPD) first transfers localization knowledge from a grounding teacher through a forward-KL warm-up, then distills task-specialized teachers into one student on its own rollouts. For the 4B model, PBA reduces generation time from 320 ms with autoregressive coordinate decoding to 110 ms (2.9 times) while improving ScanRefer and RefSpatial-Bench by 4.4 and 7.0 points, and extending bidirectionality to linear-attention layers adds 1.3 and 3.5 points over mask editing alone. GenesisPi-27B averages 79.0 across ten spatial understanding and reasoning benchmarks, 6.1 points above GPT 6 Astra."
+      },
+      "hash": "c4feed56c8ef008c31a7e167abbc87c6844b8811bd464f69b119e43c65aae10f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05872": {
+      "entry": {
+        "arxiv_id": "2612.05872",
+        "version": 1,
+        "title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
+        "authors": [
+          "Yunhao Bai",
+          "Zhongwei Qiu",
+          "Guangyu Guo",
+          "Wenqi Zhong",
+          "Juntao Jiang",
+          "Qinji Yu",
+          "Tony C. W. Mok",
+          "Ling Zhang",
+          "Yan Wang"
+        ],
+        "published": "2026-12-03T15:07:45Z",
+        "updated": "2026-12-03T15:07:45Z",
+        "abstract": "Decision models map inputs and predefined options directly to probabilities in a single pass, offering sub-second responses for time-critical clinical care. Yet existing benchmarks largely evaluate disconnected tasks on isolated text or images, obscuring whether single-pass scoring sustains calibrated probabilities across linked encounters and how visual evidence propagates to risk estimates. We introduce MedDM-Bench, linking chest radiographs and clinical records within explicit time windows across 7,515 emergency and inpatient encounters (10,021 records) and 14 finding, risk, and visit-attribute tasks. Auditing three decision models against six general and medical generative vision-language models (VLMs) yields three key insights: (1) Deployed latency and raw scale vs. calibrated discrimination: under official APIs, the leading decision model delivers $10\\times$ lower direct-query latency, highest AUROC point estimates on 6/8 radiographic findings, and lower raw Brier error on all 4/4 balanced risk cohorts, whereas the top generative VLM attains higher risk AUROC and lower Brier error after patient-grouped calibration (holding under 5% prior-odds sensitivity); (2) Reader vs. downstream dependence: modular text-mediated pipelines show that while direct image encoding leads on finding detection (7/8 point estimates), downstream model choice---largely constant scale offsets---dominates probability variance in clinical risk prediction; and (3) Fragility under missing visual content and report conflict: blank gray images trigger opposite certainty shifts between JEV-1.14 and GPT-6.1-sol, unmarked conflicting reports invert non-device finding AUROC below 0.50, and answer confidence filters review errors far more reliably than stated sufficiency.",
+        "comment": "38 pages, including appendices. Code: https://github.com/byhwhite/MedDM-Bench"
+      },
+      "hash": "7182d5e613685e84eed4966c314c7105d020d8752418517efec64d5c1a8a1b49",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05958": {
+      "entry": {
+        "arxiv_id": "2612.05958",
+        "version": 1,
+        "title": "Tracing Perceptual Transfer in Vision-Language Models via Model Merging",
+        "authors": [
+          "Jiashu Li",
+          "Tianyu Gao",
+          "Qinglong Liu",
+          "Jinping Wang",
+          "Zimin Xia",
+          "Maolin Wang",
+          "Ye Wei",
+          "Zhiqiang Gao"
+        ],
+        "published": "2026-12-03T15:48:05Z",
+        "updated": "2026-12-03T15:48:05Z",
+        "abstract": "Despite recent progress in visual mathematical reasoning, perception remains a major bottleneck for Vision-Language Models (VLMs). However, it remains unclear where perceptual transfer occurs within the visual hierarchy of VLMs and how its representational and functional effects vary across layers. To investigate this question, we use model merging as a tool and apply it to the perception modules of VLMs, while keeping the language model frozen, allowing us to understand how perceptual transfer occurs across layers. Across multiple VLMs, this intervention yields gains on several visual mathematical reasoning benchmarks (MathVista, MathVerse, MathVision), providing evidence that perceptual capabilities can be transferred without modifying the LLM. To understand where these gains arise, we further analyze perceptual transfer across the visual hierarchy. Layer-wise probing shows that primitive geometric attributes become linearly accessible relatively early in the visual hierarchy, whereas relation-sensitive information becomes more prominent in intermediate layers. We further perform backward and forward layer replacement to examine the functional effects of perceptual transfer. Removing merged parameters from intermediate layers causes the largest performance degradation, while inserting them into the base model yields the largest performance gains in the same layers. Together, these complementary analyses reveal a non-uniform layer-wise organization of perceptual transfer, with relation-sensitive information and its strongest functional effects concentrated in middle layers. These findings provide a layer-wise account of how perceptual knowledge is represented and transferred within VLMs, offering insights for targeted perception-side adaptation.",
+        "comment": "22 pages, 11 figures"
+      },
+      "hash": "22d1abe432a95c64fc6046515babe8650134ec9237ccf602ed2d7c29c23bb30c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06022": {
+      "entry": {
+        "arxiv_id": "2612.06022",
+        "version": 1,
+        "title": "CAMP: Selection-Free Test-Time Out-of-Distribution Detection with Vision-Language Models",
+        "authors": [
+          "Hyunwoo Park",
+          "Saerin Lim",
+          "Seoung Bum Kim"
+        ],
+        "published": "2026-12-03T16:32:16Z",
+        "updated": "2026-12-03T16:32:16Z",
+        "abstract": "Out-of-distribution (OOD) detection, which identifies test samples outside the in-distribution (ID) classes, is essential for reliable open-world deployment. Pretrained vision-language models enable zero-shot OOD detection using ID class names, and test-time methods further adapt the detector using an unlabeled test stream. However, existing test-time methods typically update their memories or proxies using only high-confidence samples. This selection bias overrepresents easy samples and excludes ambiguous ones, potentially limiting detection performance. To address this issue, we propose covariance-adjusted mean-difference projection (CAMP). Our key observation is that OOD samples shift the stream mean away from the ID mean toward the OOD feature region. CAMP computes the stream mean with equal weights and estimates the ID mean with confidence weights, both from all recent samples. It then adjusts their difference with the ID covariance to suppress variation within the known classes. Finally, each sample is scored by its projection onto this adjusted direction. CAMP requires no additional training or sample selection. Under the ideal condition, its score can be interpreted as a least-squares linear approximation of the density ratio between the stream and ID distributions. Across benchmarks built on ImageNet-1K, CIFAR-10, and CIFAR-100, CAMP achieved the best average performance in six of seven settings against zero-shot and test-time methods. On the ImageNet-1K benchmark, its false positive rate at a 95% true positive rate was 5.30%, compared with 9.98% for the strongest competing method. Further analyses showed that using all samples, rather than only confidently classified ones, improves CAMP's detection performance."
+      },
+      "hash": "ccf1a2c2d8657b290a0e6db367488fe51eca426110a8e18824eeb31d5ad0c0dd",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06029": {
+      "entry": {
+        "arxiv_id": "2612.06029",
+        "version": 1,
+        "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs",
+        "authors": [
+          "Harel Mendelman",
+          "Shaked Brody",
+          "Roi Ronen",
+          "Tsachi Blau",
+          "Niv Nayman",
+          "Shai Mazor",
+          "Ronen Talmon",
+          "Shahar Tsiper",
+          "Alona Golts"
+        ],
+        "published": "2026-12-03T16:36:51Z",
+        "updated": "2026-12-03T16:36:51Z",
+        "abstract": "Masked Diffusion LLMs can accelerate language generation through parallel decoding, but unmasking incompatible token combinations can degrade quality. Recent attention-based dependency-aware samplers construct a graph where the masked positions are nodes and the edges correspond to direct attention map weights. Though achieving impressive acceleration, these consider only direct or single-hop relations in the graph, disregarding multi-hop connectivity. We introduce GRID -- Graph Resistance Independent Decoding -- a training-free sampler that replaces the direct-edge coupling score with effective resistance, a parameter-free connectivity measure that aggregates both direct and indirect routes between masked positions. To analyze how samplers perform on complex multi-hop graph structures, we introduce Dep-Bench, a controlled benchmark with five datasets spanning four graph structures and known dependencies at varying depths. On Dep-Bench, GRID's advantage over direct-edge methods grows consistently with depth. On ParallelBench, a public benchmark focused on parallel decoding, GRID achieves up to 2x decoding-step speedup over the fastest competing sampler, for a given quality threshold of 95% of the category-level top-1 score. Finally, across 16 leading model and LLM reasoning benchmark combinations, GRID achieves 3-10x speedup over top-1 decoding and 7-11% improvement over the fastest competing sampler, at comparable accuracy. The combined results validate that multi-hop connectivity is a valuable and underutilized signal for dependency-aware parallel decoding."
+      },
+      "hash": "bca70ee146e7749bdb07ab76f9fed21d09857e150910fbb5421d16a3f1ec35ae",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06063": {
+      "entry": {
+        "arxiv_id": "2612.06063",
+        "version": 1,
+        "title": "Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models",
+        "authors": [
+          "Yonghua Huang",
+          "Ercong Nie",
+          "Hong Jiang",
+          "Wolfram Hinzen",
+          "Rui He"
+        ],
+        "published": "2026-12-03T16:54:09Z",
+        "updated": "2026-12-03T16:54:09Z",
+        "abstract": "Speech and language provide scalable, non-invasive signals of cognitive change across the Alzheimer's disease (AD) continuum, but how such information is best represented computationally in multilingual settings remains unclear. We pooled 1,019 picture-description transcripts in English, Chinese, and Greek and compared three approaches for three-group classification of healthy controls (HC), mild cognitive impairment (MCI), and probable AD (pAD): a feature-based machine-learning pipeline combining lexical-morphosyntactic, semantic, and LLM-as-a-judge discourse features; conventional fine-tuning of multilingual pretrained language models; and prompt-based fine-tuning. The feature-based model using all feature families achieved a macro-F1 of 0.568. The highest observed scores for vanilla and prompt-based fine-tuning were 0.700 (XLM-RoBERTa-base) and 0.705 (multilingual BERT), respectively. The 0.005 difference is descriptive. The findings characterize prediction within a pooled multilingual benchmark. Exploratory analyses showed that feature associations and held-out-language performance varied across languages and corpora."
+      },
+      "hash": "dfd3713e5294bfa082ba5fb179e0de38f1bfeb4f2ddb04168b6825e3332fc700",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06258": {
+      "entry": {
+        "arxiv_id": "2612.06258",
+        "version": 1,
+        "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+        "authors": [
+          "Sara Rosenthal",
+          "Siva Sankalp Patel",
+          "Kshitij Fadnis",
+          "Sadhana Kumaravel",
+          "Danish Contractor"
+        ],
+        "published": "2026-12-03T18:46:05Z",
+        "updated": "2026-12-03T18:46:05Z",
+        "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.",
+        "comment": "28 pages"
+      },
+      "hash": "d25fcbee57cedbf24057b3b018281fd97de67870cac987d89c81fa5dbb7a0f54",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06293": {
+      "entry": {
+        "arxiv_id": "2612.06293",
+        "version": 1,
+        "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+        "authors": [
+          "Saman Motamed",
+          "Minghao Chen",
+          "Luc Van Gool",
+          "Iro Laina"
+        ],
+        "published": "2026-12-03T18:56:49Z",
+        "updated": "2026-12-03T18:56:49Z",
+        "abstract": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see? To address this question, we analyze object-centric reasoning in VLMs, tracing which visual tokens carry information about individual objects. For this analysis, we build two synthetic video benchmarks with training splits and exact per-object masks, one on physical plausibility, and one on causes, counterfactuals and counts. We train two state-of-the-art VLMs, Qwen3-VL-8B and InternVL3.5-8B, on the training splits of both benchmarks with a single recipe, varying only which visual tokens they see. We find that object tokens alone fall short of the full-token counterparts, but adding the halo of tokens around each object closes the gap. Our analysis shows that the vision encoder places object information in surrounding tokens, selected by position rather than image content, through their direct attention to the object. Building on these findings, we propose HaloTok, a token pruning method that uses a small trained head to predict object locations, keeps those tokens with their halo, and drops all other patches before the vision encoder. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.",
+        "comment": "Project Page: https://halotok.insait.ai"
+      },
+      "hash": "fc6b90e5f3ea3b404b9ca29f5369d26d936e6c6735e28b2700ab6586ddf90f98",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06304": {
+      "entry": {
+        "arxiv_id": "2612.06304",
+        "version": 1,
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "authors": [
+          "Florent Chiaroni",
+          "Ola Ahmad"
+        ],
+        "published": "2026-12-03T18:59:00Z",
+        "updated": "2026-12-03T18:59:00Z",
+        "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available."
+      },
+      "hash": "2287a2aafa51195337bcf5be719b9c0147f6df63a688e3e0246518bf7e861f99",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.06319": {
+      "entry": {
+        "arxiv_id": "2612.06319",
+        "version": 1,
+        "title": "Learning to Learn Experiential Knowledge",
+        "authors": [
+          "Tong Chen",
+          "Teng Xiao",
+          "Mohan Cao",
+          "Chuanyang Jin",
+          "Faeze Brahman",
+          "Akari Asai",
+          "Hannaneh Hajishirzi",
+          "Luke Zettlemoyer"
+        ],
+        "published": "2026-12-03T18:59:55Z",
+        "updated": "2026-12-03T18:59:55Z",
+        "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later."
+      },
+      "hash": "def02d69b87c8cd06db248c4b7d737674848d58039893b03ee727379c468f3aa",
       "status": "queued",
       "attempts": 0,
       "error": null,
