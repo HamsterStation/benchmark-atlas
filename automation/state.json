@@ -12,7 +12,7 @@
       "active": {
         "since": "2026-11-27T03:14:40+00:00",
         "until": "2026-12-05T10:45:37Z",
-        "start": 400
+        "start": 600
       },
       "last_completed_at": "2026-12-04T03:14:40Z"
     },
@@ -155305,7 +155305,7 @@
     "2611.41168": {
       "entry": {
         "arxiv_id": "2611.41168",
-        "version": 1,
+        "version": 2,
         "title": "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",
         "authors": [
           "Zhitong Cheng",
@@ -155316,15 +155316,16 @@
           "Jianwei Ma"
         ],
         "published": "2026-11-30T13:30:29Z",
-        "updated": "2026-11-30T13:30:29Z",
-        "abstract": "Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by each processing task. We review advances in data-driven AI from 2012 to 2026 across trace interpolation, source deblending, multiple attenuation, noise attenuation, and first-break picking. Across these tasks, the quantities being estimated and the available reference data shape both supervision and evaluation; under a common 50% random missing-trace protocol, top-three interpolation methods show no overlap between synthetic and field data. Because agreement with training labels or aggregate benchmark scores does not ensure preservation of reflection phase, bandwidth, or directional amplitudes, input organization, wavefield representation, and learning objectives should be developed jointly around the wavefield relationships needed for subsequent processing and interpretation. Gather5D illustrates these design choices in five-dimensional regularization through target-conditioned selection of acquired traces and self-supervised training across multiple gap geometries. Multi-gap training improves synthetic waveform recovery over random withholding, while field results show reflections extending across an offset gap in prestack gathers and corresponding events in consistently processed stacks. We identify physics-informed multidimensional learning, open benchmarks spanning acquisition to interpretation, transferable foundation models, and AI agents with traceable processing decisions as priorities for industrial seismic AI."
+        "updated": "2026-12-03T13:49:38Z",
+        "abstract": "Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by each processing task. We review advances in data-driven AI from 2012 to 2026 across trace interpolation, source deblending, multiple attenuation, noise attenuation, and first-break picking. Across these tasks, the quantities being estimated and the available reference data shape both supervision and evaluation; under a common 50% random missing-trace protocol, top-three interpolation methods show no overlap between synthetic and field data. Because agreement with training labels or aggregate benchmark scores does not ensure preservation of reflection phase, bandwidth, or directional amplitudes, input organization, wavefield representation, and learning objectives should be developed jointly around the wavefield relationships needed for subsequent processing and interpretation. Gather5D illustrates these design choices in five-dimensional regularization through target-conditioned selection of acquired traces and self-supervised training across multiple gap geometries. Multi-gap training improves synthetic waveform recovery over random withholding, while field results show reflections extending across an offset gap in prestack gathers and corresponding events in consistently processed stacks. We identify physics-informed multidimensional learning, open benchmarks spanning acquisition to interpretation, transferable foundation models, and AI agents with traceable processing decisions as priorities for industrial seismic AI.",
+        "comment": "This article is not yet complete and will be republished once we have finalized it"
       },
-      "hash": "12783365ba4468715791390dd1acf9956eee5d87cbafa4edeb293759bd157559",
-      "status": "awaiting_evidence",
+      "hash": "2b6e74d355b17d7b6f76b38f854efceb0679b67f345c3ae348aa6b38e2b17c26",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2611.41201": {
       "entry": {
@@ -163341,6 +163342,219 @@
         "comment": "Project page: https://agentic-geometric-perception.github.io"
       },
       "hash": "62062486273688596d890fc289333190aed8445edfe8612641f4a1cd6d9694dc",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05572": {
+      "entry": {
+        "arxiv_id": "2612.05572",
+        "version": 1,
+        "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+        "authors": [
+          "Zhe Dong",
+          "Guanyu Cai",
+          "Jiliang Wang"
+        ],
+        "published": "2026-12-03T12:26:39Z",
+        "updated": "2026-12-03T12:26:39Z",
+        "abstract": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances through later rounds. This exposes parallelism within a decoding step, but existing methods struggle to exploit it fully on mobile NPUs. Tokens ready in the same step can share projection weights across rounds, but small batches can finish computing before the next weight block is ready. Even at the same batch size, attention becomes more expensive when tokens span more rounds and must read more distinct histories. At the output head, spare matrix rows offer a way to check drafts early and avoid further work on an incorrect continuation. We present LOON, a training-free inference system that accelerates self-speculative decoding for looped language models on mobile NPUs. StepPack batches projections by step to share weights. Its pipeline transfers and prepares the next block while the NPU multiplies the current one. RoundKV groups queries by round and writes KV entries in the attention kernel's native layout for direct reads. TileCheck uses spare rows in the output projection to check intermediate drafts and correct errors early. We evaluate all 27 combinations of three commercial phones, three looped models, and three benchmarks. Under the same speculative strategy, LOON delivers 1.31 to 3.94 times the decode throughput of the fastest baseline in each configuration, with no statistically significant accuracy loss and lower estimated energy per request.",
+        "comment": "16 pages, 14 figures"
+      },
+      "hash": "7bf846a737dc15c83241475743a0dfe86b9415e9f79070a294f52754b79abe18",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05580": {
+      "entry": {
+        "arxiv_id": "2612.05580",
+        "version": 1,
+        "title": "Selecting Meaningful Images: The Importance of Global and Local Visual Cues in EQA",
+        "authors": [
+          "Bart Verhoef",
+          "Gertjan Burghouts",
+          "Ronald Poppe"
+        ],
+        "published": "2026-12-03T12:31:04Z",
+        "updated": "2026-12-03T12:31:04Z",
+        "abstract": "Embodied Question Answering (EQA) challenges agents to explore an environment and select relevant visual information to answer questions posed in natural language. Current EQA systems predominantly use Vision-Language Models (VLMs) to handle perception, language understanding, and action, making it difficult to assess their capabilities in each individual dimension. In this work, we present a novel preprocessing step that focuses specifically on the vision-language integration problem, independent of action or navigation. Our method leverages global scene embeddings and grounded object centric features to identify relevant frames. To improve object-level grounding, we use a large language model (LLM) to extract explicitly stated and contextually implied objects. Evaluated on the OpenEQA EM-EQA benchmark, using both global and local visual cues achieves an average LLM-Match score of 70.8%, improving the state of the art by 15.5 percentage points. By reducing the number of frames processed, our approach increases correctness, reduces computational cost and improves explainability of decisions. Code and prompt template are available here: https://github.com/vleerman/eqa-frame-selection.",
+        "comment": "10 pages, 5 figures"
+      },
+      "hash": "6b3da0b2c2e2b0e461bbbee4dd53721d6167a6711f64d1cd4b0f7c932d009589",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05628": {
+      "entry": {
+        "arxiv_id": "2612.05628",
+        "version": 1,
+        "title": "FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs",
+        "authors": [
+          "Felix Koch",
+          "Sasa Mladenovic",
+          "Marius Lindauer",
+          "Benjamin Tischler",
+          "Marcel Wever"
+        ],
+        "published": "2026-12-03T12:59:25Z",
+        "updated": "2026-12-03T12:59:25Z",
+        "abstract": "Tabular foundation models (TFMs) have largely superseded boosted trees on predictive tabular machine learning (ML) tasks. However, their improved predictive performance has come with slower inference times, limiting their scalability to larger datasets. Most proposed approaches to mitigate this issue fail to address its root cause, i.e., the underlying transformer-induced quadratic complexity in the number of rows. Meanwhile, those that tackle row-wise complexity suffer a significant performance drop. This paper introduces FirePFN, the first state-of-the-art open-source TFM that scales linearly in the size of training data. Pre-trained solely on synthetic data, FirePFN performs competitively with alternatives such as TabICLv2 or LightPFN, while yielding the lowest end-to-end inference times and scaling to datasets of up to 450M training rows. FirePFN lands on the Pareto-optimality front of major tabular benchmarks: TabArena, TALENT, BeyondArena, and RamanBench. Its scaling capabilities allow it to conduct inference on more than 10 million training rows in a minute."
+      },
+      "hash": "46900456022c5a836f8f4bd6ae7740ad060841c1bd2f63deef4860233078b607",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05650": {
+      "entry": {
+        "arxiv_id": "2612.05650",
+        "version": 1,
+        "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+        "authors": [
+          "Aniello Raffaele Patrone"
+        ],
+        "published": "2026-12-03T13:11:56Z",
+        "updated": "2026-12-03T13:11:56Z",
+        "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.",
+        "comment": "11 pages, 5 figures, 5 tables. Code, configurations and per-episode results: https://github.com/nellopai/pusht-vla"
+      },
+      "hash": "382e38e316e760924ddf0ad83c4e79576528f7f265e171277b6513a42272f6f4",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05696": {
+      "entry": {
+        "arxiv_id": "2612.05696",
+        "version": 1,
+        "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
+        "authors": [
+          "Giulia Foroni",
+          "Olivier Humbert",
+          "Marco Lorenzi"
+        ],
+        "published": "2026-12-03T13:41:29Z",
+        "updated": "2026-12-03T13:41:29Z",
+        "abstract": "Prior elicitation from large language models offers a scalable alternative to expert driven Bayesian workflow, but no existing framework offers formal guarantees that elicited knowledge will not degrade downstream Bayesian inference. We introduce Sequentially Verified Prior Elicitation (SVIPE), an agentic framework in which a Querying Agent, an Expert Agent, and a Verifier Agent interact in a closed loop: each knowledge claim generated by the Expert Agent must pass a calibrated evidence threshold enforced by the Verifier before it can update the prior distribution. We prove that SVIPE terminates in finite steps, monotonically improves the elicitation objective, and yields a prior that provably reduces labeled sample complexity relative to an uninformative baseline, while ensuring robustness to erroneous inputs. Experiments on real-world survival analysis benchmarks in oncology and cardiovascular disease confirm these theoretical properties and demonstrate consistent gains over unverified elicitation baselines, particularly in the low-data regime where prior quality most directly governs posterior behavior. SVIPE provides the first formal framework for knowledge-driven Bayesian inference with reliability guarantees."
+      },
+      "hash": "291a15862bac3dd7080425331d8d662bd001fb88b3f74abd8009edcc75968b20",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05699": {
+      "entry": {
+        "arxiv_id": "2612.05699",
+        "version": 1,
+        "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+        "authors": [
+          "Pengyu Yan",
+          "Yichen Zhu",
+          "Kaixuan Wang",
+          "Zecong Tang",
+          "Shaojia Xing",
+          "Yechi Liu",
+          "Haoran Li",
+          "Lingyi Meng",
+          "Songkai Cheng",
+          "Tianjian Gao",
+          "Bolin Zhang",
+          "Ping Luo",
+          "Yu Zhang"
+        ],
+        "published": "2026-12-03T13:43:02Z",
+        "updated": "2026-12-03T13:43:02Z",
+        "abstract": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To answer these questions, we introduce \\textbf{VLM-VLA}, a systematic study framework that connects VLM capabilities to downstream VLA performance. It comprises \\textbf{VLM-VLA-Bench}, a benchmark for manipulation-relevant VLM capabilities, and \\textbf{VLM-VLA-Analysis}, which combines correlation and intervention analyses. We evaluate VLMs' manipulation-relevant capabilities using our benchmark and train VLA policies with these models as backbones. We find that higher VLM scores can correspond to higher closed-loop success rates, suggesting that benchmark performance can help predict downstream VLA performance. To investigate the underlying mechanism, we use activation patching to show that counterfactual backbone features shift VLA action predictions toward their counterfactual counterparts. Moreover, a simple linear map from VLM channel locations associated with the selected capabilities partially predicts the locations of action-sensitive VLA channels. Together, our findings link VLM capabilities to downstream VLA performance and suggest that these capabilities persist through adaptation to shape action predictions."
+      },
+      "hash": "1a8ef6b7113d162632cd081f66260cd685437f70d1c5dd936f80e2a8a7b62e17",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05711": {
+      "entry": {
+        "arxiv_id": "2612.05711",
+        "version": 1,
+        "title": "Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs",
+        "authors": [
+          "Jose I. Mestre",
+          "Alberto Fernández-Hernández",
+          "Cristian Pérez-Corral",
+          "Vicent Navarro Arroyo",
+          "Manuel F. Dolz",
+          "Enrique S. Quintana-Ortí"
+        ],
+        "published": "2026-12-03T13:52:20Z",
+        "updated": "2026-12-03T13:52:20Z",
+        "abstract": "Pruning feed-forward neurons yields smaller dense LLMs, but published results confound methods with models, budgets, calibration and recovery. We classify methods by neuron operation and benchmark 28 with public code, plus four controls, on six models, with authors' recipes and shared defaults. At equal feed-forward width, a least-squares refit of most selectors' kept neurons halves their mean zero-shot spread (15.1 to 7.8) and raises magnitude selection from below random to above refitted random, which still trails the best by 2.7-8.3 points on 7-8B models. For the best methods, MMLU degrades faster than zero-shot accuracy. Width pruning reduces batch-1 decode latency only with CUDA graphs."
+      },
+      "hash": "cee779e47ea2f494b33a18c7af96fff066269b224d06470bdcbfcec14193e4ff",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05815": {
+      "entry": {
+        "arxiv_id": "2612.05815",
+        "version": 1,
+        "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+        "authors": [
+          "Tianyuan Wu",
+          "Wei Gao",
+          "Ruibo Fan",
+          "Chaokun Chang",
+          "Hanfeng Lu",
+          "Yuechen Tao",
+          "Yinghao Yu",
+          "Wei Wang"
+        ],
+        "published": "2026-12-03T14:33:49Z",
+        "updated": "2026-12-03T14:33:49Z",
+        "abstract": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state. We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. RSInfer keeps early GPU binding on the data plane while turning state ownership, bindings, and identity into statically checked control-plane contracts. A stable, domain-agnostic microkernel decouples resident state units from stateless logic units so all serving code reloads in place in seconds (fast); typed GPU bindings (live, by-address, by-value) drive minimal rebuilds under a TLA+-checked epoch-aligned multi-rank transaction (safe); and canonical state identities pair residue-free reverts with asynchronous cold-start verification (accountable). RSInfer commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median. Across 4-12 h autonomous campaigns on three 27B-1.0T models (1-4 GPUs), it blocks 12 silent-corrupting kernels, reverts regressions with zero HBM residue, and catches a warm-masked cold-start bug. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+        "comment": "33 pages, 10 figures"
+      },
+      "hash": "b1f68d0cdc3c09d5ab89c15f09c6545e86f7ece67c7578a47a57063bd650649a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.05855": {
+      "entry": {
+        "arxiv_id": "2612.05855",
+        "version": 1,
+        "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+        "authors": [
+          "Abduljalil Radman",
+          "Iram Fatima Aulakh",
+          "Ines Riahi",
+          "Zixin Guo",
+          "Jorma Laaksonen"
+        ],
+        "published": "2026-12-03T14:55:04Z",
+        "updated": "2026-12-03T14:55:04Z",
+        "abstract": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly challenges both capabilities. Using the PunctumOmni dataset, we also develop PunctumOmni models through supervised fine-tuning (SFT) of Qwen2.5-Omni, Qwen3-Omni, and MiniCPM-o-4.5, and reinforcement learning (RL) of Qwen2.5-Omni, improving temporal evidence grounding and joint answer--evidence performance. On PunctumOmni-Bench, our Qwen2.5-Omni-based PunctumOmni model trained with SFT followed by RL achieves 38.02% mIoU, improving temporal evidence grounding by 29.93 percentage points over the base model and surpassing Gemini-2.5-Pro and Gemini-3.5-Flash by 13.41 and 5.27 percentage points, respectively. Extensive evaluations on external benchmarks demonstrate temporal grounding transfer and gains in answer accuracy. PunctumOmni-Bench remains challenging, with the best evaluated model achieving only 38.02% mIoU."
+      },
+      "hash": "5e2aae9d2cb40b835cda24f76517faca0afca5e56064eba0ab52bac092d26271",
       "status": "queued",
       "attempts": 0,
       "error": null,
