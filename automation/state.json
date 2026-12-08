@@ -15,7 +15,11 @@
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
       "successful_until": "2026-12-07T11:37:16Z",
-      "active": null,
+      "active": {
+        "since": "2026-11-30T11:37:16+00:00",
+        "until": "2026-12-08T13:16:49Z",
+        "start": 200
+      },
       "last_completed_at": "2026-12-07T11:37:16Z"
     }
   },
@@ -165443,6 +165447,28 @@
       },
       "hash": "0082d233007ffea47a20ba225a5241b3610df41925643188ba8b5ab58197e5c4",
       "status": "awaiting_evidence",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.08155": {
+      "entry": {
+        "arxiv_id": "2612.08155",
+        "version": 1,
+        "title": "CS:WM: A Coactive Code World Model for Multi-Agent Environments",
+        "authors": [
+          "Weiyu Ma",
+          "Zeyuan Gong",
+          "Xinyu Cui",
+          "Jian Zhao"
+        ],
+        "published": "2026-12-02T05:12:45Z",
+        "updated": "2026-12-02T05:12:45Z",
+        "abstract": "World models simulate how an environment evolves under action and how that evolution appears to an observer. Most video world models are single-agent: they predict future pixels for one camera directly from ego actions, entangling environment dynamics with visual synthesis and losing causal consistency when multiple agents act concurrently under partial observability. We introduce the Coactive Code World Model, a factorized paradigm that separates executable multi-agent dynamics from neural observation rendering. At each step, an executable code engine resolves all agents' joint actions to advance a single, persistent, observer-invariant world state; a typed interface and shared neural renderer then synthesize first-person observations for any chosen viewpoint at rendering time. Because dynamics live in code rather than pixels, off-screen actions persist faithfully and switching observers preserves the underlying world. We instantiate this paradigm in CS:WM on Counter-Strike 2 (CS2), a demanding ten-agent 3D testbed across seven environments, pairing a coding-agent-authored Rust engine with a single map-aware video Transformer. On 145 views from 42 held-out windows, the final renderer generates eight-second 720p videos from one initial frame with a median per-view pixel error of 22.4 on a 0-255 scale. Driven by Rust-engine rollouts without retraining on a separate proxy-refined renderer, trajectories remain within 100 world units of recorded play in 34 of 40 views, where rendering error stays close to recorded-state inputs. By decoupling coding-agent-authored dynamics, a typed state-to-observation interface, and shared neural rendering, CS:WM demonstrates a domain-agnostic blueprint toward generalized multi-agent world models beyond CS2."
+      },
+      "hash": "5ef8405da9d6317ff82d728e492a94f9b9578569d8d44e3d8c11acc6a6d4dee0",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
