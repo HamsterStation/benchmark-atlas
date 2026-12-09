@@ -8,13 +8,9 @@
     },
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
-      "successful_until": "2026-12-08T13:16:49Z",
-      "active": {
-        "since": "2026-12-01T13:16:49+00:00",
-        "until": "2026-12-09T14:55:48Z",
-        "start": 600
-      },
-      "last_completed_at": "2026-12-08T13:16:49Z"
+      "successful_until": "2026-12-09T14:55:48Z",
+      "active": null,
+      "last_completed_at": "2026-12-09T14:55:48Z"
     },
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
@@ -167293,23 +167289,23 @@
     "2612.09093": {
       "entry": {
         "arxiv_id": "2612.09093",
-        "version": 1,
+        "version": 2,
         "title": "Long-Form Knowledge Graph-to-Text Generation",
         "authors": [
           "Elena Chistova",
-          "Dmitry Devyatkin",
-          "Ilya Sochenkov"
+          "Ilya Sochenkov",
+          "Ivan Smirnov"
         ],
         "published": "2026-12-05T18:10:39Z",
-        "updated": "2026-12-05T18:10:39Z",
+        "updated": "2026-12-08T16:34:11Z",
         "abstract": "Knowledge graph (KG)-to-text generation is commonly evaluated on sentence-level benchmarks, where large language models (LLMs) obtain strong reference-based scores. However, such evaluations provide limited evidence that long-form outputs remain faithful to larger input graphs. This work introduces LAGRANGE-Doc and WikiDocKG, two document-level KG-to-text benchmarks for evaluating grounded long-form generation. We compare prompting, fact-by-fact verbalization, factuality-guided reranking, and fine-tuning, and observe a consistent mismatch between reference similarity and graph-grounded factual consistency. Fine-tuning improves reference-based metrics, including BLEU, BERTScore, and BLEURT, but can decrease factual consistency when reference texts contain information unsupported by the input graph. By contrast, fact-by-fact generation and factuality-guided candidate selection improve graph faithfulness, although often with lower reference-similarity scores. These results show that strong reference-based performance does not necessarily imply faithful graph verbalization at document scale. Together, the proposed benchmarks and findings motivate evaluation protocols that jointly assess reference similarity and factual consistency with respect to the input graph."
       },
-      "hash": "ef40176b3feae1773c88e90044697aa0cde824e4c8ecc5fcaf10d09fc827732e",
-      "status": "awaiting_evidence",
+      "hash": "ec4a3a918167feaefef54854412b1693c8aef74eb4fb31e1c9e0681f9814f2f4",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2612.09158": {
       "entry": {
@@ -169045,7 +169041,7 @@
     "2612.10880": {
       "entry": {
         "arxiv_id": "2612.10880",
-        "version": 1,
+        "version": 2,
         "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
         "authors": [
           "Yushan Wei",
@@ -169054,16 +169050,16 @@
           "Jürgen Schmidhuber"
         ],
         "published": "2026-12-07T11:42:33Z",
-        "updated": "2026-12-07T11:42:33Z",
+        "updated": "2026-12-08T18:25:11Z",
         "abstract": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segment- and article-level narrative measures. We evaluate six frontier LLMs across nine news topics and two information conditions, comparing 1,080 generated articles with 90 human-written references. Results show that LLM-generated news positions its reader at a greater emotional distance from the reported event than human reporting, with GPT-5.4 the most distant and Qwen3-Max the closest. LLMs also shift arousal peaks earlier in the article and draw on fewer dominant-emotion categories, but these differences in emotion dynamics are model-specific, with GPT-5.4 showing the strongest categorical narrowing. A factual-enrichment ablation reduces reader emotional distance but leaves the structure of emotion dynamics largely unchanged. These findings argue for treating emotional narrative as a first-class dimension in the evaluation and design of LLM-mediated news systems, particularly in how such systems position readers toward reported events.",
-        "comment": "59 pages, 5 figures, including appendices"
+        "comment": "59 pages, 5 figures, including appendices. Project page: https://pathos-benchmark.github.io . v2: added links to the project page, code and dataset"
       },
-      "hash": "ea67166a4959272f3a31476ec7b86ed56ac606d9aeed8ea13957b88a397e1a8b",
-      "status": "awaiting_evidence",
+      "hash": "6879c5a76aef3a25f1dda75b813ab48d661c52609e494e049106b5fa4082f74a",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2612.10898": {
       "entry": {
@@ -172492,6 +172488,731 @@
         "abstract": "Pretrained geospatial representations are increasingly accessible, whether extracted from foundation models or distributed as precomputed Earth embeddings. Developed from diverse observations and learning objectives, these representations offer different views of the same landscape. Combining them offers an opportunity to bring together information that no single representation captures equally well, but how to best harness their distinct strengths for downstream tasks remains an open question. We introduce PinMix, a lightweight coordinate-based framework that approaches the fusion of complementary representations as an image-guided readout at each queried location. Guided by fine-grained spatial cues and pretrained feature context, PinMix jointly attends to nearby tokens across heterogeneous representations, learning both where to read and which sources to draw from at queried locations. Across seven dense-prediction benchmarks, PinMix consistently improves over individual representations and outperforms established fusion methods. In particular, it improves crop-mapping mIoU on PASTIS-HD by 17.3% and reduces canopy-height MAE on Open-Canopy-Small by 15.2% relative to feature concatenation, with approximately 0.26 M trainable parameters. Beyond these benchmarks, we extend this fusion to change detection without requiring paired pre- and post-event high-resolution imagery, and demonstrate strong generalization to unseen events. Together, these findings indicate that the proposed lightweight fusion can make effective use of the growing ecosystem of pretrained geospatial representations, unlocking their combined value across diverse tasks and observation settings. Code is available at https://github.com/yurujaja/pinmix."
       },
       "hash": "6f2aab17df303a6fc7239aed760208fba36ab161839261ec15202d88279020aa",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13115": {
+      "entry": {
+        "arxiv_id": "2612.13115",
+        "version": 1,
+        "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
+        "authors": [
+          "Haolong Xiang",
+          "Jiayi Wan",
+          "Xiaolong Xu",
+          "Kun Yi",
+          "Lianyong Qi",
+          "Fanzhen Liu",
+          "Wei Fan"
+        ],
+        "published": "2026-12-08T12:59:42Z",
+        "updated": "2026-12-08T12:59:42Z",
+        "abstract": "Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or cross-task dependencies, thereby facilitating accurate extraction of information. However, existing graph-based prediction models employ fully connected graphs to model interactions, neglecting positional awareness and global semantics, which leads to the loss of fine-grained information and inaccurate dependency modeling. To address these limitations, we propose a novel Dual-Scale Graph Learning framework that enhances instance representations at both fine-grained and coarse-grained levels. At the fine-grained level, we introduce Neural Ordinary Differential Equations to model continuous positional dynamics, generating position-sensitive node representations that inject directionality and distance-awareness into the graph structure. Concurrently, an adaptive distance decay mechanism is designed to dynamically adjust connection strengths between nodes based on relation types, enabling precise modeling of spatial dependencies at various scales. At the coarse-grained level, we construct a global information prompt library using a Large Language Model (LLM) and employ a density-adaptive fusion strategy to dynamically balance local positional information with global semantic knowledge. Extensive experiments on four benchmark datasets demonstrate that our proposed framework outperforms state-of-the-art baselines, validating the effectiveness of our framework.",
+        "comment": "Accepted by AAAI 2027"
+      },
+      "hash": "a23ea00d7fe2edfa0d1f238bb7c19fabffc5d27c9dbb0536f1442678da04741d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13125": {
+      "entry": {
+        "arxiv_id": "2612.13125",
+        "version": 1,
+        "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+        "authors": [
+          "Maciej Wiatrak",
+          "Samuel Horsfield",
+          "Aaron Weimann",
+          "Ramon Viñas Torné",
+          "Maria Ntemourtsidou",
+          "David Abelson",
+          "Roman Mikhaylenko",
+          "Adam Dinan",
+          "John Lees",
+          "Maria Brbić",
+          "R. Andres Floto"
+        ],
+        "published": "2026-12-08T13:06:24Z",
+        "updated": "2026-12-08T13:06:24Z",
+        "abstract": "Progress in genomic language modeling depends on pretraining resources that are both diverse and comprehensive, as well as benchmarks that evaluate models across biological scales from genes to whole genomes. This need is especially acute in bacteria, which are extremely abundant, diverse, and central to human health, ecology, and biotechnology. Yet resources for large-scale pretraining and evaluation in bacterial genomics remain limited, with existing frameworks focusing largely on eukaryotic settings. Here, we introduce \\textbf{BacCorpus}, a genome-level resource for training genomic LMs comprising 20B proteins, including 4.6B unique sequences, from 6.2M genomes spanning more than $150,000$ species, and \\textbf{BacBench}, a comprehensive benchmark spanning 10 datasets and 5 tasks across gene-, system-, and genome-level tasks. We evaluate a diverse suite of genomic LMs on BacBench and additionally develop BacLM, a 350M-parameter model trained jointly on protein sequences and intergenic DNA to further investigate how bacterial genomes are best represented. Across tasks, we find that performance depends strongly on biological scale: methods leveraging protein sequence are competitive on gene-level prediction, whereas models that incorporate wider genomic context excel at problems which involve complex multi-gene interactions. Together, BacCorpus and BacBench provide a practical foundation for training and evaluating robust, genome-aware genomic language models in bacteria at an unprecedented scale.",
+        "comment": "NeurIPS 2026 (E&D Track), 55 pages",
+        "journal_ref": "Neural Information Processing Systems (NeurIPS) 2026 Evaluations and Datasets Track"
+      },
+      "hash": "b4fac87d83b784ca17dd359ad7b787a4daf39625e15675491186328dd75f512f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13165": {
+      "entry": {
+        "arxiv_id": "2612.13165",
+        "version": 1,
+        "title": "MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation",
+        "authors": [
+          "Huamin Wang",
+          "Rongzhao Zhang",
+          "Jie Xu",
+          "Hanyu Jiang",
+          "Wenjun Liao",
+          "Shichuan Zhang",
+          "Shaoting Zhang",
+          "Guotai Wang"
+        ],
+        "published": "2026-12-08T13:27:26Z",
+        "updated": "2026-12-08T13:27:26Z",
+        "abstract": "In-Context Learning (ICL) enables foundation models to adapt to new tasks without parameter updates, yet their capability for medical image segmentation remains underexplored. This work presents MICS-Bench, a comprehensive benchmark and systematic analysis of foundation models for training-free medical in-context segmentation. Using a unified prototype-based support-query framework with frozen visual encoders, we evaluate 19 general-domain, medical-specific, and multimodal models across nine imaging modalities with 38 targets. Experimental results show that ICL ability varies substantially across target structures and model families, with SAM3 achieving the overall best performance, and its in-context segmentation outperforms text-prompted segmentation models in dealing with unseen classes. In addition, medical-specific foundation models had an advantage on some radiological modalities, but did not provide universal advantages over general-domain models. We also found that support-side perturbations could induce large performance changes, indicating that the robustness of foundation models in medical ICL should be improved.The promising results and performance variance in our benchmark helps a better understanding of current capabilities, limitations, and potential future directions in developing and leveraging foundation models for training-free medical in-context segmentation. Source code will be released at https://github.com/hilab-git/MICS-Bench",
+        "comment": "16 pages, 6 figures, 4 tables"
+      },
+      "hash": "048fc45ba7996ec9fe2d903af0537f16531ecc179d2326c231b22076b49bb296",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13188": {
+      "entry": {
+        "arxiv_id": "2612.13188",
+        "version": 1,
+        "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+        "authors": [
+          "Aadi Joshi",
+          "Aleksandr Rubashevskii",
+          "Preslav Nakov"
+        ],
+        "published": "2026-12-08T13:42:33Z",
+        "updated": "2026-12-08T13:42:33Z",
+        "abstract": "Scholarly peer-reviewing is a critical but time-consuming task. Existing work has studied how language models can assist in the review process, with scientific errors and weaknesses detection emerging as a key application. Motivated by the existing work on scientific claim verification, we introduce the task of table-text weakness detection in scientific manuscripts. Through an inductive qualitative analysis of peer-review data, we identify five main categories of table-text weaknesses. We then introduce a guided perturbation pipeline for introducing such weaknesses into scientific manuscripts, and evaluate models on their ability to detect them. Extensive human validation demonstrates that our pipeline reliably generates realistic weaknesses across most categories. Finally, we benchmark various vision-language models on the full dataset and on a human-validated subset. Our results show that the models are able to reliably detect explicit logical inconsistencies, but struggle with more subtle semantic, contextual, and methodological weaknesses. Our data and code are available at https://github.com/mbzuai-nlp/micro_perturb.",
+        "comment": "Accepted to EACL 2027 (Main)"
+      },
+      "hash": "cd00d2d5107f767f057448748f93ec0cd004d1b568a962914944aa8f1ca920d1",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13242": {
+      "entry": {
+        "arxiv_id": "2612.13242",
+        "version": 1,
+        "title": "Multimodal large language models can match human raters when comparing the quality of photoacoustic images",
+        "authors": [
+          "Janek Gröhl",
+          "Bruna Cotrufo",
+          "Rakshana Murugan",
+          "Francis Kalloor Joseph",
+          "Kristen Meiburger"
+        ],
+        "published": "2026-12-08T14:14:17Z",
+        "updated": "2026-12-08T14:14:17Z",
+        "abstract": "Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an object (two-alternative forced choice, 2AFC). The models named PA as the modality in only 6\\% of answers, mostly taking it for ultrasound, MRI or CT. Rating single images, open models agreed weakly with human rankings (Kendall $τ_b$ = 0.13--0.26) and proprietary models moderately (0.33--0.51), below the within-object agreement between raters (0.67). In 2AFC, some proprietary models reached human level (0.59--0.75). Agreement was highest for image-domain degradations and lowest for reconstruction methods, for models and raters alike. Fine-tuning two small open models raised agreement on their training datasets (median 0.15 to 0.95), but not on unseen ones. MLLMs compare PA image quality like humans but cannot yet rate single images reliably.",
+        "comment": "Under review at Photoacoustics"
+      },
+      "hash": "a9d50c7dd692eaadaf18b11702646e39773be7d65b79d1146aa07bd36b92d9f8",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13258": {
+      "entry": {
+        "arxiv_id": "2612.13258",
+        "version": 1,
+        "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+        "authors": [
+          "Junshu Pan",
+          "Zhixiang Zhou",
+          "Xingyu Hu",
+          "Wenhan Wang",
+          "Kejia Bian",
+          "Xiaoyang Yuan",
+          "Ji Zhao",
+          "Yuanshi Wang",
+          "Zongkai Liu",
+          "Ningxin Hu",
+          "Tiancheng Yu",
+          "Tiancheng Han",
+          "Jiayin Chen",
+          "Kaipeng Zhang",
+          "Bin Fu",
+          "Tianxing Chen",
+          "Yu Qiao",
+          "Qiaosheng Zhang",
+          "Wenqi Shao"
+        ],
+        "published": "2026-12-08T14:19:46Z",
+        "updated": "2026-12-08T14:19:46Z",
+        "abstract": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.",
+        "comment": "53 pages, 15 figures, 17 tables. Leaderboard: https://worldaa.sii.sh.cn/ ; Code (WorldAAKit): https://github.com/MassLab-SII/WorldAAKit"
+      },
+      "hash": "e31f206881e83b41c7f0cd77214b5db9f5bfa48c801d2d283dad4ad16c926883",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13262": {
+      "entry": {
+        "arxiv_id": "2612.13262",
+        "version": 1,
+        "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+        "authors": [
+          "Sahiti Chebolu",
+          "Patrick Simianer",
+          "Joern Wuebker"
+        ],
+        "published": "2026-12-08T14:25:38Z",
+        "updated": "2026-12-08T14:25:38Z",
+        "abstract": "Evaluations of frontier LLMs for sycophancy have largely been conducted in English, leaving users in other languages vulnerable to risks that remain unmeasured and unmitigated. We present SYCON-Bench-LILT and ELEPHANT-LILT, two multilingual sycophancy benchmarks that evaluate model sycophancy across a diverse set of languages in two settings: in response to implicit, false user assumptions (in 12 languages), and to real-life moral dilemmas (in 4 languages). We show that sycophancy across different settings remains a problem in frontier LLMs, and that models tend to be more sycophantic in non-English languages. We also evaluate factual sycophancy in a realistic multi-turn setting, where models converse dynamically with a simulated user. We find that certain user personas, particularly those expressing frustration, exacerbate sycophancy and the language gap. Finally, we show that sycophancy can be mitigated: prompt-based strategies reduce both factual and moral sycophancy, and finetuning a smaller open-weights model with preference pairs in English alone makes it more resistant to false presuppositions in all 12 languages."
+      },
+      "hash": "8f37430b950c37823522089435c41b0062d3d1e98ca9709009d4bb7c16a79274",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13269": {
+      "entry": {
+        "arxiv_id": "2612.13269",
+        "version": 1,
+        "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+        "authors": [
+          "Chenghao Yang",
+          "Junyi Bian",
+          "Haipang Wu",
+          "Qiang Wang",
+          "Jitao Sang"
+        ],
+        "published": "2026-12-08T14:27:33Z",
+        "updated": "2026-12-08T14:27:33Z",
+        "abstract": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices are scarce, a small simulator trained on them alone gets little supervision. A generic LLM can label more scenarios but passes on its behavioral bias, and filtering its labels against real choices needs one real label per checked example. We introduce EvoUSR, which instead spends limited behavior feedback on reusable decision rules for a frozen teacher LLM, whose labels on unlabeled scenarios then train a lightweight student. EvoUSR rewrites whole rule sets from the full prediction context and screens each rewrite by executing it and counting the errors it repairs and introduces. On UserMirrorer-eval, a public benchmark of 6,400 scenarios in 11 domains, the resulting expert teacher reaches 49.41% macro accuracy with 100 fit and 100 validation labels per domain, compared with 47.54% for the matched teacher without rules. A Qwen3.5-2B student trained on the expert teacher's labels for 10,000 unlabeled inputs, whose target choices the teacher never reads, reaches $42.13 \\pm 0.49$% macro accuracy, against $41.36 \\pm 0.09$% with labels from the matched teacher and $39.24 \\pm 1.30$% for SFT on the same real labels."
+      },
+      "hash": "bf37067d9dd8c3a3dafe75a09e3ad72f774824680fe24ab9994620584f892de4",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13312": {
+      "entry": {
+        "arxiv_id": "2612.13312",
+        "version": 1,
+        "title": "Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction",
+        "authors": [
+          "Jun Ling",
+          "Xuzheng Yang",
+          "Meiling Tao",
+          "Peng Wang",
+          "Yang Yang",
+          "Heng Tao Shen"
+        ],
+        "published": "2026-12-08T14:54:47Z",
+        "updated": "2026-12-08T14:54:47Z",
+        "abstract": "When a vision-language model receives only a small fraction of an image's visual tokens, its performance depends on what information the selected subset preserves. Mutation-based LLM search improves existing selectors through evaluation feedback, but what the subset should preserve and which mathematical operations might serve that objective often remain implicit. To make these choices explicit, we propose AI-Math-AI, whose factorized search space pairs a mathematical formulation specifying what to preserve with a mathematical tool for deriving a selection rule. In each search attempt, an LLM derives and implements a selector using mathematical knowledge retrieved for the selected tool. Given the same number of search attempts, AI-Math-AI exceeded the strongest mutation-based baseline by 9.1 percentage points in accuracy. Its high-performing selectors spanned five mechanisms, whereas the baseline's used only one. We further evaluated three vision-only selectors from the broader search based on weighted reconstruction error reduction, log-determinant gain, and variance-scaled distance to the nearest selected token. At a 5% visual-token budget, these selectors surpassed the strongest token-selection baseline by up to 11.1 percentage points in mean retention of full-token performance across seven Qwen2.5-VL-7B benchmarks shared by all methods. Each selector outperformed that baseline on all 14 benchmarks in the full evaluation, with mean retention gains of 9.2-10.1 percentage points. Without retuning, all three also achieved higher mean retention on InternVL3.5-4B and SAIL-VL-2B at every tested token budget. Code and search records are available at https://github.com/newLLing/AI-Math-AI."
+      },
+      "hash": "755a5e2d5d36a8d95ba9ac802e741f81e673fe90c26c599e840581ba9967baaa",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13337": {
+      "entry": {
+        "arxiv_id": "2612.13337",
+        "version": 1,
+        "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
+        "authors": [
+          "Praveenbalaji Rajendran",
+          "Mingzhe Hu",
+          "Shansong Wang",
+          "Keyur D. Shah",
+          "Hania Al-Hallaq",
+          "Zhen Tian",
+          "Chih-Wei Chang",
+          "Jun Zhou",
+          "Xiaofeng Yang"
+        ],
+        "published": "2026-12-08T15:05:35Z",
+        "updated": "2026-12-08T15:05:35Z",
+        "abstract": "In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary knowledge from diverse medical imaging FMs. Specifically, MOSAIC integrates feature-level distillation from multiple expert teachers with an image-based joint-embedding predictive architecture (I-JEPA) objective, enabling the model to learn robust anatomical, semantic, and contextual representations from multi-resolution computed tomography (CT) slices by predicting masked target features. We evaluated MOSAIC across various clinically relevant validation benchmarks spanning visual question answering (VQA), classification, segmentation, image registration, and survival prediction. Across these tasks, MOSAIC consistently outperformed or matched its teachers, demonstrating the effectiveness of consolidating complementary FMs into a unified, resolution-flexible CT representation model utilizing ~1.5M 2D CT slices rather than massive-scale pretraining."
+      },
+      "hash": "198ad49d544eafacb1c1419e348f8feea95e389ab4ecf552a408d0c7b9f0674a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13385": {
+      "entry": {
+        "arxiv_id": "2612.13385",
+        "version": 1,
+        "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+        "authors": [
+          "Boyi Zeng",
+          "Jianyu Wei",
+          "Bo Yang",
+          "Zekang Li",
+          "Shijie Cao",
+          "Zhouhan Lin",
+          "Fuli Luo"
+        ],
+        "published": "2026-12-08T15:41:18Z",
+        "updated": "2026-12-08T15:41:18Z",
+        "abstract": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-tune on agentic trajectories, and compare three loops with the unlooped model and depth upcycling, which gives the second pass its own copy of the block. The best of the three, the expert-tied loop, shares only the experts between its two passes; we call HySparse2 with this loop MiMiMo. At this scale, looping is parameter-efficient: this loop adds 0.74% to the parameter count, yet ends with the lowest validation and held-out losses of all models and matches depth upcycling, which adds 38%, on three agentic benchmarks. It is self-regularizing: on trajectories seen up to eight times, the looped model ends with a higher training loss than the unlooped model but an 11% lower validation loss, a gain that grows with repetition; under heavier training of a smaller model, where depth without shared weights overfits, the loop overtakes depth upcycling. And it is token-efficient: the looped model's pass rates are 8.5 to 20.9 points higher than the unlooped model's with 11% to 36% fewer generated tokens per rollout."
+      },
+      "hash": "d676452291549f6664ea53f3e23ac39198f4615c8c8b4f3e9f581975411d8521",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13386": {
+      "entry": {
+        "arxiv_id": "2612.13386",
+        "version": 1,
+        "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+        "authors": [
+          "Benedikt Ebing",
+          "Goran Glavaš"
+        ],
+        "published": "2026-12-08T15:41:45Z",
+        "updated": "2026-12-08T15:41:45Z",
+        "abstract": "Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of top-k reduction almost exclusively on English benchmarks. In this work, we provide the first systematic multilingual study of test-time top-k reduction across three contemporary MoE models, 100 languages, and 5 downstream tasks. We show that down to 75% of retained experts, the models degrade gracefully, but overall retention collapses sharply at low k and widens a structural multilingual gap: low-resource languages degrade much faster than high-resource ones. We trace the gap to a renormalization-induced norm overshoot in the MoE block, where the renormalization over the surviving expert weights inflates the MoE contribution to the residual stream. This inflation harms low-resource languages disproportionately due to their smaller residual norms. As a remedy, we propose two training-free and latency-free interventions: (i) a grid-searched global scalar to rescale the representations output by the MoE layer (global α) and (ii) a parameter-free per-token correction (token α) of expert weights derived from the routing. The proposed interventions substantially improve overall retention and reduce the multilingual gap.",
+        "comment": "Accepted to EMNLP 2026"
+      },
+      "hash": "1c4bde958721d13d79ebea7b3e9170dc1d3095fb00bbae66fdef01e0ec4ec78d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13392": {
+      "entry": {
+        "arxiv_id": "2612.13392",
+        "version": 1,
+        "title": "Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models",
+        "authors": [
+          "Fan Gao",
+          "Yahui Liu",
+          "Zhaoxing Zhang",
+          "Jiyang Qi",
+          "Jiahui Yang",
+          "Dongjia Zhao",
+          "Chunsheng Shi",
+          "Chao Yuan",
+          "Cheng Chen",
+          "Mu Chuan"
+        ],
+        "published": "2026-12-08T15:45:10Z",
+        "updated": "2026-12-08T15:45:10Z",
+        "abstract": "Recent multimodal large language models (MLLMs) can solve Olympiad-level reasoning problems from clean images yet struggle to read basic symbols and spatial relations in human-legible photographs. We term this mismatch between advanced reasoning and fragile visual perception the Perception-Reasoning Imbalance. To investigate this imbalance, we introduce Homework in the Wild (HIW-100), a benchmark comprising 100 homework problem groups that pair naturally captured student photographs with corresponding digital versions. Across 15 frontier MLLMs, accuracy drops by 21.0-60.0 percentage points on photographs, with a mean drop of 33.9 points. Extended reasoning, using token budgets up to 96K or provider-specific maximum reasoning settings, does not close this gap: the best observed wild-image accuracy is 69.0%, and some models regress by up to 13.0 points. Error analysis identifies perceptual errors in 87.8% of 288 audited clean-correct/wild-incorrect responses, involving glyph recognition, spatial relation binding, and separation of printed content from student annotations. Attention analysis, together with image rotation correction and handwriting removal, provides further evidence for these perceptual failures. Motivated by these findings, we develop a self-alignment method that trains a model on its own verified clean-image solutions paired with synthetically degraded views. This approach improves wild accuracy by 7.0-9.0 points and reduces the clean-wild gap by 23.7%-31.6%, alongside a 2-3-point decline in clean-image accuracy. Together, our benchmark, diagnostic analyses, and self-alignment method provide a systematic approach to identifying and reducing perceptual failures in real-world multimodal reasoning.",
+        "comment": "22 pages, 7 figures"
+      },
+      "hash": "cfb9dd590bdfa23613496232de12961756db31c72136343b429894e0166774e5",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13404": {
+      "entry": {
+        "arxiv_id": "2612.13404",
+        "version": 1,
+        "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+        "authors": [
+          "Guoyang Xia",
+          "Kun Peng",
+          "Zeyu Liao",
+          "Chenbo Lü",
+          "Haofu Yu",
+          "Shuwen Zhang",
+          "Yueyan Li",
+          "Haibo Wang",
+          "Dapeng Li",
+          "Zundi Ke",
+          "Mengke Cui",
+          "Guanlin Li",
+          "Hongjin Ji",
+          "Luoyang Sun",
+          "Fengfa Li",
+          "Lei Ren",
+          "Xiaojie Wang",
+          "Caixia Yuan",
+          "Fangxiang Feng"
+        ],
+        "published": "2026-12-08T15:52:05Z",
+        "updated": "2026-12-08T15:52:05Z",
+        "abstract": "Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. PBench-VLA spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. Evaluating five VLA policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. Across 675 multi-seed trials in corresponding MuJoCo scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. PBench-VLM evaluates whether vision-language models (VLMs) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. On fixed-evidence benchmarks, one-shot Qwen3.8-27B achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal IoU 0.5, with zero dangerous-event recovery. Together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.",
+        "comment": "Project page: https://pbench-team.github.io/PrototypeBench/"
+      },
+      "hash": "8c92a28085765e78d1386318a14352aa9834ad2db778398b0fa3e54d2feae5b1",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13444": {
+      "entry": {
+        "arxiv_id": "2612.13444",
+        "version": 1,
+        "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+        "authors": [
+          "Tardelli Ronan Coelho Stekel"
+        ],
+        "published": "2026-12-08T16:11:16Z",
+        "updated": "2026-12-08T16:11:16Z",
+        "abstract": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B into the single vector on 800k decontaminated Portuguese texts. The second trains both views jointly on up to 690k synthetic query-passage pairs written by an LLM and filtered by a teacher round trip, with mined hard negatives and knowledge distillation from a ColBERT teacher. On MTEB-BR, a benchmark of native Brazilian-Portuguese tasks, the 1.5M and 7.5M models reach 48.6 and 50.0 macro when the eight search tasks are routed to the MaxSim view (46.0 and 48.7 with the single vector alone). No model below 97M parameters on the MTEB-BR leaderboard scores higher. On four CPU cores the two models encode 390 and 80 passages per second, 18 and 3.7 times as many as multilingual-e5-small. In our ablations, a pretrained initialization brought no gain for the single vector, more synthetic data mattered more than the choice among ColBERT teachers, and a much larger teacher hurt a very small student. Scaling the student to 37.5M parameters adds only +1.1 macro. A comparison with the teachers suggests why: in search the students reach 91-97% of their ColBERT teachers, but they recover only 67-78% of the large teacher's pair-classification and STS quality, which points to the supervision signal rather than model capacity as the limiting factor. Models, code, training data and teacher vectors are released under permissive licenses.",
+        "comment": "19 pages, 6 figures, 6 tables. Models: https://huggingface.co/tardellirs/DoZero-Embed-PT-7.5M ; code: https://github.com/tardellirs/dozero-embed"
+      },
+      "hash": "dcdda931e89ac7a38039e0e74308a8cf189438fe6c417ae86c33ee8db85d209b",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13455": {
+      "entry": {
+        "arxiv_id": "2612.13455",
+        "version": 1,
+        "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+        "authors": [
+          "Kei Katsumata",
+          "Hina Kogure",
+          "Komei Sugiura",
+          "Taiki Miyanishi"
+        ],
+        "published": "2026-12-08T16:19:20Z",
+        "updated": "2026-12-08T16:19:20Z",
+        "abstract": "We introduce ALiBi-Bench to evaluate an underexplored capability in video understanding: composing spatial and temporal evidence to retrieve all qualifying activity occurrences in city-scale videos. We formalize this task as compositional geo-temporal grounding, which requires resolving spatial references, reasoning over related events and states to determine which occurrences qualify, and retrieving all activity occurrences that satisfy these conditions. Given a video, a map, and a query, a model returns every time interval in which the queried activity satisfies the specified conditions. ALiBi-Bench comprises 3,509 queries over 457 city-scale videos totaling 69.0 hours, and 79.7\\% of the queries require reasoning about the road network or across different locations. To better distinguish the capabilities of current multimodal large language models (MLLMs) and expose their limitations, we propose failure-driven iterative refinement for meta-harness-based query generation (FiRM). FiRM grounds queries in a 4D scene graph and a map and refines reusable generation procedures through evidence checks and solver failures, which yields harder queries with fewer invalid cases. Even the two strongest MLLMs, Claude Fable 5.2 and GPT-6 Astra, return all qualifying intervals with temporal IoU of at least 0.5 and no extra intervals for only 48.2\\% and 40.2\\% of queries, respectively, compared with 89.0\\% for human annotators. Our analysis shows that accuracy falls when a query relates different locations, and the drop is largest when a temporal selection depends on this geographic reference. Models also locate a referred activity far more often than they select the occurrences that satisfy an event-defined window, and accuracy further decreases with more reasoning steps. These findings indicate that current MLLMs struggle to compose geographic and temporal evidence."
+      },
+      "hash": "3e8c62f208fbb44cf5e153e9bb678c214ea627ef64549489b9bdf185fc480aea",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13460": {
+      "entry": {
+        "arxiv_id": "2612.13460",
+        "version": 1,
+        "title": "Vision-language models as zero-shot annotators for animal pose estimation",
+        "authors": [
+          "Genji Kawakita"
+        ],
+        "published": "2026-12-08T16:23:00Z",
+        "updated": "2026-12-08T16:23:00Z",
+        "abstract": "Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation. Recent work suggests that vision-language models (VLMs) can draft these labels from plain-text descriptions, yet it remains unclear which models are reliable, whether self-reported annotation confidence can flag errors for review and how well their labels train downstream pose models. Here we benchmarked 13 general-purpose VLMs on three datasets spanning interacting mice, mouse locomotion and wild mammals. Leading models, led by Gemini 4 Neon, performed as reliably as individual human annotators. On interacting mice, several models agreed more closely with the multi-annotator consensus than individual humans did. Top models also generalized across camera views and species. On complex scenes with occlusion, self-reported annotation confidence helped flag uncertain placements for selective human review. Furthermore, DeepLabCut models trained on unedited VLM labels performed on par with human-trained models on locomotion recordings, closely reproducing paw trajectories while diverging mainly on landmarks without sharp visual boundaries, such as points along the tail. At roughly 0.03 to 7 USD per 100 images, keypoint annotation by VLMs paired with selective human review offers a practical alternative to manual labelling from scratch. To support this workflow, we developed Keypoint Draft, an open-source tool that lets researchers describe keypoints in plain language, review proposed labels and export them for training in DeepLabCut or SLEAP."
+      },
+      "hash": "8e8ad4737ba6c54cac9fcd06ad999c4f7b8cdafb7817b56c2d95f56cff6846e6",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13531": {
+      "entry": {
+        "arxiv_id": "2612.13531",
+        "version": 1,
+        "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+        "authors": [
+          "Zhicheng Zheng",
+          "Cheng Zhang",
+          "Shengping Yu",
+          "Tianxiang Zhao"
+        ],
+        "published": "2026-12-08T17:12:32Z",
+        "updated": "2026-12-08T17:12:32Z",
+        "abstract": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+        "comment": "20 pages, 8 figures, 20 tables. Code: https://github.com/Perseus037/FoldBlock"
+      },
+      "hash": "417ed0807e9f9665a804325a072a6fe072ef7afefacf8a05dccf4ba4a27cfc77",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13552": {
+      "entry": {
+        "arxiv_id": "2612.13552",
+        "version": 1,
+        "title": "Training Language Models to Orchestrate Their Own Exploration",
+        "authors": [
+          "Ian Wu",
+          "Yuxiao Qu",
+          "Amrith Setlur",
+          "Shilun Li",
+          "Xuandi Ren",
+          "Satyaki Chakraborty",
+          "Venkatesan Guruswami",
+          "Aviral Kumar"
+        ],
+        "published": "2026-12-08T17:24:48Z",
+        "updated": "2026-12-08T17:24:48Z",
+        "abstract": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+        "comment": "preprint v1; 2026-12-08"
+      },
+      "hash": "013e427e2270fce03169a7668bc17a5f3c051bccb1bc15f2b196223b313868ea",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13587": {
+      "entry": {
+        "arxiv_id": "2612.13587",
+        "version": 1,
+        "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+        "authors": [
+          "Ziru Chen",
+          "Ramya Sree Boppana",
+          "Linfeng Song",
+          "Mehran Khodabandeh",
+          "Nanyun Peng",
+          "Huan Sun",
+          "Florian Luisier",
+          "Honglong Cai"
+        ],
+        "published": "2026-12-08T17:45:43Z",
+        "updated": "2026-12-08T17:45:43Z",
+        "abstract": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval, SkillOpt-GDP improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points. To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. Our analysis shows that critique quality determines the usefulness of candidate skill updates, and validation determines whether the updates are retained correctly. In short, our results establish the feasibility of reference-free skill evolution while identifying LLM self-verification as a key bottleneck for scalable agent self-evolution."
+      },
+      "hash": "2424d98cc77f309eb8631fb72250d6fa0c1f9f9d7cb0171eaaaa4dc44beabcde",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13589": {
+      "entry": {
+        "arxiv_id": "2612.13589",
+        "version": 1,
+        "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+        "authors": [
+          "Sike Xiang",
+          "Yuqicheng Zhu",
+          "Bohang Sun",
+          "Amir Atapour-Abarghouei",
+          "Jialin Yu"
+        ],
+        "published": "2026-12-08T17:48:11Z",
+        "updated": "2026-12-08T17:48:11Z",
+        "abstract": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable for 15.04\\% of default errors on SimpleQA at a candidate depth of 20. However, we observe a temporal asymmetry: factual errors are easier to detect late in denoising, when corrective interventions have already become less effective. Motivated by these findings, we formulate hallucination mitigation as a selective trajectory search problem and introduce ReTrace, a framework that uses late-stage evidence from previous trajectories to guide early interventions in subsequent runs. ReTrace reassesses alternative trajectories without access to gold answers and uses Learn Then Test (LTT) to select search policies under constraints on detection misses among recoverable errors and harm to originally correct answers. On SimpleQA with Dream, ReTrace corrects 60 default errors while damaging only two correct responses, raising accuracy from 2.66\\% to 9.35\\%. Experiments across multiple dLLM backbones and factual question answering benchmarks demonstrate the potential of trajectory search for hallucination mitigation without updating backbone parameters or accessing external knowledge at inference time."
+      },
+      "hash": "d6d0f3e6fb02e988a70aa8e0a1fc7152781807f40a738f9bea643fabdab5a476",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13599": {
+      "entry": {
+        "arxiv_id": "2612.13599",
+        "version": 1,
+        "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+        "authors": [
+          "Dongyue Lu",
+          "Guian Fang",
+          "Ao Liang",
+          "Wei Chow",
+          "Lingdong Kong",
+          "Camille Simon Chane",
+          "Wei Tsang Ooi"
+        ],
+        "published": "2026-12-08T17:58:04Z",
+        "updated": "2026-12-08T17:58:04Z",
+        "abstract": "Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade. Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames. Built on this benchmark, EventPilot-VLM integrates events into a pretrained VLM through gated local event injection, binding fine-grained motion to its corresponding image region while preserving pretrained visual semantics and token layout, alongside compact global temporal tokens for scene-level dynamics, enabling single-stage training with no separate alignment. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs. Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.",
+        "comment": "40 pages, 21 figures, 24 tables; Project page at https://eventpilot-drive.github.io/ Code at https://github.com/DylanOrange/EventPilot Dataset at https://huggingface.co/datasets/dylanorange/EventPilot"
+      },
+      "hash": "7c1a76a0d4ea6f1c7a4b2579f9aa0a2e9db73241fa6113901886e86302bc0816",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13610": {
+      "entry": {
+        "arxiv_id": "2612.13610",
+        "version": 1,
+        "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+        "authors": [
+          "Etienne Le Naour",
+          "Tahar Nabil",
+          "Nicolas Vautier"
+        ],
+        "published": "2026-12-08T18:02:52Z",
+        "updated": "2026-12-08T18:02:52Z",
+        "abstract": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. Notably, it remains robust to missing observations and irrelevant covariates at inference time, making it particularly suitable for real-world forecasting scenarios. (ii) It also establishes a new state of the art in zero-shot imputation. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost."
+      },
+      "hash": "1e27dbcdb9e1c0856bc5e0b8ae87a3f85d674d346325c13df9a14cb539eab2d0",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13614": {
+      "entry": {
+        "arxiv_id": "2612.13614",
+        "version": 1,
+        "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+        "authors": [
+          "Umair Mehmood Imam"
+        ],
+        "published": "2026-12-08T18:04:59Z",
+        "updated": "2026-12-08T18:04:59Z",
+        "abstract": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+        "comment": "7 pages, 4 figures, 9 tables. Examples: https://github.com/binericai/heimdal-examples"
+      },
+      "hash": "496b65150d0b25702e2233e56c3aed4cb1d360d9a6ebeaba957834b1159ce6f5",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13625": {
+      "entry": {
+        "arxiv_id": "2612.13625",
+        "version": 1,
+        "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+        "authors": [
+          "Yunqi Zhou",
+          "Chengjie Jiang",
+          "Haowen Zheng",
+          "Xitian Wang",
+          "Shouzheng Xu",
+          "Zexing Long",
+          "Letian Shi",
+          "Xiaofeng Fan",
+          "Jiafeng Yan",
+          "Sihang Zhao",
+          "Chun Yuan",
+          "Jing Li"
+        ],
+        "published": "2026-12-08T18:13:32Z",
+        "updated": "2026-12-08T18:13:32Z",
+        "abstract": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference. In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning. To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
+        "comment": "Code: https://github.com/kiki-zyq/FOVIS"
+      },
+      "hash": "4fd2d073d79cb9e12159bfc91dd1867d713162488f0fa80d90ec1eb82e091601",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13633": {
+      "entry": {
+        "arxiv_id": "2612.13633",
+        "version": 1,
+        "title": "Safe Deployment-Time Learning from Untrusted Users",
+        "authors": [
+          "Derda Kaymak",
+          "Bing Liu"
+        ],
+        "published": "2026-12-08T18:23:03Z",
+        "updated": "2026-12-08T18:23:03Z",
+        "abstract": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points."
+      },
+      "hash": "80c27ee0d8c8258a9dfdf729d53869ffe757986bfb0822de131d29b0bd82639f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13645": {
+      "entry": {
+        "arxiv_id": "2612.13645",
+        "version": 1,
+        "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+        "authors": [
+          "Sweta Jena",
+          "Shruthi Muthukumar",
+          "Adithya Casichetty Addepalli",
+          "Likhit Bhogadi",
+          "Ronit Jalihal",
+          "Hemang Jain",
+          "Ponnurangam Kumaraguru"
+        ],
+        "published": "2026-12-08T18:28:55Z",
+        "updated": "2026-12-08T18:28:55Z",
+        "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+        "comment": "Accepted at the 1st IJCAI Workshop on Safe Physical AI (SPAI). 15 pages"
+      },
+      "hash": "41907992738edefb1887bf7ccb3d07721a4ed77404d1ee3292354e8a71c27586",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13667": {
+      "entry": {
+        "arxiv_id": "2612.13667",
+        "version": 1,
+        "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+        "authors": [
+          "Mina Mikhael"
+        ],
+        "published": "2026-12-08T18:46:57Z",
+        "updated": "2026-12-08T18:46:57Z",
+        "abstract": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
+        "comment": "Accepted at the New in ML (NewInML) workshop at NeurIPS 2026. Non-archival"
+      },
+      "hash": "4cd168a0120c996faa3deb078462028616694be5bdc4443d9795308014f9bf3f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.13697": {
+      "entry": {
+        "arxiv_id": "2612.13697",
+        "version": 1,
+        "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+        "authors": [
+          "Yunshan Li",
+          "Runyi Yang",
+          "Qiaoyu Zhu",
+          "Zihao Yan",
+          "Zhongang Qi",
+          "Kanzhi Wu"
+        ],
+        "published": "2026-12-08T18:59:35Z",
+        "updated": "2026-12-08T18:59:35Z",
+        "abstract": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.",
+        "comment": "15 pages, 4 figures, 6 tables"
+      },
+      "hash": "6caa3d66a2ed09f273cb07b6f7234d609f9278a126c28ec1146c297d15084181",
       "status": "queued",
       "attempts": 0,
       "error": null,
