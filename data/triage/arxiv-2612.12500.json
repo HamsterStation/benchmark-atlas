@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "id": "arxiv-2612.12500",
   "arxivId": "2612.12500",
-  "version": 1,
+  "version": 2,
   "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
-  "paperUrl": "https://arxiv.org/abs/2612.12500v1",
-  "assessedAt": "2026-12-09T14:57:09Z",
+  "paperUrl": "https://arxiv.org/abs/2612.12500v2",
+  "assessedAt": "2026-12-10T16:55:45Z",
   "policyVersion": 5,
   "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
-  "materialHash": "54f74940d911cbd164eaa9d19fd3f03e82ac3d4f9b04919bacbc8b60d4c30e23",
+  "materialHash": "0ed5dac19d229b778680316e61142472827f1b9b323ef82dc456ab69c59c0292",
   "materialScope": "abstract_and_arxiv_metadata",
   "decision": "needs_evidence",
-  "score": 5,
+  "score": 3,
   "scoreMax": 11,
   "reasons": [
     "摘要级证据不足以自动收录，保留材料等待补充"
@@ -19,6 +19,7 @@
   "missingSignals": [
     "明确提出新的评测资料或框架",
     "描述评分指标或评测协议",
+    "材料中提供代码或数据链接（未核验内容）",
     "讨论泛化、污染、稳健性或人工核验"
   ],
   "evidence": [
@@ -28,7 +29,7 @@
       "weight": 1,
       "excerpt": "We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit.",
       "source": "abstract",
-      "sourceUrl": "https://arxiv.org/abs/2612.12500v1"
+      "sourceUrl": "https://arxiv.org/abs/2612.12500v2"
     },
     {
       "signal": "baseline_comparison",
@@ -36,7 +37,7 @@
       "weight": 1,
       "excerpt": "On HumanEval-Decompile Track B, Rosetta's output passes the re-execution tests on 85.37% of stripped binaries, compared with 76.83% for the same backbone before post-training, using the same prompt and inference effort setting, while generating 62% fewer tokens.",
       "source": "abstract",
-      "sourceUrl": "https://arxiv.org/abs/2612.12500v1"
+      "sourceUrl": "https://arxiv.org/abs/2612.12500v2"
     },
     {
       "signal": "scale_or_coverage",
@@ -44,22 +45,11 @@
       "weight": 1,
       "excerpt": "We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit.",
       "source": "abstract",
-      "sourceUrl": "https://arxiv.org/abs/2612.12500v1"
-    },
-    {
-      "signal": "resource_link",
-      "label": "材料中提供代码或数据链接（未核验内容）",
-      "weight": 2,
-      "excerpt": "https://github.com/HACKE-RC/rosetta",
-      "source": "arxiv_comment",
-      "sourceUrl": "https://arxiv.org/abs/2612.12500v1"
+      "sourceUrl": "https://arxiv.org/abs/2612.12500v2"
     }
   ],
-  "resourceCandidates": [
-    "https://github.com/HACKE-RC/rosetta",
-    "https://huggingface.co/rexion-ai/rosetta"
-  ],
-  "declaredVenue": "17 pages, 12 figures, 7 tables. Project page: https://rosetta.rcx86.me/ ; Code: https://github.com/HACKE-RC/rosetta ; Weights & Datasets: https://huggingface.co/rexion-ai/rosetta",
+  "resourceCandidates": [],
+  "declaredVenue": "17 pages, 12 figures, 8 tables. v2: added uncapped open-weight thinking baselines on OOD-454 (DeepSeek-V4.1-Flash, DeepSeek-V4-Pro, GLM-5.4) and zero-shot raw assembly (asm -> C) transfer probe. Project page and code: https://rosetta.rcx86.me/",
   "venueVerified": false,
   "qualityVerified": false
 }
