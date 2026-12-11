@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.16566",
+  "arxivId": "2612.16566",
+  "version": 1,
+  "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+  "paperUrl": "https://arxiv.org/abs/2612.16566v1",
+  "assessedAt": "2026-12-11T18:15:48Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "0ffa128df346c43e85472323b201cc0154562df647afba91eb1b9a558d9c8fc3",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "excluded",
+  "score": 6,
+  "scoreMax": 11,
+  "reasons": [
+    "未找到 LLM / Agent 评测对象与基准主题的共同证据"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "给出任务规模或覆盖范围",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "The task is challenging, requiring the estimation of interdependent geometry, object poses, camera parameters and latent physical properties across scenes with diverse objects, occlusions and camera motion.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.16566v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "On a new testbed of 100 synthetic rigid-body videos from CLEVRER, Physion++ and PhysInOne, covering multi-object collisions, motion-revealed physical properties and diverse everyday scenes, PhysCoder outperforms both its hand-designed initial algorithm and an agent that sets scene values directly from the video, on all evaluated metrics, reducing position error by 42% and object-scale error by 10% relative to the former, and by $2.6\\times$ and $2.9\\times$ relative to the latter.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.16566v1"
+    },
+    {
+      "signal": "baseline_comparison",
+      "label": "报告基线或多个模型的评测",
+      "weight": 1,
+      "excerpt": "PhysCoder features two key innovations: (i) Search over algorithms, where instead of guessing scene parameters directly, the agent reconfigures, composes and writes numerical methods that fit all scene values to low-level visual features (depth maps and cameras, with the masks and meshes of objects and surfaces); and (ii) Numerical feedback, which compares rendered simulations with these features for every object and frame alongside step-level diagnostics, enabling the agent to identify reconstruction errors and refine the corresponding numerical algorithms without relying on a VLM to perceive subtle visual differences.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.16566v1"
+    },
+    {
+      "signal": "resource_link",
+      "label": "材料中提供代码或数据链接（未核验内容）",
+      "weight": 2,
+      "excerpt": "https://github.com/davidfox-66/PhysCoder",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.16566v1"
+    }
+  ],
+  "resourceCandidates": [
+    "https://github.com/davidfox-66/PhysCoder",
+    "https://davidfox-66.github.io/PhysCoder/"
+  ],
+  "declaredVenue": "37 pages, 18 figures, 11 tables. Project page: https://davidfox-66.github.io/PhysCoder/",
+  "venueVerified": false,
+  "qualityVerified": false
+}
