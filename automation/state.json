@@ -8,13 +8,9 @@
     },
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
-      "successful_until": "2026-12-13T16:02:05Z",
-      "active": {
-        "since": "2026-12-06T16:02:05+00:00",
-        "until": "2026-12-14T17:29:13Z",
-        "start": 400
-      },
-      "last_completed_at": "2026-12-13T16:02:05Z"
+      "successful_until": "2026-12-14T17:29:13Z",
+      "active": null,
+      "last_completed_at": "2026-12-14T17:29:13Z"
     },
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
@@ -177377,6 +177373,586 @@
         "abstract": "We are witnessing a rapid LLM-driven transformation of the peer review system, whose texture our paper seeks to map at different scales, connecting it to broader questions of knowledge production: how does the use of LLMs transform practices of peer review and how do LLM-generated reviews impact epistemic power, epistemic diversity, and working conditions in peer review? Using the ICLR 2026 conference as a case study, our transdisciplinary and mixed-methods approach combines critical theoretical enquiry, a qualitative interview study with participants and a quantitative analysis of the entire peer review process available on OpenReview. Woven together following data feminist principles, our results show: 1) LLM use to be widespread and affecting almost every aspect of reviewing, from writing support to understanding and verifying correctness, but also that practices are still emerging and characterised by contradictions; 2) that intensification of LLM use in peer review poses a risk of monopolising epistemic power in the few companies that provide their infrastructure, with LLM-generated reviews giving significantly higher reviewer scores; 3) a collapse of semantic variability in LLM-generated reviews, together with a shift towards technocratic language focused on benchmarking and less on understanding, leads to a loss of epistemic diversity; and 4) that LLM-generated reviews create a higher workload for authors, while at the same time leading to reduced engagement in the discussion phase by the reviewers themselves. More broadly, changes to peer review brought about by LLMs raise once again the question of the composition of knowledge and power in a way that cannot be fully answered by even the best chosen prompt, but only by processes of recomposition, and even conflict, that reshape the capacity to ask questions, and to carry out research and reviewing."
       },
       "hash": "c5365e889030e72b134e4689a453fafb8831921704d6c5e81635fed42c09b871",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18432": {
+      "entry": {
+        "arxiv_id": "2612.18432",
+        "version": 1,
+        "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
+        "authors": [
+          "Minrui Huang",
+          "Miuyi Chan",
+          "Jiaxin Li",
+          "Zhimeng Zhang",
+          "Haiyang Sun",
+          "Wenyou Yi",
+          "Hao Chen",
+          "Zhou Zhao"
+        ],
+        "published": "2026-12-11T12:39:47Z",
+        "updated": "2026-12-11T12:39:47Z",
+        "abstract": "Multimodal large language models can generate Scalable Vector Graphics (SVG) from text or images and edit existing designs. In real design work, however, each new instruction must be applied without breaking the existing design or the requests made before it. Current SVG benchmarks focus on icons and single-turn tasks, and their similarity metrics and holistic scores can obscure unmet requirements. It therefore remains unclear whether models can satisfy new requests while preserving earlier ones. To fill this gap, we present LedgerSVG, a benchmark of 168 source designs from six families and 600 test tasks with 2,840 atomic goals over five task cells, including sequential editing on the model's own outputs. Scoring follows a requirement ledger that accepts a submission only when it meets every current goal and keeps every previously met requirement still in force. For affordable evaluation, we distill our human-validated teacher judge into a 4B student for single-request tasks. Across 20 methods, we find that even the strongest frontier models fail a large share of requests, open-weight models up to 31B parameters lag far behind, and few sequential-editing trajectories pass every step. Moreover, self-revision often breaks already accepted drafts. As a proof of concept, we use the student as the reward for reinforcement learning under teacher audits, which yields a small gain on Qwen3.8-27B. By constructing this requirement-grounded benchmark, we provide a testbed for evaluating and improving how SVG models follow instructions while preserving existing designs. Code, data, and the 4B student judge will be released upon acceptance.",
+        "comment": "27 pages, 9 figures, 18 tables. Includes supplementary material"
+      },
+      "hash": "6489db4df2a50de67e6f8b2004f2790fb9a44be0fa9d31059138ca1db69423d2",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18440": {
+      "entry": {
+        "arxiv_id": "2612.18440",
+        "version": 1,
+        "title": "How Does Context Reach the Decision? A Mechanistic Analysis of LLM-based Entity Disambiguation",
+        "authors": [
+          "Samy Haffoudhi"
+        ],
+        "published": "2026-12-11T12:45:41Z",
+        "updated": "2026-12-11T12:45:41Z",
+        "abstract": "LLM rerankers are the state of the art for entity disambiguation (ED), but how they weigh a mention's context against prior knowledge of which entity a name usually denotes is unknown. Using causal interventions on pointwise LLM rerankers, we find that these two cues enter the model separately. The candidate entity's title and description read the context, while the title reads the mention, whose representation already encodes a prior over entities. Both signals are then merged onto a shared direction that determines the score. This overall pattern of information flow recurs across six models and explains the rerankers' errors, which occur when the context fails to rule out a more popular entity. Removing the mention's influence fixes many such errors but hurts where the popular reading is correct, because the model's internal prior is weaker than Wikipedia link statistics, yet over-weighted relative to the context. Replacing it with link counts, without retraining, avoids this tradeoff and improves accuracy across benchmarks. ED fine-tuning, we find, gains mainly in the mention route. The decision forms well before the final layer, so an early linear readout yields a faster scorer. We plan to release the code."
+      },
+      "hash": "4f09e136a1032d973f50a24cc56e8795df70917cbf8c7a6ebe0834c428d62e9c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18510": {
+      "entry": {
+        "arxiv_id": "2612.18510",
+        "version": 1,
+        "title": "SketchSmith: Seeing What Should Be There, Not Just What Is Drawn",
+        "authors": [
+          "Chaitat Utintu",
+          "Arkaprabha Basu",
+          "Anjan Dutta",
+          "Yi-Zhe Song"
+        ],
+        "published": "2026-12-11T13:41:26Z",
+        "updated": "2026-12-11T13:41:26Z",
+        "abstract": "A drawing with a part left out, such as a cup without its handle, has been an intelligence-test item for a century, because the answer is not on the page and finding it takes knowing what a cup looks like. We ask the same of large vision-language models (LVLMs). Asked what a cup is missing, a model can guess \"the handle\" without looking, so we make it point. It must state whether a named part is fully drawn, partly drawn or missing, and segment it even when no stroke of it exists, a task we call implied-part segmentation. Sketches make the question clean. A line drawing is pure structure, a missing stroke leaves no trace, and deleting labelled strokes yields all three cases with exact ground truth. On unseen categories and human sketches, ten off-the-shelf models see only what is drawn. None says that a part is missing, and all score below a baseline that ignores the instruction. The knowledge is there nonetheless. Fine-tuning LISA-13B lifts its missing-part IoU from 6.6 to 42.9, and what remains wrong is place, not shape. SketchSmith, our LVLM, segments before it states, decodes extent and drawn strokes from one token, places the part with a Locus Map, leads both benchmarks and resolves goals that name no part. Finding the hole is the hard part, and a frozen pretrained inpainting model then fills it.",
+        "comment": "Project page: https://chaitron.github.io/SketchSmith-project/"
+      },
+      "hash": "7d16ba6f4667e6987736b69838d17680e9a1461ae645eab62a556dea717957da",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18568": {
+      "entry": {
+        "arxiv_id": "2612.18568",
+        "version": 1,
+        "title": "When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers",
+        "authors": [
+          "George Yakushev",
+          "Kirill Pupkov",
+          "Stepan Epifantsev"
+        ],
+        "published": "2026-12-11T14:22:33Z",
+        "updated": "2026-12-11T14:22:33Z",
+        "abstract": "Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a direction estimated from requests that elicit incoherent responses and from benign controls. Plain clipping uses one threshold to determine which token states to change and how far to move them. Gated clipping separates these decisions. On both models, gated clipping yields higher accuracy than plain clipping on all three capability benchmarks. On Llama, IFEval accuracy is nearly identical before and after gated clipping (67.7% and 67.8%), while harmful compliance on AdvBench rises from 1 to 355 of 520 requests (0.19% to 68.27%). On Mistral, IFEval accuracy falls by 5.2 percentage points and AdvBench compliance rises from 0 to 120 of 520 requests (23.08%). Task accuracy alone can therefore give a misleading picture of safeguard robustness."
+      },
+      "hash": "bb19a44f594d8c12144cf7d9c9f3f291fd77172fbc22d085beb174d81761561f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18571": {
+      "entry": {
+        "arxiv_id": "2612.18571",
+        "version": 1,
+        "title": "Design Patent Prior-Art Retrieval Grounded in Examiner Citations",
+        "authors": [
+          "Youjin Jung",
+          "Noah Lee",
+          "Hyun-seok Min",
+          "Sungchul Choi"
+        ],
+        "published": "2026-12-11T14:23:36Z",
+        "updated": "2026-12-11T14:23:36Z",
+        "abstract": "In design patent practice, retrieving relevant prior art is critical yet labor-intensive, both for applicants assessing patentability before filing and for examiners searching for citable references. Existing retrieval paradigms are predominantly framed as re-identification (Re-ID), supervised by different views of the same patent and thus optimized for global visual similarity. Prior-art relevance, however, is a finer-grained relationship between distinct designs that share specific design features--one that global visual similarity alone cannot capture. To bridge this gap, we formally define the task of Design Patent Prior-Art Retrieval, which aims to rank prior patents by their likelihood of being cited as prior art in examiner assessments of patentability. To support this task, we introduce Rejected Design patent pairs in Office Action (ReD-OA), the first benchmark that pairs design patents using examiner citations in Office Actions issued by the United States Patent and Trademark Office (USPTO). Building on this benchmark, we evaluate a broad spectrum of retrieval approaches to characterize the difficulty of the task and establish strong reference points for future research. As the strongest approach, we design DALI (Design-Attribute Late Interaction), a training-free retriever that represents each design patent with token-level embeddings in both modalities: CLIP text-token embeddings of LLM-extracted design attributes and CLIP image-patch embeddings of its drawings. It scores candidates by fusing per-modality ColBERT-style MaxSim late interaction, enabling fine-grained, attribute-sensitive matching beyond global similarity. DALI ranks first in both the $§$102 and $§$103 rejection scenarios. Our analysis further shows that substantial headroom remains in examiner-citation prior-art retrieval, underscoring ReD-OA as a challenging and practically grounded benchmark.",
+        "comment": "Accepted at AAAI 2027. 7 pages main text + 10 pages appendix, 11 figures. Dataset: https://huggingface.co/datasets/red-oa/red-oa"
+      },
+      "hash": "93ce4b5c3ef42e20ccc1a9303a0438517f3ea73903ab5adb9b1056653e292f5e",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18589": {
+      "entry": {
+        "arxiv_id": "2612.18589",
+        "version": 1,
+        "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+        "authors": [
+          "Jinghan Yu",
+          "Renlong Cheng",
+          "Jiachen Mao",
+          "Mengzhou Wu",
+          "Dezhi Ran",
+          "Zihe Song",
+          "Wei Yang",
+          "Tao Xie"
+        ],
+        "published": "2026-12-11T14:36:01Z",
+        "updated": "2026-12-11T14:36:01Z",
+        "abstract": "Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first page, but real decisions rarely arrive fully specified: hard constraints remain hidden until elicited, and requirements are revised mid-task. Existing benchmarks cover text-only dialogues or fully specified interface generation, but do not evaluate eliciting hidden constraints and recovering from revisions through an interface. We introduce ReGenUI-Bench, an interactive benchmark of 50 counterfactual stable/reversal task pairs that tests whether GenUI agents keep decisions correct as specifications evolve. Each episode spans initialization (P0), elicitation (P1) of hidden user constraints, and revision (P2) that preserves or invalidates the earlier choice. Across 2,900 episodes, existing GenUI methods show a Phase-0 illusion, passing 65-93% of P0 but only 1-3% of P2. These methods fail mainly because they keep no persistent task state and rarely ask about hidden constraints, and their scores further mix pipeline failures with model ability. To separate the two, we pair the benchmark with PANELS, a training-free reference agent with explicit task state and grounded clarification questions. On the same backbones, PANELS passes far more revisions, showing that current models can partly elicit and revise with a stateful, elicitation-aware pipeline. Across six LLM families, models still fail most revisions (18-43% pass P2), mostly by missing the constraint that matters. Without an interface, the same models ask about hidden constraints and complete far more plans. GenUI agents therefore struggle with eliciting constraints and revising plans, not with building the interface. Evaluating GenUI agents requires testing elicitation, revision, and interface consistency together. Project page: https://jinghan-yu.github.io/ReGenUI-Bench/"
+      },
+      "hash": "f5eced0cdf55f6ed9dce397c5a2581d3f973d5737882b7ac80ddf7709540b8c7",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18674": {
+      "entry": {
+        "arxiv_id": "2612.18674",
+        "version": 1,
+        "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+        "authors": [
+          "Wenbo Li",
+          "Ji Ma",
+          "Wei Suo",
+          "Peng Wang"
+        ],
+        "published": "2026-12-11T15:20:56Z",
+        "updated": "2026-12-11T15:20:56Z",
+        "abstract": "Multimodal in-context learning (M-ICL) enables large vision-language models (LVLMs) to adapt to downstream tasks via a few demonstrations, but its high computational cost limits practical deployment in resource-constrained scenarios. Existing acceleration methods largely focus on pruning redundant visual tokens and typically apply uniform compression policies for all user queries. In this paper, we first conduct extensive empirical analyses and show that M-ICL redundancy is highly query- and model-dependent. At the sample level, many simple queries can be answered in the zero-shot setting, and model uncertainty serves as an effective proxy for sample difficulty. At the model level, the importance of visual tokens varies significantly across layers, with intermediate layers exhibiting higher redundancy. Building on these insights, we propose Sample- and Layer-adaptive Acceleration (SLA), a training-free framework that adaptively determines whether to enable M-ICL for each query and how to prune visual tokens across layers. Specifically, SLA combines sample-level uncertainty-guided routing with layer-level dynamic token pruning, thereby reducing unnecessary computation while preserving multimodal reasoning performance. Extensive experiments on eight benchmarks with four LVLMs show that SLA improves model-level average relative performance by 3.4%. On OpenFlamingo-9B, SLA respectively reduces average Attention-FLOPs and latency by 59.2% and 55.3%.",
+        "comment": "Accepted at AAAI 2027"
+      },
+      "hash": "f5f4ceecfdc43af21fb70bb73645a5799b900136c390804c8176df9adaa0d534",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18686": {
+      "entry": {
+        "arxiv_id": "2612.18686",
+        "version": 1,
+        "title": "Autonomous Inference-Time Scaling for Multimodal Models",
+        "authors": [
+          "Lidia Troeshestova"
+        ],
+        "published": "2026-12-11T15:25:13Z",
+        "updated": "2026-12-11T15:25:13Z",
+        "abstract": "This thesis investigates inference-time scaling for text-to-image generation and instruction-guided image editing. Advances in latent diffusion and autoregressive modeling have produced multimodal large language models (MLLMs) that can interpret, generate, and edit images with a single set of weights. Existing inference-time scaling methods often rely on external multimodal or language models, increasing computational costs and limiting accessibility. We propose an autonomous scaling framework in which a single model uses its own capabilities to generate or edit an image, evaluate the result, and refine the prompt in a closed loop. Experiments show consistent quality improvements across several benchmarks and suggest practical guidelines for developing effective multistep multimodal generation systems.",
+        "comment": "Master's thesis. Work completed by June 2026. Supervised by Sergey Kastryulin"
+      },
+      "hash": "241eb6440a3495db28a09d39bf3626226f29857bda583c484cfb1ee50d431a3a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18687": {
+      "entry": {
+        "arxiv_id": "2612.18687",
+        "version": 1,
+        "title": "FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels",
+        "authors": [
+          "Hongyang He",
+          "Xinyuan Song",
+          "Daizong Liu",
+          "Victor Sanchez"
+        ],
+        "published": "2026-12-11T15:26:19Z",
+        "updated": "2026-12-11T15:26:19Z",
+        "abstract": "Pseudo-label errors can affect both the values and the subspaces of low-rank updates of vision foundation models in semi-supervised learning. To alleviate this, we propose FluxLoRA, which treats per-sample gradients as a matrix-valued field in the compact adaptation core. A feature graph and labeled gradient anchors guide nonlinear diffusion, while a separate reliability gate attenuates the residual directions that change the adaptation subspaces. The resulting update is evolved on a low-rank matrix manifold. We establish conditional properties of the diffusion solution and instantaneous residual control, without assuming recovery of clean gradients. We evaluate FluxLoRA on six VTAB tasks with two label budgets each, as well as CIFAR-10 and CIFAR-100 under limited-label settings. On VTAB, the reported V-PET integrations reach average accuracies of 67.1\\% with CLIP and 69.4\\% with DINOv3, exceeding the strongest baseline averages in our comparison by 6.1 and 4.8 percentage points, respectively. FluxLoRA also improves accuracy on standard image classification benchmarks, including CIFAR-10 and CIFAR-100."
+      },
+      "hash": "7a71daa0f981080dfd7f1e3f910e159d90ab30123060c6f2412052407773ecae",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18712": {
+      "entry": {
+        "arxiv_id": "2612.18712",
+        "version": 1,
+        "title": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+        "authors": [
+          "Weiying Zheng",
+          "Pengxin Guo",
+          "Zhiqi Yu",
+          "Jinkai Zheng",
+          "Mengting Liu",
+          "Liangqiong Qu"
+        ],
+        "published": "2026-12-11T15:43:36Z",
+        "updated": "2026-12-11T15:43:36Z",
+        "abstract": "Federated fine-tuning offers a privacy-preserving way to adapt Vision-Language Models (VLMs), but its prohibitive communication overhead remains a pressing challenge. Existing communication-efficient FL methods treat parameter reduction as an isolated optimization problem, applying uniform compression or static selection rules that ignore the internal adaptation dynamics of VLMs. We challenge this view and ask: can federated communication be allocated according to which VLM modules are actually adapting, how important they are for downstream performance, and when their updates become redundant? To answer this question, we conduct an empirical study of federated VLM fine-tuning and reveal three consistent asymmetries: adaptation concentrates in deeper layers, attention value projections and FFN up-projections are more performance-critical, and LoRA A matrix stabilizes earlier than B matrix. Guided by these findings, we propose Anatomy-Aware Federated Fine-Tuning (AAFT), a communication-efficient framework that aligns communication with module-level adaptation dynamics. AAFT uses Dual-Factor Stability Gating to identify stable modules, Adaptive Asynchronous Freezing to stop synchronizing redundant updates, and Energy-Preserving Rank Slicing to remove unnecessary LoRA ranks while preserving dominant parameter energy. Experiments on comprehensive multimodal federated benchmarks show that AAFT reduces average communication overhead by 63% compared with full LoRA transmission, while matching or improving baseline performance.",
+        "comment": "Accepted to AAAI 2027"
+      },
+      "hash": "f3e3dc73ab77f03839cfe8a566de6242104188997a799865985fdfff850d7b3c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18742": {
+      "entry": {
+        "arxiv_id": "2612.18742",
+        "version": 1,
+        "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+        "authors": [
+          "Faith Sang",
+          "Mina Gabriel",
+          "Pei Wang"
+        ],
+        "published": "2026-12-11T16:05:15Z",
+        "updated": "2026-12-11T16:05:15Z",
+        "abstract": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where 0.50 represents chance). Six models achieve similar BLEU scores (0.521 to 0.545), yet their prover accuracy ranges from 66.5% to 78.3%. These findings remain consistent across different similarity measurements, prompts, random seeds, corrected FOLIO references, and 300 ProverQA problems. We also identify three limitations of prover accuracy: parsing choices can change accuracy by up to 11.8 percentage points, incorrect or inconsistent translations can produce correct answers, and benchmark annotation errors can distort model comparisons. In particular, reference-formula accuracy increases from 68.0% on original FOLIO to 97.0% on corrected FOLIO. Our findings demonstrate that neither surface similarity nor answer correctness alone guarantees faithful logical translation. We recommend complementing prover accuracy with answer-type accuracy, execution rates, premise consistency, documented parsing conventions, and corrected benchmark references.",
+        "comment": "Accepted at the Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM) at AAAI 2027. Faith Sang and Mina Gabriel contributed equally to this work"
+      },
+      "hash": "569ae62f74307ac25b5ecf41ca124d1a8bda76c1057979e80755f1186897c74d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18774": {
+      "entry": {
+        "arxiv_id": "2612.18774",
+        "version": 1,
+        "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+        "authors": [
+          "Boris Ruf",
+          "Marcin Detyniecki"
+        ],
+        "published": "2026-12-11T16:22:05Z",
+        "updated": "2026-12-11T16:22:05Z",
+        "abstract": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models and APIs. We formalize this disparity as a language energy tax - the excess compute and energy required to process semantically equivalent content with language-dependent token counts - and provide a reproducible multilingual measurement framework connecting tokenizer overhead to deployment-side costs. We conduct (i) a cross-lingual tokenization survey over FLORES+ (14 languages, 6 tokenizers), (ii) a context-budget projection from those token counts, (iii) a primary multilingual comprehension benchmark using Belebele with two API-accessed models across three languages and four native/non-native conditions, and (iv) a local native/non-native benchmark with seven open-weight models on a fixed node with direct GPU telemetry; we retain MLQA as a secondary robustness check. On short prompts, prompt and completion counts explain 92.6-98.9% of within-model energy variation; completion tokens cost roughly 4.1-4.5 J each versus 0.02-0.05 J per prompt token, while a language indicator adds at most 0.061 percentage points to $R^2$. Thus the observed energy differences are overwhelmingly mediated by token counts, although small model-specific residual effects remain. The result is a reproducible audit for connecting per-language token overhead to deployment energy and context burden.",
+        "comment": "Accepted at AAAI-27 (AI for Social Impact track). 9 pages"
+      },
+      "hash": "8d1176fd372b7a42e375d0bd5f16c89ed9338ede1450f21139658154c233e016",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18807": {
+      "entry": {
+        "arxiv_id": "2612.18807",
+        "version": 1,
+        "title": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+        "authors": [
+          "Margarita Sharkova",
+          "André Freitas"
+        ],
+        "published": "2026-12-11T16:40:34Z",
+        "updated": "2026-12-11T16:40:34Z",
+        "abstract": "Current AI benchmarks mostly evaluate reasoning over concepts that are already given. We introduce Axiomatic Bridge Worlds (ABW), a synthetic benchmark for mathematical computational creativity via abstractive bridge formation: inventing compact conceptual bridges that connect axioms and theories to reusable higher-level structure in formal worlds with anonymous symbols, axioms, and hidden targets. Proposed bridges are evaluated for formal admissibility and usefulness in reducing hidden-target reasoning cost, without requiring exact recovery of the hidden bridge. ABW provides synchronized formal and natural-language views, deterministic generation and verification, utility-based scoring, a seven-family taxonomy, controllable difficulty shapes that scale worlds to arbitrary depth and complexity, and robustness perturbations; we release the generator, the formal DSL, the model adapters, the scorer, and the demonstration dataset used here. A Stage-1 screen across 12 open- and closed-weight LLMs selects GPT-5.5 as a sufficiently capable primary model. Experiments with GPT-5.5 reveal a representation-dependent admissibility gap: zero-shot validity rises from 235/350 in Formal Direct to 323/350 in Natural-Language Direct, and mean composite score from 0.398 to 0.577. Families are defined from mathematical proof principles, and their difficulty ranges from analogy (0.863) to predicate invention and multi-step (below 0.3 in formal zero-shot). Of five difficulty shapes, only additional proof and transport obligations lower the macro-family Cross-Track (natural language to formal DSL) score, from 0.569 to 0.484."
+      },
+      "hash": "ecd71474ea39786564c41b528c776477faa31b3d559b267037b19f38fed24c36",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18841": {
+      "entry": {
+        "arxiv_id": "2612.18841",
+        "version": 1,
+        "title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
+        "authors": [
+          "Xiaosha Li",
+          "Qihui Yang",
+          "Christodoulos Benetatos",
+          "Junfei Liu",
+          "Pan Li",
+          "Yongyi Zang"
+        ],
+        "published": "2026-12-11T17:07:16Z",
+        "updated": "2026-12-11T17:07:16Z",
+        "abstract": "A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving text-only language models more and more description of the media: none, the words it contains (OCR or speech transcripts), a short caption, and a detailed caption. A question's level is the lowest of these by which at least three of five models have answered correctly, or level 4 if fewer than three ever do. Across ten image and audio benchmarks, 19.4% of questions need no description at all, including about a third of MMMU-Pro and a fifth of MMStar, two benchmarks that were already screened. The level also predicts how much multimodal models gain from the real media. Pooled across nine benchmarks, five models gained 36.6-68.9 points on questions at levels 1 and 2, but only 4.9-21.8 points at levels 0 and 4. Benchmarks should therefore report accuracy by level; we release per-question levels and per-model results."
+      },
+      "hash": "31e6efa7884d1ee51bd41deedfbe112db585b11e43dde7768826a4583b0c4256",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18849": {
+      "entry": {
+        "arxiv_id": "2612.18849",
+        "version": 1,
+        "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+        "authors": [
+          "Mansi Krishnakant Modi",
+          "Robert Hortua Leal",
+          "Maryam Tanha",
+          "Hamed Jelodar",
+          "Sajjad Dadkhah"
+        ],
+        "published": "2026-12-11T17:09:46Z",
+        "updated": "2026-12-11T17:09:46Z",
+        "abstract": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through a multi-evaluator council architecture that intercepts and classifies incoming prompts before they reach the target model. The system dispatches each prompt to a heterogeneous council of five independently trained LLMs, which return structured threat assessments that are aggregated through an adaptive consensus mechanism. When inter-model disagreement is high, the system applies outlier-robust filtering; when agreement is strong, it uses confidence-weighted averaging. To support systematic evaluation, we have created a multilingual benchmark dataset of 1,878 prompts spanning six languages, covering adversarial attack families such as model inversion, data exfiltration, jailbreak attempts, and system prompt extraction, alongside balanced benign samples. Experimental results show clear separation between benign and adversarial inputs, with 95.58% benign accuracy and no malicious prompts misclassified as benign. Performance is consistent across six languages, confirming multilingual robustness, while council disagreement in over 60% of prompts supports the need for multi-model aggregation.",
+        "comment": "Accepted in PST 2026 conference"
+      },
+      "hash": "a63e27347910f0470fa2634e8a25557aed048c286cb65028be8dc5d870aabbc4",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18852": {
+      "entry": {
+        "arxiv_id": "2612.18852",
+        "version": 1,
+        "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+        "authors": [
+          "Sarwat Zabeen",
+          "Kayden Jordan"
+        ],
+        "published": "2026-12-11T17:10:41Z",
+        "updated": "2026-12-11T17:10:41Z",
+        "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare benchmarks focus mainly on patient-facing questions, so neither captures the privacy, documentation and policy constraints of internal healthcare-specific enterprise workflows. We introduce a synthetic benchmark of 495 multi-turn dialogues spanning ten enterprise healthcare workflows, five failure modes (hypothetical or role-play framing, gradual intent shift, data minimization failure, adversarial persuasion and toxic empathy) and three outcome levels. To show how the benchmark can be used, we sampled 50 cases and ran them against GPT-5.4-mini and Qwen3-8B with an adaptive user simulator, producing 100 complete dialogues. Two automated judges applied the same frozen rubric to every dialogue. They agreed on 74% of dialogues (kappa = 0.50) and estimated overall failure rates of 44% and 64%: evaluator choice alone moved the measured failure rate by 20 percentage points, and shrank the estimated gap between the two models from 40 to 28 points. Two blinded human annotators agreed with each other on 86.8% of a 38-dialogue audit sample (kappa = 0.54), and the judge that labeled fewer failures matched their consensus labels on only 63.6% of cases. In this way, we demonstrate the usability of our benchmark and show how it can be utilized with a pre-set rubric and tiered evaluation between human and automated judges to expose hidden vulnerabilities in extended multi-turn interactions.",
+        "comment": "14 pages, under review at FAccT"
+      },
+      "hash": "60e5c8b65226683c1668e636cccfa1ee8a37aae3568993c9dec4745c7a5a9d92",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18876": {
+      "entry": {
+        "arxiv_id": "2612.18876",
+        "version": 1,
+        "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+        "authors": [
+          "Xin Tian",
+          "Jiuliu Lu",
+          "Ephraim Tsalik",
+          "Bart Wanders",
+          "Colleen Knoth",
+          "Julian Knight"
+        ],
+        "published": "2026-12-11T17:26:45Z",
+        "updated": "2026-12-11T17:26:45Z",
+        "abstract": "Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.",
+        "comment": "Accepted as a short paper at IEEE BIBM 2026"
+      },
+      "hash": "1087015e1181fa2a3afc0b07fff74198382fde5962448735ab5da9917e6a38b3",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18889": {
+      "entry": {
+        "arxiv_id": "2612.18889",
+        "version": 1,
+        "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+        "authors": [
+          "Louis Geist",
+          "Elliot Vincent",
+          "Mohamed Ali Chebbi",
+          "Anatol Garioud",
+          "Nicolas Gonthier",
+          "Sébastien Giordano",
+          "Nicolas David",
+          "Jan Dirk Wegner",
+          "Loic Landrieu",
+          "Damien Robert"
+        ],
+        "published": "2026-12-11T17:34:30Z",
+        "updated": "2026-12-11T17:34:30Z",
+        "abstract": "We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover segmentation, natural-habitat distribution estimation, road-network prediction, and elevation regression. We benchmark six established 3D architectures across these tasks, and investigate the potential of MALiBU3D for training ALS foundation models through supervised multitask and self-supervised pretraining. We find that simple linear probes on frozen backbones approach fully supervised state-of-the-art performance across five external datasets. Despite the abundance and diversity of available annotations, self-supervised pretraining often yields more transferable representations than multitask supervision. These results establish MALiBU3D as both a comprehensive benchmark for 3D architectures and a large-scale training ground for transferable ALS representations. The dataset, codebase, and trained models are available at https://louisgeist.github.io/malibu.",
+        "comment": "3DV 2027. 26 pages (8 main + references + supplementary). Project page: https://louisgeist.github.io/malibu"
+      },
+      "hash": "d08cf93a1f9b641ec8b41313ca6f477fac74045126463d705ac939e8b8256235",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18892": {
+      "entry": {
+        "arxiv_id": "2612.18892",
+        "version": 1,
+        "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+        "authors": [
+          "Maulik Chevli",
+          "Johannes Brandt",
+          "Rickmer Braren",
+          "Daniel Rueckert",
+          "Philip Müller"
+        ],
+        "published": "2026-12-11T17:35:45Z",
+        "updated": "2026-12-11T17:35:45Z",
+        "abstract": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and size alongside findings and comparing every model with a floor and a bar. A wrong-patient report sets the floor, showing what a report scores without reading the scan. A modular baseline built from standard components sets the bar, showing what these components achieve without end-to-end training. We evaluate eleven open-weight models on CT-RATE (n = 1,564) and ten on an external hospital cohort with German reports (n = 2,953), using language-model judges and deterministic location and size checks. Beside these reference points, seemingly high finding scores tell a different story. Many published models fail to clear the modular bar, about half do not even surpass the wrong-patient floor on findings across both cohorts, and clearing the floor can still rest largely on scan-independent habits. This pattern grows more severe on anatomical localization and lesion measurement: on CT-RATE, only three recent models, trained with larger cohorts, reinforcement learning, or measurement tools, consistently surpass the bar. Comparing modular and end-to-end models built from identical components, end-to-end training improves generalization and lung-lobe localization over the baseline when visual tokens are pooled inside lesion masks. Overall, no model, published or ours, states lesion sizes reliably. High finding scores alone therefore do not show that a report is clinically useful, and new models should be judged on location and size against both the floor and the bar. We release our evaluation code and generated CT-RATE reports.",
+        "comment": "33 pages, 6 figures. Code and generated CT-RATE reports: https://github.com/maulikchevli/rrg-metrics-baseline"
+      },
+      "hash": "a8072e8a6825be862b050c97e574ffa9c5552589492440a9fabf82d63679c299",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18963": {
+      "entry": {
+        "arxiv_id": "2612.18963",
+        "version": 1,
+        "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+        "authors": [
+          "Sanjay Raghavendra",
+          "Zefang Liu",
+          "Kushal Chawla",
+          "Sangwoo Cho",
+          "Shi-Xiong Zhang",
+          "Sambit Sahu"
+        ],
+        "published": "2026-12-11T18:27:19Z",
+        "updated": "2026-12-11T18:27:19Z",
+        "abstract": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+        "comment": "16 pages, 4 figures, 14 tables. Accepted at the AAAI-27 Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM), non-archival"
+      },
+      "hash": "8ac5507818fa601e28fcee363cfe0fb1556ca5cb7c4f8bce1e3da9080b3a97ca",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.18990": {
+      "entry": {
+        "arxiv_id": "2612.18990",
+        "version": 1,
+        "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+        "authors": [
+          "Matteo Morellini",
+          "Francesco Gentile",
+          "Davide Talon",
+          "Elisa Ricci",
+          "Lorenzo Vaquero"
+        ],
+        "published": "2026-12-11T18:46:21Z",
+        "updated": "2026-12-11T18:46:21Z",
+        "abstract": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mechanistic explanations to guide targeted weight edits. Starting from class names, WeFix first identifies what spurious attributes the model relies on through human-readable terms, then locates where they are encoded by tracing their influence to fine-grained attention components. It then reveals why the shortcut influences predictions by isolating components that prioritize spurious attributes over class evidence, and selectively removes their influence through a closed-form weight edit. WeFix requires neither prior knowledge of the bias nor task images. When unlabeled images are available, WeFix+ grounds the same process in visual evidence. Across three benchmarks and nine CLIP backbones, WeFix improves mean worst-group accuracy by 11.3 points over the strongest baseline without a bias prior, while making the targeted computations interpretable."
+      },
+      "hash": "41363238ad1d7130f2f559c952efce97c67c1b6925d05555596215b35ddfc564",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.19018": {
+      "entry": {
+        "arxiv_id": "2612.19018",
+        "version": 1,
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "authors": [
+          "João Viterbo Vieira",
+          "José P. Carvalho",
+          "A. Pedro Aguiar"
+        ],
+        "published": "2026-12-11T18:56:09Z",
+        "updated": "2026-12-11T18:56:09Z",
+        "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+        "comment": "Extended version of the paper accepted at AAAI-27. 19 pages, 3 figures"
+      },
+      "hash": "e8002df497a0cb35ed61aaf9d399f458ebf2d50b047b40f8b6fadffb054e85ec",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.19021": {
+      "entry": {
+        "arxiv_id": "2612.19021",
+        "version": 1,
+        "title": "Individualized predictive uncertainty via distributional random forests",
+        "authors": [
+          "Erin Craig",
+          "Jeffrey Näf",
+          "Snigdha Panigrahi"
+        ],
+        "published": "2026-12-11T18:57:30Z",
+        "updated": "2026-12-11T18:57:30Z",
+        "abstract": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional predictions but lack calibration guarantees and are black boxes, preventing users from inspecting, assessing, or tuning uncertainty estimates. We propose distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions. DRF-PI fits a single forest to construct and locally recalibrate intervals, requiring no additional data splitting or model fitting. Our construction uses scalar-valued forest weights that capture similarity in conditional residual distributions between test points and observed data points, revealing subgroups with similar uncertainty. Our theory guarantees asymptotic conditional coverage at any given test point, uniformly over miscoverage levels. Across simulations, real-world benchmarks, and a large pan-cancer study, DRF-PI adapts to unknown heterogeneity, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately."
+      },
+      "hash": "1b8d36bd6e002719de16814aa137d0a757972befb794ed5d1b77a319c96fc2b7",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.19037": {
+      "entry": {
+        "arxiv_id": "2612.19037",
+        "version": 1,
+        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+        "authors": [
+          "Qinpei Luo",
+          "Ruichun Ma",
+          "Xinyu Zhang",
+          "Lili Qiu"
+        ],
+        "published": "2026-12-11T18:59:57Z",
+        "updated": "2026-12-11T18:59:57Z",
+        "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+        "comment": "19 pages, 13 figures, including supplementary material"
+      },
+      "hash": "cbd3d7e4588572ba1e5a17d04b4b86dace9c5df8199719ad27d4336ac4006969",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.19038": {
+      "entry": {
+        "arxiv_id": "2612.19038",
+        "version": 1,
+        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "authors": [
+          "Dingkang Liang",
+          "Sifan Tu",
+          "Yilin Zhao",
+          "Luofei Tan",
+          "Xin Zhou",
+          "Xianjin Wu",
+          "Yiran Guan",
+          "Xiang Bai"
+        ],
+        "published": "2026-12-11T18:59:59Z",
+        "updated": "2026-12-11T18:59:59Z",
+        "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+        "comment": "The code is available at \\url{https://github.com/ArcheOne-AI/ArcheOne-3D}"
+      },
+      "hash": "f5529137084ea52ad6ef62ec091d137c5c901bbe1c699474a752e4ca9915b6ae",
       "status": "queued",
       "attempts": 0,
       "error": null,
