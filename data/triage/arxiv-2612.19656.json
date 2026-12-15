@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.19656",
+  "arxivId": "2612.19656",
+  "version": 1,
+  "title": "Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model",
+  "paperUrl": "https://arxiv.org/abs/2612.19656v1",
+  "assessedAt": "2026-12-15T21:45:37Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "99ad7fd56747bbdedac259a1a5ea0a2e7bb1ad035d8266b7a582205f0010f04f",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "excluded",
+  "score": 4,
+  "scoreMax": 11,
+  "reasons": [
+    "医学、生物医学或临床专题，超出当前 Agent 与通用模型评测方向"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "报告基线或多个模型的评测",
+    "材料中提供代码或数据链接（未核验内容）",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "Using EHR data from a source population of more than 6 million patients at Mass General Brigham (MGB), we pretrained one generative model, ETHOS, on eligible adult records from 2000 through 2024 and evaluated it without task-specific fine-tuning across 43 acute-care tasks spanning outpatient, emergency, inpatient and intensive care.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.19656v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "For post-cutoff prediction times and outcome windows (2025-2026), ETHOS derived each risk as the share of resolved simulated trajectories containing the outcome across returning patients, held-out patients and patients at a community hospital whose records were excluded from training.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.19656v1"
+    },
+    {
+      "signal": "scale_or_coverage",
+      "label": "给出任务规模或覆盖范围",
+      "weight": 1,
+      "excerpt": "Against a benchmark of 43 task-specific models selected with MEDS-TAB AutoML, ETHOS matched or exceeded discrimination on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission).",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.19656v1"
+    }
+  ],
+  "resourceCandidates": [],
+  "declaredVenue": null,
+  "venueVerified": false,
+  "qualityVerified": false
+}
