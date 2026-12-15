@@ -9,7 +9,11 @@
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
       "successful_until": "2026-12-14T17:29:13Z",
-      "active": null,
+      "active": {
+        "since": "2026-12-07T17:29:13+00:00",
+        "until": "2026-12-15T21:44:31Z",
+        "start": 200
+      },
       "last_completed_at": "2026-12-14T17:29:13Z"
     },
     "14f880dfad109bc470a7": {
@@ -179204,6 +179208,28 @@
         "comment": "37 pages, 9 figures. Pre-registered primary design with dated amendments; the result is a failure to detect incremental gain (per-benchmark upper bounds +0.25 and +0.18 AUROC; loosest pooled +0.12), not evidence of absence. Data and pre-registration: https://github.com/morantejr/silentfail-bench"
       },
       "hash": "f0b7ae8da81761f8bbcbdf53ca1f1ed59d6760fdd29387bfcb3ad8f52e8600bf",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.19168": {
+      "entry": {
+        "arxiv_id": "2612.19168",
+        "version": 1,
+        "title": "Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee",
+        "authors": [
+          "Orkhan Javadli",
+          "Anni Zimina",
+          "Javad Javadov"
+        ],
+        "published": "2026-12-09T05:31:22Z",
+        "updated": "2026-12-09T05:31:22Z",
+        "abstract": "Vision language models read the text inside the images they are given, which lets an attacker hide instructions in a screenshot or a photo. A common defense is to screen each image with a second model before it is used. Current detectors, however, are judged by their accuracy on a fixed test set. That number does not tell a practitioner how often the threshold they actually deploy will let an attack through, and screening every image with a large model is expensive. We show that the thresholds detectors usually deploy break their own recall target, and that a certified threshold fixes this at little cost. Using Learn then Test, we pick a threshold that misses at most a chosen fraction of injected images with high probability. The same guarantee covers two-stage procedures that run a cheaper check first and send only flagged images to the full detector. We build a benchmark of screenshots and photos that contain either ordinary text or injected instructions, varying the wording, language, placement, size and contrast of the text. The injected instructions hijack Qwen3-VL-4B on about a third of the images, and a detector built on the same model separates them from the rest almost perfectly, while a standard text guard that reads the image through OCR catches far fewer. Even for the strong detector, choosing the threshold in the usual empirical way misses the recall target in nearly a third of resampled splits for the main detector, and in up to two thirds for the cheaper procedures. Certified thresholds almost never do. Checking images at low resolution first cuts the cost of screening by up to a quarter without weakening the guarantee. Tiling several images into a single check saves little, because the text becomes too small to read. The same limit shows on a harder set of faint, tiny text: the detector misses nearly every injection there, and none of them hijacked the model.",
+        "comment": "22 pages, 6 figures, 7 tables. Code, prompts, image metadata and all model outputs are in the ancillary files"
+      },
+      "hash": "46b8795e0fadc773c43c307591260231000e74c9934560068cd094bc3f440408",
       "status": "queued",
       "attempts": 0,
       "error": null,
