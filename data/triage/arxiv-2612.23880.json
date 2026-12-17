@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.23880",
+  "arxivId": "2612.23880",
+  "version": 1,
+  "title": "Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization",
+  "paperUrl": "https://arxiv.org/abs/2612.23880v1",
+  "assessedAt": "2026-12-17T08:30:32Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "1426bc6efc2c0a9bde0045046c7c0c55f2d8e87a1c04bd3e30029152eccc884d",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "needs_evidence",
+  "score": 5,
+  "scoreMax": 11,
+  "reasons": [
+    "摘要级证据不足以自动收录，保留材料等待补充"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "报告基线或多个模型的评测",
+    "给出任务规模或覆盖范围",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "Document internalization compiles a document into the weights of a language model, so that the model can answer later questions about the document without retaining the source text or its key-value cache.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.23880v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "Tacit updates the adapter with a closed-form residual pseudo-gradient, which aligns poorly with the exact gradient in early layers, and we find that plugging this signal into an exact-gradient learner degrades accuracy, while meta-training under the same signal adapts the memory coordinates and step sizes and recovers most of the gap.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.23880v1"
+    },
+    {
+      "signal": "resource_link",
+      "label": "材料中提供代码或数据链接（未核验内容）",
+      "weight": 2,
+      "excerpt": "https://github.com/zhyGuGu/Tacit",
+      "source": "arxiv_comment",
+      "sourceUrl": "https://arxiv.org/abs/2612.23880v1"
+    }
+  ],
+  "resourceCandidates": [
+    "https://github.com/zhyGuGu/Tacit"
+  ],
+  "declaredVenue": "30 pages, 16 figures, 26 tables. Code: https://github.com/zhyGuGu/Tacit",
+  "venueVerified": false,
+  "qualityVerified": false
+}
