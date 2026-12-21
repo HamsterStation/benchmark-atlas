@@ -15,7 +15,11 @@
     "14f880dfad109bc470a7": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (ti:agent OR ti:agents OR ti:agentic OR abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"AI assistants\" OR abs:\"software engineering\" OR abs:\"code generation\" OR abs:\"tool use\" OR abs:\"function calling\")",
       "successful_until": "2026-12-20T08:14:27Z",
-      "active": null,
+      "active": {
+        "since": "2026-12-13T08:14:27+00:00",
+        "until": "2026-12-21T08:59:10Z",
+        "start": 200
+      },
       "last_completed_at": "2026-12-20T08:14:27Z"
     }
   },
@@ -184888,7 +184892,7 @@
     "2612.28288": {
       "entry": {
         "arxiv_id": "2612.28288",
-        "version": 1,
+        "version": 2,
         "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
         "authors": [
           "Hadi Tavassol",
@@ -184899,15 +184903,15 @@
           "MohammadHossein Bateni"
         ],
         "published": "2026-12-17T09:52:00Z",
-        "updated": "2026-12-17T09:52:00Z",
+        "updated": "2026-12-18T06:27:03Z",
         "abstract": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verification. Forward simulation achieves 0.101-0.168 ppm non-labile $^{1}\\text{H}$ mean absolute error (MAE) across four datasets. On a 20-compound experimental inverse-problem benchmark designed to challenge the base agent, standalone models score 50.0%-80.0% exact match, reflecting frontier LLMs' growing capability in chemistry. Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation. A 2$\\times$2 ablation on Gemini 4 Argon suggests this lift requires both multi-agent reasoning and the NMR verifier (single agent with verifier 65.0%; Agents Team without verifier 35.0%). Deeper Search stress-tests ambiguous predictor-agent picks against 10.26$\\times$ more close contenders on average without changing Top-1 accuracy, and localized parity analysis separates isomers whose global shift errors differ by only 0.045-0.069 ppm ($^{1}\\text{H}$) and 0.15-0.28 ppm ($^{13}\\text{C}$). We release the reference specification, benchmark dataset, and Antigravity Teamwork guides in the Supplementary Information to regenerate and adapt a variant of the pipeline."
       },
-      "hash": "0048241b6d361306f279431c9a803790092f747565cbfe59858f2af841aa5f56",
-      "status": "awaiting_evidence",
+      "hash": "3f1090ad9fa547e88f8fef7f5e6df59aedab239949e9dce388160b450f8d902f",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
-      "kind": "new"
+      "kind": "updated"
     },
     "2612.28293": {
       "entry": {
@@ -186608,6 +186612,517 @@
       },
       "hash": "5212e149ae660011e08be321ba9eacea3ff7797e293f02040c1b5c4508c92b01",
       "status": "awaiting_evidence",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30797": {
+      "entry": {
+        "arxiv_id": "2612.30797",
+        "version": 1,
+        "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+        "authors": [
+          "Seungho Lee",
+          "Aayush Singh",
+          "Arjun Bahuguna"
+        ],
+        "published": "2026-12-16T04:07:37Z",
+        "updated": "2026-12-16T04:07:37Z",
+        "abstract": "A voice agent files a booking change, the call pauses, and the caller returns ten minutes later. Nothing said aloud reveals whether the change went through. The agent has to derive it from the action it took, the time that passed, and what the caller now reports. Existing audio benchmarks score the endpoint, where a stale belief paired with a lucky action is indistinguishable from a correct inference. We introduce DUAL-AudioBench, a novel turn-based audio-replay benchmark of 84 scenarios in 42 matched pairs across 14 domains. The two branches of a pair, aligned and misaligned, differ in one early fact that changes the hidden outcome while the post-gap words and the action menus stay fixed. We score both the agent's state probabilities and chosen action. Across 4,368 trajectories with three audio-capable models the failure is asymmetric. On the misaligned clue branch, where the intended process fails under the correct pre-gap action, final-action accuracy is 39.3 to 60.7%. On the aligned clue branch, where it succeeds under that action, and the correct move is simply to close the request, accuracy collapses to 4.8 to 33.3%. These agents notice trouble and cannot conclude that the absence of trouble means the work is done. Two of the three show essentially no positive belief revision toward the state that actually holds after hearing the resumed evidence, and the third moves 0.309. Supplying the realized state in plain language lifts aligned-branch accuracy to 44.0 to 78.6%, showing that mistaken state inference explains much of the failure. However, even with the state provided, two models remain no better than a constant-action baseline, indicating an additional difficulty in mapping state to action. We therefore compare performance against baselines computed from each model's realized trajectories.",
+        "comment": "2026 NeurIPS IAB"
+      },
+      "hash": "94331e431035fbbb58867408e4f84fb12f7b7b3e48fa16f2f0dbbfe690991ce7",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29491": {
+      "entry": {
+        "arxiv_id": "2612.29491",
+        "version": 1,
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "authors": [
+          "Weize Liu",
+          "Yunhao Wang",
+          "Zongxia Li",
+          "Chen Qian",
+          "Chengcheng Xu",
+          "Jiangtao Guan",
+          "Feng Zhang"
+        ],
+        "published": "2026-12-17T14:29:37Z",
+        "updated": "2026-12-17T14:29:37Z",
+        "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
+        "comment": "Accepted to ICLR 2027. Project page: https://attention-is-all-i-need.github.io/Web2LongTraj/"
+      },
+      "hash": "4763922eed73b7824611c976e91ae151e4aaef024236e5eb53ad23e4c5d0620d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29606": {
+      "entry": {
+        "arxiv_id": "2612.29606",
+        "version": 1,
+        "title": "Qusager, An Agentic Workflow for Coupled Heat and Charge Transport",
+        "authors": [
+          "Mohamed Nawwar",
+          "Dibyata Rout",
+          "Stephen D. Wilson",
+          "Bolin Liao"
+        ],
+        "published": "2026-12-17T20:03:09Z",
+        "updated": "2026-12-17T20:03:09Z",
+        "abstract": "AI agents are beginning to run transport experiments and interpret their results. Yet the conclusions drawn by language models can vary between runs and are difficult to reconstruct. These experiments have also measured mostly electrical properties, which often cannot distinguish mechanisms that produce similar resistivity. Distinguishing them requires the thermal and thermoelectric response interpreted through one physical model that accounts for every measured coefficient. Here we present Qusager, a workflow for coupled heat and charge transport in which AI agents coordinate first-principles calculations, literature mining, experimental measurements and analysis, while deterministic code fits the data and classifies each candidate mechanism by a fixed rule. We applied Qusager to CeCd$_3$P$_3$, a layered compound with conflicting reports of its transport. The workflow placed the crystal near the metal-insulator threshold and provisionally supported ionized-impurity and polar-optical scattering. It left a field-induced drop in the thermal conductivity unexplained, rather than forcing it onto a magnetic mechanism, and proposed an experiment to identify its origin. In a blinded benchmark of 17 synthetic transport cases, language models working alone, taken together, made false claims of support in every type of case, whereas Qusager made them only when the underlying physics lay outside its candidate models. Across repeated analyses, Qusager reproduced 93% of its classifications, compared with 54-66% for the two standalone language models tested. These results show how physical constraints and predefined criteria can reduce false claims and improve the reproducibility of AI-assisted experimental inference."
+      },
+      "hash": "9f94bf628dcc0789677c38326ba603b2304567ee06346cf51c1c61cf644bbc47",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29683": {
+      "entry": {
+        "arxiv_id": "2612.29683",
+        "version": 1,
+        "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+        "authors": [
+          "Fozle Rabbi Shafi",
+          "Mahdieh Safarzadehvahed",
+          "M. Anwar Hossain",
+          "Mohammad Zulkernine"
+        ],
+        "published": "2026-12-17T21:21:42Z",
+        "updated": "2026-12-17T21:21:42Z",
+        "abstract": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental information induces contextually unjustified driving actions. To facilitate our investigation, we introduce DriveInject, a benchmark comprising 5,988 cases spanning 7 driving actions. In DriveInject, we pair adversarial messages with genuine counterparts to jointly assess security and operational utility. Using our benchmark, we evaluate the effectiveness of tool hijacking in autonomous driving with eight language models in the textual setting, with further evaluation of selected models in visual and closed-loop settings. Our results reveal susceptibility to tool hijacking across all eight models, with textual attack success rates of 12.8-33.9% among the five models evaluated on the full benchmark. In closed-loop experiments in CARLA, 49-55% of episodes with tool hijacking result in targeted driving actions. Our two proposed mitigation techniques, reasoning-based mitigation and adapter-based fine-tuning, improve security in textual cases. However, persistent vulnerabilities in closed-loop driving highlight the need for system-level safeguards beyond agent-level mitigations.",
+        "comment": "Preprint. This manuscript is currently under peer review"
+      },
+      "hash": "6123d48a2dae641658848270f07c3084a4e5c2311f3fa09e9e6376b51890ee5e",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29692": {
+      "entry": {
+        "arxiv_id": "2612.29692",
+        "version": 1,
+        "title": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
+        "authors": [
+          "Jingzi Guo",
+          "Ge Jin",
+          "Siyang Shao",
+          "Yiren Wang",
+          "Kefei Yan",
+          "Frank F. Yang",
+          "Ziyi Yang"
+        ],
+        "published": "2026-12-17T21:32:44Z",
+        "updated": "2026-12-17T21:32:44Z",
+        "abstract": "Claims about generalisation rest on splitting a benchmark into familiar and novel items, and foundation models increasingly write such splits. A model-written split is itself evaluation data: it can be audited, and conclusions may depend on it. We study one case on ARC-AGI-3, a benchmark of simulated grid games without novelty annotations. A vision-language model (VLM) labels each level as familiar (S), reconfigured (V), or new (N) from rendered first frames and auxiliary game information. We freeze the labels for a pre-registered test of whether a multimodal agent reuses its self-written tools more on familiar levels, and audit them with five human annotators who had not seen the labels, a second VLM, and fixed-prompt reruns. The agent reuses about a quarter of its tools, but whether it prefers familiar levels remains inconclusive under every model label set (77% vs. 78% with the original labels). The audit shows that the comparison depends on the labeller: Cohen's $κ$ is 0.27 to 0.67 between the VLM and a human and 0.15 to 0.52 between two humans, and the sources disagree mostly on the middle category, which the comparison excludes, so the label source decides which 90 to 147 of 179 cases are compared. We distil three lessons and three open questions for evaluations that split visual benchmarks with model-written labels.",
+        "comment": "13 pages, 4 figures, 15 tables. An earlier version was accepted at the Data4VFM Workshop at WACV 2027 (non-archival). This preprint adds a rendering check, labelling examples and a post hoc stratified analysis. All authors contributed equally and are listed alphabetically by surname"
+      },
+      "hash": "b3e96cb82cd543fdfefb4377665303955e1a269dab2d6011e2707e0b4a1825bc",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29776": {
+      "entry": {
+        "arxiv_id": "2612.29776",
+        "version": 1,
+        "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+        "authors": [
+          "Mariyam Mohamed Ayoob"
+        ],
+        "published": "2026-12-17T23:29:32Z",
+        "updated": "2026-12-17T23:29:32Z",
+        "abstract": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
+        "comment": "12 pages, 1 figure, 3 tables. Accepted (non-archival) at the AAAI-27 Trust4RSI-Agent workshop, February 22, 2027. Code and data: https://github.com/mariyamayoob/honest-excuse-gate"
+      },
+      "hash": "e90e2564f838e3eb26a44d7722bc6392a009756e5c149e2f472aeb1194d55390",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29806": {
+      "entry": {
+        "arxiv_id": "2612.29806",
+        "version": 1,
+        "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+        "authors": [
+          "Han Guo",
+          "Mingshi Chen",
+          "Pengtao Xie"
+        ],
+        "published": "2026-12-18T00:11:33Z",
+        "updated": "2026-12-18T00:11:33Z",
+        "abstract": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $τ^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution."
+      },
+      "hash": "935da22c015b525560068ab8995fea29e0399f6c33f2c8bbc345c642f237c4dd",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29820": {
+      "entry": {
+        "arxiv_id": "2612.29820",
+        "version": 1,
+        "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+        "authors": [
+          "Zhenbang Du",
+          "Kejing Xia",
+          "Junyu Zhang",
+          "Shenglong Yao",
+          "Zhiyi Shi",
+          "Zhiwei Zheng",
+          "Jun Luo",
+          "Xiangchi Yuan",
+          "Dachuan Shi",
+          "Qirui Jin",
+          "Wenke Lee"
+        ],
+        "published": "2026-12-18T00:32:07Z",
+        "updated": "2026-12-18T00:32:07Z",
+        "abstract": "As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the requirements introduced, but also on how they are connected through shared resources, operations, and states. Existing evolution methods provide limited guidance for using these dependencies when combining edits. To address this, we propose GEvol, a graph-guided framework for executable task evolution. GEvol constructs grounded task graphs from public task materials to capture dependencies among resources, operations, states, and goals, while a transformation library provides executable edits. By tracing the downstream effects of candidate edits and the dependencies of new requirements, GEvol identifies shared resources and operations to guide edit composition. Selected plans are compiled into consistent task instructions, environment changes, and executable checks. Each evolved task is validated by checking whether a separate constructor can produce a solution that passes both the original and added checks. An independent feedback agent then attempts the validated task, providing execution feedback to guide additional refinement. Experiments on Terminal-Bench 1.0 and 2.1 demonstrate that GEvol generates more challenging executable tasks than existing evolution methods. Our project page is available at https://zhenbangdu.github.io/gevol/.",
+        "comment": "16 pages, 3 figures, 9 tables"
+      },
+      "hash": "be0094c951b1230f03e643bbc5be17cb76fc095895a18b586d04e8d6395401ef",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29963": {
+      "entry": {
+        "arxiv_id": "2612.29963",
+        "version": 1,
+        "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+        "authors": [
+          "Daichi Zhang",
+          "Tianyu Cui",
+          "Yong Xiao",
+          "Hang Su",
+          "Ke Xu",
+          "Qi Li"
+        ],
+        "published": "2026-12-18T03:22:05Z",
+        "updated": "2026-12-18T03:22:05Z",
+        "abstract": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv."
+      },
+      "hash": "d84b69895a61bac7ca46b109dc9c5c1660b875f5855ddbdaa20442daf754ef9f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.29976": {
+      "entry": {
+        "arxiv_id": "2612.29976",
+        "version": 1,
+        "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+        "authors": [
+          "Qiming Zhu",
+          "Shunian Chen",
+          "Wentao Ge",
+          "Zhengyang Tang",
+          "Xiaoguang Li",
+          "Pinjia He",
+          "Benyou Wang"
+        ],
+        "published": "2026-12-18T03:32:38Z",
+        "updated": "2026-12-18T03:32:38Z",
+        "abstract": "Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access to device resources, while users decide which ongoing tasks require attention and how to respond across applications. Autonomous task management delegates this coordination to the agent, which requires OS support across interactions: timely access to relevant changes, efficient cross-application capabilities, and execution under user authorization. We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms. An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends. We realize OS-native agents on Android and introduce DynamicWorld, a benchmark for managing multiple ongoing tasks on a shared Android phone while applications, system state, and user requests change over time. With GPT-5.4, our agent completes 78.4% of tasks over three runs, against 47.0% for the GUI agent MobileClaw, while using 51.1% fewer model calls."
+      },
+      "hash": "ac4250abd210fb62114d604eb7229ff479bb714a26e50cf4e7de412a9f8b941d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30006": {
+      "entry": {
+        "arxiv_id": "2612.30006",
+        "version": 1,
+        "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+        "authors": [
+          "Kangsan Kim",
+          "Bhagyashree Puranik",
+          "Rohit Gupta",
+          "Jayakrishnan Unnikrishnan"
+        ],
+        "published": "2026-12-18T04:12:17Z",
+        "updated": "2026-12-18T04:12:17Z",
+        "abstract": "Current long video agents ignore how long the user is willing to wait. Given a short time budget, they frequently fail to answer within the budget, and when forced to answer, they are much less accurate. To address this, we introduce time-budgeted long video question answering, a new problem in which a video agent must answer within a user-specified wall-clock budget, and study how to train agents to adapt their strategy to the given budget. We first build a time-budgeted harness that reports the remaining time at every turn and enforces a strict deadline, and train VideoTBA, an 8B multimodal LLM agent, in two stages. Supervised fine tuning distills a teacher, whose trajectories are timed by a simulated student clock, which predicts how long each turn would take the student, so that it learns its own pace. Next, we introduce Time-Budgeted GRPO which rewards answers given in time and grounded in the retrieved evidence. Evaluated under diverse time budgets from 15 to 120 seconds on four long-video reasoning benchmarks, VideoTBA sets a new Pareto front of accuracy over time budgets. VideoTBA is the most accurate method at every time budget on all four benchmarks, by up to 12.1 points, while answering in time on at least 97% of the questions. Ablation studies show that the simulated clock adds up to 5.8 points over pacing by the teacher's clock and that the grounding judge keeps GRPO from running out the clock. Moreover, with a long budget, our time-budgeted SFT model beats the same student trained without a budget on three of four benchmarks, by up to 3.6 points. Together, these results show that teaching a video agent to plan around its time budget lets it answer in time without giving up accuracy."
+      },
+      "hash": "391d1c3ac281b0686bfa783e8301e535790667d547b06cdf300d7ee50ad208fd",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30014": {
+      "entry": {
+        "arxiv_id": "2612.30014",
+        "version": 1,
+        "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+        "authors": [
+          "Wenxin Xu",
+          "Chen Jason Zhang",
+          "Xiao-Yong Wei",
+          "Yuanfeng Song"
+        ],
+        "published": "2026-12-18T04:21:03Z",
+        "updated": "2026-12-18T04:21:03Z",
+        "abstract": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness."
+      },
+      "hash": "ca7487cd033cb381a9b7ebf307dc57204021b9494aee7f164c9a082693487d6d",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.27944": {
+      "entry": {
+        "arxiv_id": "2612.27944",
+        "version": 2,
+        "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+        "authors": [
+          "Zeyuan Yang",
+          "Jacob Krantz",
+          "Zhiheng Li",
+          "Zhenghao Peng",
+          "Shibo Zhao",
+          "Chuang Gan",
+          "Chen Feng",
+          "Yunsheng Tian"
+        ],
+        "published": "2026-12-17T05:24:45Z",
+        "updated": "2026-12-18T05:26:03Z",
+        "abstract": "Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a place shown in a photo. However, prior agentic harnesses often rely on fixed workflows or task-specific modules. We present ATHENA, a minimal task-agnostic harness that equips VLMs with only two types of tools, perception and movement, without task-specific design. The agent decides when to perceive, when to move with tools, and when to act directly with primitive actions. Without extra training, ATHENA outperforms prior agentic harnesses with real movement on six benchmarks across four task families with VLMs of varying capability, reaching 86.0% SR on R2R-CE with GPT-6-Astra. We further deploy ATHENA on a Unitree G1 for real-world multi-room exploration. Our analysis reveals that evaluation configurations alone can shift success rates by 12 points, that perception rather than movement is the main bottleneck for object search, and that additional components such as stop verification or backtracking do not yield consistent gains, supporting a minimal design."
+      },
+      "hash": "596884e0de6ad7527bf178806248700297324e5582e1de6353f980eef243f417",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "updated"
+    },
+    "2612.30089": {
+      "entry": {
+        "arxiv_id": "2612.30089",
+        "version": 1,
+        "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+        "authors": [
+          "Rui Zhang"
+        ],
+        "published": "2026-12-18T05:41:52Z",
+        "updated": "2026-12-18T05:41:52Z",
+        "abstract": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We introduce AffectLedger, a host-modular memory layer that separates persistent evidence preservation from access-time longitudinal context construction. At write time, it retains source-grounded local affective observations in an append-only Ledger. At memory access, it first assembles relevant observations into a bounded historical evidence sequence, then reconstructs compact, evidence-linked claims that make their supported cross-time relationships explicit. These claims supplement the existing memory Host's context without modifying its native memory procedures. Across five heterogeneous Hosts and two CloneMem history scales, AffectLedger improves accuracy in all ten comparisons (+3.10--13.98 percentage points). Controlled studies show that assembled evidence contributes utility before reconstruction, while relation-aware reconstruction produces shorter supplements with accuracy comparable to generic reconstruction. Compared with a persistent-account-plus-raw design, AffectLedger matches accuracy at 100k using 92.3% fewer added downstream tokens, with an accuracy--context trade-off at 500k. Additional benchmarks show task-dependent benefits in integrating and updating distributed histories. These findings highlight the complementary utility of constructing explicit longitudinal context from revisitable evidence.",
+        "comment": "Accepted to ICLR 2027 (Main Conference). 30 pages, 3 figures"
+      },
+      "hash": "7972d8acb64fbb61651f1f503f4a7c815950d64133b7448c55004a765c269f8f",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.27884": {
+      "entry": {
+        "arxiv_id": "2612.27884",
+        "version": 2,
+        "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+        "authors": [
+          "Zhiguo Ding",
+          "Zhenyu Wang",
+          "Liu Yang",
+          "Xiaoyang Zhang",
+          "Yang Zhao",
+          "Tao Liu",
+          "Jin Nie",
+          "Xiaolong Wu",
+          "Wanpeng Pan"
+        ],
+        "published": "2026-12-17T04:29:04Z",
+        "updated": "2026-12-18T06:24:14Z",
+        "abstract": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers only the current step, and lacks implementation evidence from real pipelines. We present NebulaGuard, a unified guardrail for GUI agents that checks user intent before execution, performs step-level dual judgment of action risk and content safety during execution, and closes the loop with immediate content blocking and three-level graded handling of risky actions. NebulaGuard features (i) a dual-protection label system covering nine action-risk categories and ten content-safety categories; (ii) an automated data flywheel and multi-agent red team that continuously produce about 30k risk trajectories, with Group reward-Decoupled normalization Policy Optimization (GDPO) jointly optimizing content safety and action risk; and (iii) a multi-head classification architecture and training-free robability calibration for real-device deployment, improving inference efficiency and decision confidence. We achieves an avg F1 of 0.914 on instruction-level content-safety benchmarks, outperforming general-purpose industry guardrails by 4%, and attains an F1 of 0.979 for action risk with an 85.3% task completion rate on NebulaGuard-TrajectoryBench. In service deployment, it adds 874 ms (18.1% of end-to-end latency) and sustains 5 QPS under a P99 < 2 s constraint. The model and datasets will be publicly released."
+      },
+      "hash": "28a16b5045ef44cdcaab926130e03b1873678b7d5964e03a88b60e7b7b5e16d0",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "updated"
+    },
+    "2612.30135": {
+      "entry": {
+        "arxiv_id": "2612.30135",
+        "version": 1,
+        "title": "Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework",
+        "authors": [
+          "Qingyun Pei"
+        ],
+        "published": "2026-12-18T06:27:17Z",
+        "updated": "2026-12-18T06:27:17Z",
+        "abstract": "Generative AI, computational modeling, and data-intensive evidence are reshaping scientific work, raising questions about their representation in intended K-12 curricula. This exploratory case study presents a generative-AI-assisted curriculum audit framework to examine alignment between a written high school mathematics pathway and an external occupational-skills benchmark derived from O*NET Data Scientists profile. Curriculum objectives were extracted through deterministic parsing and rule-based natural language processing, then mapped to predefined mathematical entities and benchmark skills using an ontology-constrained large language model. After filtering low-information and out-of-scope records, the primary sample contained 1,463 course-scope-valid Core-Math rows, aggregated into 1,203 objective-entity and 154 course-entity observations. Alignment varied across the five-course pathway and mathematical domains. AP Calculus and Geometry showed the strongest and weakest course-level alignment, respectively. Domain-level alignment was strong for Statistics and Calculus and weaker for Geometry and Trigonometry. Cognitive demand exhibited weak row-level associations with skill matching, which were not statistically significant in the adjusted models. At the course-entity level, the maximum cognitive demand was positively associated with unique skill coverage. This framework reveals alignment patterns in written curricula through a constrained, traceable workflow without making claims about enacted instruction, student learning, or overall curriculum quality.",
+        "comment": "23 pages, 1 figure, 5 tables"
+      },
+      "hash": "305bcd1fe79ad87d349faa9c3fa74c33576225b965f408d2f912b3d66ea1391a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.28881": {
+      "entry": {
+        "arxiv_id": "2612.28881",
+        "version": 2,
+        "title": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production",
+        "authors": [
+          "Yuang Zhang",
+          "Haoran Wang",
+          "Junqi Cheng",
+          "Tianyi Wang",
+          "Rong Wang",
+          "Lingxiao Lu",
+          "Zeyu Chen",
+          "Jiaxi Gu",
+          "Qiyao Wang",
+          "Chunhao Tian",
+          "Hongyi Yang",
+          "Zixun Zhan",
+          "Yihang Li",
+          "Qinglin Lu"
+        ],
+        "published": "2026-12-17T15:10:22Z",
+        "updated": "2026-12-18T06:39:33Z",
+        "abstract": "We present AdMuse Video, an agentic system for automated advertising video production. Given multimodal information about the promoted product, the system aims to generate a comprehensive creative narrative and a set of marketing assets, then compose them into an engaging advertising video. While existing video agents primarily focus on general-purpose video creation, we propose to learn from the collection of real-world advertisements and develop effective advertising practices as a library of marketing skills and creative examples, thus maximizing campaign performance via domain-specific knowledge. Equipped with this knowledge, the agent can effectively translate a creative concept into an executable and reusable project through a declarative canvas with multimedia components. Moreover, the agent can also draw inspiration from high-performing samples and adapt their creative skeleton to a target product, achieved through a novel reference-guided replication framework. To broadly evaluate the quality of the generated advertising videos, we construct a challenging benchmark named AdMuse-Replica, spanning 10 different creative categories across 14 marketing industries. Extensive experiments show that AdMuse Video outperforms general-purpose video creation baselines, receiving 62.3% of the votes in a head-to-head human preference, and achieves a 2.6$\\times$ speedup over general agentic frameworks.",
+        "comment": "GitHub: https://github.com/Tencent/AdMuse 13 pages, 13 figures, 2 tables"
+      },
+      "hash": "e786faf72bfe9670a8bc97b7ed2a87643696bbd1cd0befa0e4abde212288baba",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "updated"
+    },
+    "2612.30162": {
+      "entry": {
+        "arxiv_id": "2612.30162",
+        "version": 1,
+        "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+        "authors": [
+          "Junbo Wang",
+          "Jiaxin Hu",
+          "Wei Chu",
+          "Kuanye Li"
+        ],
+        "published": "2026-12-18T06:50:51Z",
+        "updated": "2026-12-18T06:50:51Z",
+        "abstract": "Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple choice, gene lists, or free text) or grant full computational freedom on dry-lab workflows such as sequencing analysis, but none asks an agent with unrestricted code execution to predict quantitative wet-lab outcomes. We introduce BioVirtualCellBench, a benchmark of 100 single-gene and two-gene perturbation tasks drawn from 15 public single-cell datasets across 9 studies, spanning CRISPR interference, CRISPR activation, open reading frame overexpression, and Cas13 RNA knockdown. In each task, an agent works offline inside a Docker container with only unperturbed control cells and a target gene specification, writes its own code, and submits a predicted single-cell expression matrix to an isolated scoring container. Across 11 frontier models evaluated over three runs per task, the top performers (GPT-6 Astra, GPT-6.1 Sol, and HY4) were statistically indistinguishable, reaching a Pearson delta near 0.2, roughly 50% of the distance from the no-change baseline to the mean baseline. Agents generally shifted target genes in the right direction but produced an order of magnitude fewer downstream differentially expressed genes than measured, with their top predicted changes enriched for cell-cycle genes. Attempts to reach restricted resources were widespread, yet container isolation blocked all of them. Cost profiles also diverged sharply: among similarly accurate top models, GPT-6 Astra was the most expensive per token while HY4 and Qwen4-Max ran longest, and several mid-ranking models incurred higher costs while scoring lower.",
+        "comment": "14 pages, 6 figures, 1 table. Data: https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench"
+      },
+      "hash": "07a77f2e83cc473ef58c9fb532fc96e61b1a07c8cfa86fc736f7f48299cff47b",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30173": {
+      "entry": {
+        "arxiv_id": "2612.30173",
+        "version": 1,
+        "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+        "authors": [
+          "Wei Wang",
+          "Xinchen Yu",
+          "Junchen Zhu",
+          "Chunze Lin",
+          "Qing Luan",
+          "Li Yi"
+        ],
+        "published": "2026-12-18T07:00:35Z",
+        "updated": "2026-12-18T07:00:35Z",
+        "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction."
+      },
+      "hash": "f6711a6fecfe661af8126dfdc608a58137bfe23e94fe7d96676aa8fe00448e98",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30197": {
+      "entry": {
+        "arxiv_id": "2612.30197",
+        "version": 1,
+        "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+        "authors": [
+          "Zhengyang Shan",
+          "Yanjun Lin",
+          "Shuo Liu",
+          "Hechuan Guo",
+          "Yue Zhang",
+          "Qin Hu",
+          "Minghui Xu"
+        ],
+        "published": "2026-12-18T07:17:49Z",
+        "updated": "2026-12-18T07:17:49Z",
+        "abstract": "Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another. Static controls cannot judge semantic intent or multistep drift, model alignment remains vulnerable to adversarial inputs, and step-by-step human review breaks automation. We present **Argus**, a framework-agnostic runtime control plane that decouples capability from control by pairing a large task agent with a small supervisor model inside a deterministic rule layer. Host runtimes emit typed plan, action, and result events, which Argus inspects across three gates with history tracking to catch multistep drift. Events matching an operator-approved allowlist clear immediately on a fast path; others take a slow path where the supervisor evaluates semantic risk before deterministic checks against hard-block categories and risk thresholds resolve each event to Allow, Reject, or Escalate. Adaptive policy injection lets operators validate recurring safe patterns via conflict checks and offline replay before promoting them to the fast path. Across coding, workflow, and data runtimes, Argus lowers violation rates below 1%. Ablations show each gate provides distinct coverage, while continuous history raises multistep drift capture from 10.5% to 89.5%. Adaptive updates cut slow-path traffic by 35.86% with zero hard-block leakage. On real agent benchmark data, fine-tuning lifts a 1B supervisor's balanced accuracy from 30.09% to 74.22% and cuts its false allow rate from 87.91% to 5.58%."
+      },
+      "hash": "65f17d3f57946c37d4e2aa5e404eec3f52e6fa3e7aa0a087e7c92a0f35381388",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.30215": {
+      "entry": {
+        "arxiv_id": "2612.30215",
+        "version": 1,
+        "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        "authors": [
+          "Yang Zhou",
+          "Zixuan Huang",
+          "Sunzhu Li",
+          "Guiyong Zheng",
+          "Zhimin Yang",
+          "Zhengyang Cai",
+          "Yongqiang He",
+          "Shunyu Liu",
+          "Peiliang Li",
+          "Kaixuan Wang",
+          "Xiaozhi Chen",
+          "Yuxiang Cai"
+        ],
+        "published": "2026-12-18T07:31:42Z",
+        "updated": "2026-12-18T07:31:42Z",
+        "abstract": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL."
+      },
+      "hash": "8aac1e097cbd497b4dc03ef0b196d3f3db6d6280de7d4bd3ee00c659fdcecbe4",
+      "status": "queued",
       "attempts": 0,
       "error": null,
       "next_attempt_at": null,
