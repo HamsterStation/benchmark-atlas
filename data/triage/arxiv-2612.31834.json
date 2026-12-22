@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.31834",
+  "arxivId": "2612.31834",
+  "version": 1,
+  "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
+  "paperUrl": "https://arxiv.org/abs/2612.31834v1",
+  "assessedAt": "2026-12-22T17:35:57Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "e428a00f8734b0f62aefff6832d9f87eedafee58ced500457392d35f55084fea",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "excluded",
+  "score": 4,
+  "scoreMax": 11,
+  "reasons": [
+    "材料表明提出方法并使用已有基准评估，未见新基准贡献"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "材料中提供代码或数据链接（未核验内容）",
+    "给出任务规模或覆盖范围",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "We present Optimized RLM, which addresses both problems through two contributions: (1) an asynchronous execution framework built on a custom Python REPL that parallelizes independent sub-calls to remove sequential bottlenecks, and (2) one round of Direct Preference Optimization (DPO) trained on a curated general-preference dataset to refine the model's recursive decision-making, following the V-STaR~\\cite{hosseini2024vstar} methodology.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.31834v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "DPO training improves GSM8K accuracy from 50\\% to 82\\%, a 64\\% relative gain that shows DPO prevents catastrophic forgetting of general reasoning during long-context fine-tuning, a necessary condition for context rot mitigation though not direct evidence of improved 150K-character retrieval.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.31834v1"
+    },
+    {
+      "signal": "baseline_comparison",
+      "label": "报告基线或多个模型的评测",
+      "weight": 1,
+      "excerpt": "We run a 4-condition ablation study across Baseline RLM, Async-Only, V-STaR-Only, and our full Optimized RLM, evaluating on the OOLONG long-context benchmark and GSM8K as a context rot probe.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.31834v1"
+    }
+  ],
+  "resourceCandidates": [],
+  "declaredVenue": "8 pages 6 figures",
+  "venueVerified": false,
+  "qualityVerified": false
+}

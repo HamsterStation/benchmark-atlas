@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv-2612.33805",
+  "arxivId": "2612.33805",
+  "version": 1,
+  "title": "Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model",
+  "paperUrl": "https://arxiv.org/abs/2612.33805v1",
+  "assessedAt": "2026-12-22T17:35:57Z",
+  "policyVersion": 5,
+  "policyHash": "659a5d53211b260861c9470a895f51e7858b819ececec695c67b89390a51c85c",
+  "materialHash": "b3e79dfd30d8e08dca2b4bdbfee3033dd9b377e6916ced7ad4ef36989af40dc8",
+  "materialScope": "abstract_and_arxiv_metadata",
+  "decision": "needs_evidence",
+  "score": 6,
+  "scoreMax": 11,
+  "reasons": [
+    "摘要级证据不足以自动收录，保留材料等待补充"
+  ],
+  "missingSignals": [
+    "明确提出新的评测资料或框架",
+    "报告基线或多个模型的评测",
+    "讨论泛化、污染、稳健性或人工核验"
+  ],
+  "evidence": [
+    {
+      "signal": "task_definition",
+      "label": "描述任务、问题或评测环境",
+      "weight": 1,
+      "excerpt": "Given only a 750-word reference, three Claude models (Fable 5.2, Sonnet 5.5, Haiku 5.5) wrote Pipette about as accurately as SQL on a 122-question suite of our own and on BIRD Mini-Dev, but not more accurately: against blind-audited BIRD answers, Pipette and SQL score 97.3% and 96.9% (Fable), 92.2% and 92.0% (Sonnet), and 83.1% and 84.0% (Haiku), with no statistically significant paired difference, at about 1.5 times the prompt tokens.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.33805v1"
+    },
+    {
+      "signal": "evaluation_protocol",
+      "label": "描述评分指标或评测协议",
+      "weight": 2,
+      "excerpt": "Untrained, the 4B model used Pipette poorly (38.0% on BIRD questions held out from training, against 59.0% in SQL); after compiler fixes and a second round that added repairs of its own refused programs, the two tie (66.3% and 66.5%) with no reference in the prompt.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.33805v1"
+    },
+    {
+      "signal": "scale_or_coverage",
+      "label": "给出任务规模或覆盖范围",
+      "weight": 1,
+      "excerpt": "Pipette gained more from repair turns (+3.7 against +2.2 points) and was silently wrong less often on our suite (12 questions against 18), though no second-round difference is statistically significant.",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.33805v1"
+    },
+    {
+      "signal": "resource_link",
+      "label": "材料中提供代码或数据链接（未核验内容）",
+      "weight": 2,
+      "excerpt": "https://github.com/genezhang/pipette",
+      "source": "abstract",
+      "sourceUrl": "https://arxiv.org/abs/2612.33805v1"
+    }
+  ],
+  "resourceCandidates": [
+    "https://github.com/genezhang/pipette"
+  ],
+  "declaredVenue": null,
+  "venueVerified": false,
+  "qualityVerified": false
+}
