@@ -9,7 +9,11 @@
     "cc0b0cc6cecde53ac5cd": {
       "query": "(ti:benchmark OR abs:benchmark OR abs:testbed OR abs:\"evaluation framework\") AND (abs:\"large language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs OR abs:\"foundation models\")",
       "successful_until": "2026-12-21T19:50:17Z",
-      "active": null,
+      "active": {
+        "since": "2026-12-14T19:50:17+00:00",
+        "until": "2026-12-22T17:34:47Z",
+        "start": 200
+      },
       "last_completed_at": "2026-12-21T19:50:17Z"
     },
     "14f880dfad109bc470a7": {
@@ -191095,6 +191099,75 @@
         "comment": "62 pages, 15 figures, including Supplementary Information"
       },
       "hash": "de82aafdbb8e5f9063677d1d6d87cd0c0488509416dd5befac7992899a8887ee",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.32460": {
+      "entry": {
+        "arxiv_id": "2612.32460",
+        "version": 1,
+        "title": "CoGCo: Codec Guided Training-free Video-LLM Token Compressor",
+        "authors": [
+          "Yidan Shen",
+          "Edward Ratner",
+          "Zhipeng Cai",
+          "Aakash Agarwal",
+          "Daryl Alfaro",
+          "Yu Wen",
+          "Xin Fu",
+          "Renjie Hu"
+        ],
+        "published": "2026-12-15T05:36:36Z",
+        "updated": "2026-12-15T05:36:36Z",
+        "abstract": "Video Large Language Models (Video LLMs) process thousands of visual tokens from sampled frames, making redundant video representations a major source of inference cost. Training-free video token compression must preserve persistent scene context and subtle temporal changes, yet token saliency alone does not reveal which information requires an additional representative. We present \\method, which exploits the structure of standard video codecs to separate these complementary responsibilities. Reference-frame tokens establish semantic anchors through attention- and diversity-aware selection, supplemented by reference locations supported by subsequent updates. Prediction-frame selection combines camera-compensated motion vectors, residuals, and within-frame diversity to preserve complementary temporal evidence. It excludes a small fraction of the highest-attention tokens from independent selection, as our analysis suggests that such features primarily capture overall semantic context rather than fine-grained updates. Moreover, we leverage codec frame packets to efficiently allocate the token budget. Across five benchmarks and five backbones, \\method achieves higher aggregate accuracy than the SOTA training-free compression baselines at evaluated retention settings of 15%, 20%, and 25%."
+      },
+      "hash": "12be5e404d9e9bba1ebf4ba77a734b404881261e8c949660afc1c676592b6d0c",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.32485": {
+      "entry": {
+        "arxiv_id": "2612.32485",
+        "version": 1,
+        "title": "Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation",
+        "authors": [
+          "Kerol Djoumessi",
+          "Jeremiah Fadugba"
+        ],
+        "published": "2026-12-15T16:32:53Z",
+        "updated": "2026-12-15T16:32:53Z",
+        "abstract": "Diabetic retinopathy (DR) lesion segmentation can make the evidence behind a grade inspectable, but annotations are scarce, and results rarely leave the dataset a model was trained on. Foundation models pretrained on retinal or medical images promise to relax this bottleneck, yet their benefit has not been separated from differences in architecture and training. We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights. We evaluate them in-domain, on three external datasets (MAPLES-DR, e-ophtha, DIARETDB1), across predicted image-quality strata and under synthetic degradations, with paired bootstrap tests. No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR. In external evaluation, nnU-Net was never significantly outperformed in any of the nine train--test pairs, RETFound improved over its ImageNet counterpart on MAPLES-DR and e-ophtha but not on DIARETDB1, and in-domain rank predicted external rank after training on DDR but not on FGADR. Pooling the three training sets matched or exceeded the best single training set on every external test set for all five models tested, significantly in 6 of 15 comparisons. Strong defocus degraded every model most, and microaneurysm AUPR stayed below 19\\% on DDR and FGADR. We release splits, weights and code at https://github.com/jerofad/retina-lesion-benchmark",
+        "comment": "Under review"
+      },
+      "hash": "67fd17388014150ae937e3f625bb56e27af8d15c4c33f3202e80ae6b43ad052a",
+      "status": "queued",
+      "attempts": 0,
+      "error": null,
+      "next_attempt_at": null,
+      "kind": "new"
+    },
+    "2612.32467": {
+      "entry": {
+        "arxiv_id": "2612.32467",
+        "version": 1,
+        "title": "Verifiable Sampling for Large Language Models",
+        "authors": [
+          "Ziqing Guo",
+          "Anthony Lawrence",
+          "Ziwen Pan"
+        ],
+        "published": "2026-12-17T04:13:23Z",
+        "updated": "2026-12-17T04:13:23Z",
+        "abstract": "We study how a third party can verify that an output of a large language model (LLM) was sampled without bias from the model and decoding settings to which it is attributed. This claim underlies benchmark scores, reinforcement-learning rollouts, and synthetic data, but it cannot currently be checked because the sampling randomness is private. We propose VeriSample, a protocol in which the prover, the party that runs the model, commits to the model, prompts, and settings before a public randomness beacon, optionally a quantum-certified one, releases the value that determines the sampling noise. A verifier then recomputes every token choice with one forward pass, using a margin $δ$ that tolerates numerical differences between hardware and software stacks. We prove that this margin lets the prover bias its choice among outputs of $n$ tokens by at most a factor $e^{δn}$, independently of vocabulary size. We find that, on a small code model, VeriSample accepts every correctly sampled output and rejects every output produced with a self-chosen seed, a misreported temperature, a substituted model, or injected tokens.",
+        "comment": "16 pages, 6 figures, 5 tables"
+      },
+      "hash": "46129d1eed3d3c0c3a51ad3ce5d88bc05218517be8e3e5a684e08fe854ca54fc",
       "status": "queued",
       "attempts": 0,
       "error": null,
